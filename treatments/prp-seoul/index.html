@@ -348,6 +348,24 @@ footer a{color:#C9CDD2}
 @media(max-width:800px){.why-grid,.season-grid,.why-strip{grid-template-columns:1fr}.why-grid>div,.why-grid>div:not(:nth-child(3n+1)){padding:22px 0;border-left:0;border-top:1px solid rgba(255,255,255,.14)}}
 @media(max-width:520px){.country-grid{grid-template-columns:1fr}}
 
+.four-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:30px;border-top:1px solid var(--gold)}
+.four-grid>div{padding:24px 24px 24px 0}
+.four-grid>div:not(:first-child){padding-left:24px;border-left:1px solid var(--line)}
+.four-grid h3{font-size:1.1rem;margin:0 0 10px}
+.four-grid p{font-size:.92rem;color:var(--ink-2);margin:0;line-height:1.6}
+.four-grid .four-link{margin-top:12px}
+@media(max-width:900px){.four-grid{grid-template-columns:1fr 1fr}.four-grid>div:nth-child(3){padding-left:0;border-left:0}.four-grid>div{border-top:1px solid var(--line)}}
+@media(max-width:600px){.four-grid{grid-template-columns:1fr}.four-grid>div{padding-left:0!important;border-left:0!important}}
+
+.expect-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0;margin-top:30px;border-top:1px solid var(--gold)}
+.expect-grid>div{padding:24px 24px 24px 0}
+.expect-grid>div:not(:first-child){padding-left:24px;border-left:1px solid var(--line)}
+.expect-grid h3{font-size:1.05rem;margin:0 0 10px}
+.expect-grid p{margin:0;font-size:.95rem;line-height:1.7}
+.expect-fig{margin:30px 0 0;max-width:520px}.expect-fig img{display:block;width:100%;height:auto}
+.expect-note{margin-top:22px;font-size:.82rem;color:var(--muted,#7a6a60)}
+@media(max-width:760px){.expect-grid{grid-template-columns:1fr}.expect-grid>div{padding:20px 0!important;border-left:0!important;border-bottom:1px solid var(--line)}}
+
 .pr-list{border-top:1px solid var(--gold);margin:0 0 34px}.pr-row{display:grid;grid-template-columns:minmax(180px,1fr) 2fr;gap:8px 28px;padding:15px 0;border-bottom:1px solid var(--line);scroll-margin-top:100px}.pr-row a{font-family:var(--serif);font-size:1.08rem;color:var(--ink);text-decoration:none}.pr-row a:hover{color:var(--clay-d)}.pr-row span{color:var(--ink-2);font-size:.95rem}.pr-row:target{background:#F8F1EC}.pr-notes{margin:30px 0 40px}@media(max-width:700px){.pr-row{grid-template-columns:1fr}}
 
 .tx-hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:48px;align-items:start}
@@ -516,6 +534,13 @@ html[lang=ar] *{letter-spacing:0!important}
   </div>
 </div>
 
+<section id="four">
+  <div class="wrap">
+    <p class="eyebrow">Before you decide</p><h2>Pain, recovery, how long it lasts and price</h2>
+    <div class="four-grid"><div><h3>Pain</h3><p>Your doctor plans pain relief with you before treatment, such as numbing cream where it helps.</p></div><div><h3>Recovery</h3><p>Redness for about 24 hours</p></div><div><h3>How long it lasts</h3><p>Skin changes peak at about 4 to 8 weeks; scalp changes at 3 to 6 months. Evidence for the face is mixed.</p></div><div><h3>Price</h3><p>Price ranges are on our pricing page, and you get a written quote before treatment.</p><p class="four-link"><a href="/pricing/#prp-seoul">See prices</a></p></div></div>
+  </div>
+</section>
+
 <section id="fit">
   <div class="wrap two">
     <div><p class="eyebrow">Who it may suit</p><h2>Worth discussing if you have</h2><ul class="plain"><li>Skin texture, pores and acne marks</li><li>Recovery after other procedures</li><li>Pattern hair loss, alongside medicine</li></ul></div>
@@ -533,7 +558,7 @@ html[lang=ar] *{letter-spacing:0!important}
 <section id="price">
   <div class="wrap">
     <p class="eyebrow">Your doctor</p><h2>Who treats you</h2>
-    <div class="dr"><img src="https://hifuseoul.com/images/site/doctors/yun.webp?v=d4ba25f9d485" alt="Dr. Sang Youl Yun" loading="lazy" decoding="async"><div><h3>Dr. Sang Youl Yun</h3><p class="role">Founder and Medical Director, board-certified dermatologist (Korea)</p><p class="body-text" style="margin-top:0">International Fellow, American Academy of Dermatology. Sculptra&reg; Master, Galderma. Thermage FLX&reg; TTT Master Trainer. KOL, Elravie Re2O and ADVATx. <a href="/gangnam-skin-clinic-cost-itinerary-guide/#doctors">Full credentials</a></p></div></div>
+    <div class="dr"><img src="https://hifuseoul.com/images/site/doctors/yun.webp?v=d4ba25f9d485" alt="Dr. Sang Youl Yun" loading="lazy" decoding="async"><div><h3>Dr. Sang Youl Yun</h3><p class="role">Founder and Medical Director, board-certified dermatologist (Korea)</p><p class="body-text" style="margin-top:0">International Fellow, American Academy of Dermatology. Sculptra&reg; Master, Galderma. Thermage FLX&reg; TTT Master Trainer. KOL, Elravie Re2O and ADVATx. <a href="/about/#doctors">Full credentials</a></p></div></div>
     <p class="price-note">Prices are listed on our pricing page. The final amount is confirmed after your examination, and you get a written quote first.</p>
     <p><a class="btn ghost" href="/pricing/#prp-seoul">See prices</a></p>
     <div class="why-strip"><div><strong>A dermatologist treats you</strong><span>Your treatment is planned and carried out by a board-certified dermatologist.</span></div><div><strong>Trainer and KOL experience</strong><span>Sculptra Master, Thermage FLX TTT Master Trainer, KOL for Elravie Re2O and ADVATx.</span></div><div><strong>Prices published</strong><span>Price ranges are on our pricing page, and you get a written quote before treatment.</span></div></div>

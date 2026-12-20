@@ -348,6 +348,24 @@ footer a{color:#C9CDD2}
 @media(max-width:800px){.why-grid,.season-grid,.why-strip{grid-template-columns:1fr}.why-grid>div,.why-grid>div:not(:nth-child(3n+1)){padding:22px 0;border-left:0;border-top:1px solid rgba(255,255,255,.14)}}
 @media(max-width:520px){.country-grid{grid-template-columns:1fr}}
 
+.four-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:30px;border-top:1px solid var(--gold)}
+.four-grid>div{padding:24px 24px 24px 0}
+.four-grid>div:not(:first-child){padding-left:24px;border-left:1px solid var(--line)}
+.four-grid h3{font-size:1.1rem;margin:0 0 10px}
+.four-grid p{font-size:.92rem;color:var(--ink-2);margin:0;line-height:1.6}
+.four-grid .four-link{margin-top:12px}
+@media(max-width:900px){.four-grid{grid-template-columns:1fr 1fr}.four-grid>div:nth-child(3){padding-left:0;border-left:0}.four-grid>div{border-top:1px solid var(--line)}}
+@media(max-width:600px){.four-grid{grid-template-columns:1fr}.four-grid>div{padding-left:0!important;border-left:0!important}}
+
+.expect-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0;margin-top:30px;border-top:1px solid var(--gold)}
+.expect-grid>div{padding:24px 24px 24px 0}
+.expect-grid>div:not(:first-child){padding-left:24px;border-left:1px solid var(--line)}
+.expect-grid h3{font-size:1.05rem;margin:0 0 10px}
+.expect-grid p{margin:0;font-size:.95rem;line-height:1.7}
+.expect-fig{margin:30px 0 0;max-width:520px}.expect-fig img{display:block;width:100%;height:auto}
+.expect-note{margin-top:22px;font-size:.82rem;color:var(--muted,#7a6a60)}
+@media(max-width:760px){.expect-grid{grid-template-columns:1fr}.expect-grid>div{padding:20px 0!important;border-left:0!important;border-bottom:1px solid var(--line)}}
+
 .pr-list{border-top:1px solid var(--gold);margin:0 0 34px}.pr-row{display:grid;grid-template-columns:minmax(180px,1fr) 2fr;gap:8px 28px;padding:15px 0;border-bottom:1px solid var(--line);scroll-margin-top:100px}.pr-row a{font-family:var(--serif);font-size:1.08rem;color:var(--ink);text-decoration:none}.pr-row a:hover{color:var(--clay-d)}.pr-row span{color:var(--ink-2);font-size:.95rem}.pr-row:target{background:#F8F1EC}.pr-notes{margin:30px 0 40px}@media(max-width:700px){.pr-row{grid-template-columns:1fr}}
 
 .tx-hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:48px;align-items:start}
@@ -516,6 +534,13 @@ html[lang=ar] *{letter-spacing:0!important}
   </div>
 </div>
 
+<section id="four">
+  <div class="wrap">
+    <p class="eyebrow">Trước khi quyết định</p><h2>Đau, hồi phục, thời gian duy trì và giá</h2>
+    <div class="four-grid"><div><h3>Đau</h3><p>Có thể bôi kem tê trước khi điều trị.</p></div><div><h3>Hồi phục</h3><p>Đỏ, sưng và chảy máu điểm nhỏ, thường dịu đi trong vài ngày</p></div><div><h3>Hiệu quả kéo dài bao lâu</h3><p>Các nghiên cứu không xác định được thời điểm hay thời gian duy trì đáng tin cậy cho kết quả của từng người. Bác sĩ sẽ đánh giá thay đổi khi tái khám.</p></div><div><h3>Giá</h3><p>Khoảng giá có trên trang bảng giá, và bạn nhận báo giá bằng văn bản trước khi điều trị.</p><p class="four-link"><a href="/vi/pricing/#potenza-seoul">Xem giá</a></p></div></div>
+  </div>
+</section>
+
 <section id="fit">
   <div class="wrap two">
     <div><p class="eyebrow">Phù hợp với ai</p><h2>Nên trao đổi nếu bạn có</h2><ul class="plain"><li>Sẹo mụn và bề mặt da không đều</li><li>Lỗ chân lông to</li><li>Người có thể lên kế hoạch cho nhiều buổi</li></ul></div>
@@ -540,7 +565,7 @@ html[lang=ar] *{letter-spacing:0!important}
 <section id="price">
   <div class="wrap">
     <p class="eyebrow">Bác sĩ của bạn</p><h2>Bác sĩ điều trị cho bạn</h2>
-    <div class="dr"><img src="https://hifuseoul.com/images/site/doctors/yun.webp?v=d4ba25f9d485" alt="BS. Sang Youl Yun" loading="lazy" decoding="async"><div><h3>BS. Sang Youl Yun</h3><p class="role">Nhà sáng lập và Giám đốc Y khoa, bác sĩ chuyên khoa da liễu được chứng nhận (Hàn Quốc)</p><p class="body-text" style="margin-top:0">International Fellow, Viện Hàn lâm Da liễu Hoa Kỳ (American Academy of Dermatology). Sculptra® Master, Galderma. Thermage FLX® TTT Master Trainer. KOL của Elravie Re2O và ADVATx. <a href="/vi/gangnam-skin-clinic-cost-itinerary-guide/#doctors">Toàn bộ bằng cấp và chứng nhận</a></p></div></div>
+    <div class="dr"><img src="https://hifuseoul.com/images/site/doctors/yun.webp?v=d4ba25f9d485" alt="BS. Sang Youl Yun" loading="lazy" decoding="async"><div><h3>BS. Sang Youl Yun</h3><p class="role">Nhà sáng lập và Giám đốc Y khoa, bác sĩ chuyên khoa da liễu được chứng nhận (Hàn Quốc)</p><p class="body-text" style="margin-top:0">International Fellow, Viện Hàn lâm Da liễu Hoa Kỳ (American Academy of Dermatology). Sculptra® Master, Galderma. Thermage FLX® TTT Master Trainer. KOL của Elravie Re2O và ADVATx. <a href="/vi/about/#doctors">Toàn bộ bằng cấp và chứng nhận</a></p></div></div>
     <p class="price-note">Giá được liệt kê trên trang bảng giá. Số tiền cuối cùng được xác nhận sau khi thăm khám, và bạn nhận báo giá bằng văn bản trước.</p>
     <p><a class="btn ghost" href="/vi/pricing/#potenza-seoul">Xem giá</a></p>
     <div class="why-strip"><div><strong>Bác sĩ da liễu điều trị cho bạn</strong><span>Điều trị của bạn được lên kế hoạch và thực hiện bởi bác sĩ chuyên khoa da liễu được chứng nhận.</span></div><div><strong>Kinh nghiệm đào tạo và KOL</strong><span>Sculptra Master, Thermage FLX TTT Master Trainer, KOL của Elravie Re2O và ADVATx.</span></div><div><strong>Giá được công bố</strong><span>Khoảng giá có trên trang bảng giá, và bạn nhận báo giá bằng văn bản trước khi điều trị.</span></div></div>

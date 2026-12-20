@@ -348,6 +348,24 @@ footer a{color:#C9CDD2}
 @media(max-width:800px){.why-grid,.season-grid,.why-strip{grid-template-columns:1fr}.why-grid>div,.why-grid>div:not(:nth-child(3n+1)){padding:22px 0;border-left:0;border-top:1px solid rgba(255,255,255,.14)}}
 @media(max-width:520px){.country-grid{grid-template-columns:1fr}}
 
+.four-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:30px;border-top:1px solid var(--gold)}
+.four-grid>div{padding:24px 24px 24px 0}
+.four-grid>div:not(:first-child){padding-left:24px;border-left:1px solid var(--line)}
+.four-grid h3{font-size:1.1rem;margin:0 0 10px}
+.four-grid p{font-size:.92rem;color:var(--ink-2);margin:0;line-height:1.6}
+.four-grid .four-link{margin-top:12px}
+@media(max-width:900px){.four-grid{grid-template-columns:1fr 1fr}.four-grid>div:nth-child(3){padding-left:0;border-left:0}.four-grid>div{border-top:1px solid var(--line)}}
+@media(max-width:600px){.four-grid{grid-template-columns:1fr}.four-grid>div{padding-left:0!important;border-left:0!important}}
+
+.expect-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0;margin-top:30px;border-top:1px solid var(--gold)}
+.expect-grid>div{padding:24px 24px 24px 0}
+.expect-grid>div:not(:first-child){padding-left:24px;border-left:1px solid var(--line)}
+.expect-grid h3{font-size:1.05rem;margin:0 0 10px}
+.expect-grid p{margin:0;font-size:.95rem;line-height:1.7}
+.expect-fig{margin:30px 0 0;max-width:520px}.expect-fig img{display:block;width:100%;height:auto}
+.expect-note{margin-top:22px;font-size:.82rem;color:var(--muted,#7a6a60)}
+@media(max-width:760px){.expect-grid{grid-template-columns:1fr}.expect-grid>div{padding:20px 0!important;border-left:0!important;border-bottom:1px solid var(--line)}}
+
 .pr-list{border-top:1px solid var(--gold);margin:0 0 34px}.pr-row{display:grid;grid-template-columns:minmax(180px,1fr) 2fr;gap:8px 28px;padding:15px 0;border-bottom:1px solid var(--line);scroll-margin-top:100px}.pr-row a{font-family:var(--serif);font-size:1.08rem;color:var(--ink);text-decoration:none}.pr-row a:hover{color:var(--clay-d)}.pr-row span{color:var(--ink-2);font-size:.95rem}.pr-row:target{background:#F8F1EC}.pr-notes{margin:30px 0 40px}@media(max-width:700px){.pr-row{grid-template-columns:1fr}}
 
 .tx-hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:48px;align-items:start}
@@ -516,6 +534,13 @@ html[lang=ar] *{letter-spacing:0!important}
   </div>
 </div>
 
+<section id="four">
+  <div class="wrap">
+    <p class="eyebrow">Прежде чем решить</p><h2>Боль, восстановление, длительность эффекта и цена</h2>
+    <div class="four-grid"><div><h3>Боль</h3><p>Перед процедурой врач вместе с вами планирует обезболивание, например крем, когда он помогает.</p></div><div><h3>Восстановление</h3><p>У большинства людей не требуется</p></div><div><h3>Сколько держится результат</h3><p>Эффект у всех разный и не гарантируется.</p></div><div><h3>Цена</h3><p>Диапазоны цен указаны на странице цен, а перед процедурой вы получаете письменную смету.</p><p class="four-link"><a href="/ru/pricing/#iv-drip-seoul">Посмотреть цены</a></p></div></div>
+  </div>
+</section>
+
 <section id="fit">
   <div class="wrap two">
     <div><p class="eyebrow">Кому может подойти</p><h2>Стоит обсудить, если у вас</h2><ul class="plain"><li>Взрослые, которые хотят дополнительную процедуру во время визита в клинику, после оценки здоровья</li></ul></div>
@@ -533,7 +558,7 @@ html[lang=ar] *{letter-spacing:0!important}
 <section id="price">
   <div class="wrap">
     <p class="eyebrow">Ваш врач</p><h2>Кто вас лечит</h2>
-    <div class="dr"><img src="https://hifuseoul.com/images/site/doctors/yun.webp?v=d4ba25f9d485" alt="Д-р Сан Ёль Юн" loading="lazy" decoding="async"><div><h3>Д-р Сан Ёль Юн</h3><p class="role">Основатель и медицинский директор, сертифицированный дерматолог (Корея)</p><p class="body-text" style="margin-top:0">International Fellow Американской академии дерматологии. Sculptra® Master, Galderma. Thermage FLX® TTT Master Trainer. KOL, Elravie Re2O и ADVATx. <a href="/ru/gangnam-skin-clinic-cost-itinerary-guide/#doctors">Все квалификации</a></p></div></div>
+    <div class="dr"><img src="https://hifuseoul.com/images/site/doctors/yun.webp?v=d4ba25f9d485" alt="Д-р Сан Ёль Юн" loading="lazy" decoding="async"><div><h3>Д-р Сан Ёль Юн</h3><p class="role">Основатель и медицинский директор, сертифицированный дерматолог (Корея)</p><p class="body-text" style="margin-top:0">International Fellow Американской академии дерматологии. Sculptra® Master, Galderma. Thermage FLX® TTT Master Trainer. KOL, Elravie Re2O и ADVATx. <a href="/ru/about/#doctors">Все квалификации</a></p></div></div>
     <p class="price-note">Цены указаны на странице цен. Итоговая сумма подтверждается после осмотра, и сначала вы получаете письменную смету.</p>
     <p><a class="btn ghost" href="/ru/pricing/#iv-drip-seoul">Посмотреть цены</a></p>
     <div class="why-strip"><div><strong>Вас лечит дерматолог</strong><span>Вашу процедуру планирует и проводит сертифицированный дерматолог.</span></div><div><strong>Опыт тренера и KOL</strong><span>Sculptra Master, Thermage FLX TTT Master Trainer, KOL Elravie Re2O и ADVATx.</span></div><div><strong>Цены опубликованы</strong><span>Диапазоны цен указаны на странице цен, а перед процедурой вы получаете письменную смету.</span></div></div>

@@ -349,6 +349,24 @@ footer a{color:#C9CDD2}
 @media(max-width:800px){.why-grid,.season-grid,.why-strip{grid-template-columns:1fr}.why-grid>div,.why-grid>div:not(:nth-child(3n+1)){padding:22px 0;border-left:0;border-top:1px solid rgba(255,255,255,.14)}}
 @media(max-width:520px){.country-grid{grid-template-columns:1fr}}
 
+.four-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:30px;border-top:1px solid var(--gold)}
+.four-grid>div{padding:24px 24px 24px 0}
+.four-grid>div:not(:first-child){padding-left:24px;border-left:1px solid var(--line)}
+.four-grid h3{font-size:1.1rem;margin:0 0 10px}
+.four-grid p{font-size:.92rem;color:var(--ink-2);margin:0;line-height:1.6}
+.four-grid .four-link{margin-top:12px}
+@media(max-width:900px){.four-grid{grid-template-columns:1fr 1fr}.four-grid>div:nth-child(3){padding-left:0;border-left:0}.four-grid>div{border-top:1px solid var(--line)}}
+@media(max-width:600px){.four-grid{grid-template-columns:1fr}.four-grid>div{padding-left:0!important;border-left:0!important}}
+
+.expect-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0;margin-top:30px;border-top:1px solid var(--gold)}
+.expect-grid>div{padding:24px 24px 24px 0}
+.expect-grid>div:not(:first-child){padding-left:24px;border-left:1px solid var(--line)}
+.expect-grid h3{font-size:1.05rem;margin:0 0 10px}
+.expect-grid p{margin:0;font-size:.95rem;line-height:1.7}
+.expect-fig{margin:30px 0 0;max-width:520px}.expect-fig img{display:block;width:100%;height:auto}
+.expect-note{margin-top:22px;font-size:.82rem;color:var(--muted,#7a6a60)}
+@media(max-width:760px){.expect-grid{grid-template-columns:1fr}.expect-grid>div{padding:20px 0!important;border-left:0!important;border-bottom:1px solid var(--line)}}
+
 .pr-list{border-top:1px solid var(--gold);margin:0 0 34px}.pr-row{display:grid;grid-template-columns:minmax(180px,1fr) 2fr;gap:8px 28px;padding:15px 0;border-bottom:1px solid var(--line);scroll-margin-top:100px}.pr-row a{font-family:var(--serif);font-size:1.08rem;color:var(--ink);text-decoration:none}.pr-row a:hover{color:var(--clay-d)}.pr-row span{color:var(--ink-2);font-size:.95rem}.pr-row:target{background:#F8F1EC}.pr-notes{margin:30px 0 40px}@media(max-width:700px){.pr-row{grid-template-columns:1fr}}
 
 .tx-hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:48px;align-items:start}
@@ -511,11 +529,29 @@ html[lang=ar] *{letter-spacing:0!important}
         <p class="lead">SofWave Medical이 만든 Sofwave는 냉각된 피부 표면 아래 약 1.5 mm 깊이에 초음파를 전달합니다. 얼굴과 목의 가벼운 처짐과 잔주름에 사용합니다. 시술 자체는 보통 약 10분 걸리며, 본원에는 Sofwave 장비가 2대 있어 대기 시간이 보통 짧습니다.</p>
         <div class="glance"><p class="glance-title">한눈에 보기</p><dl><dt>시술 시간</dt><dd>약 10분; 본원 장비 2대 보유</dd><dt>횟수</dt><dd>보통 1회, 6~12개월마다 반복</dd><dt>회복</dt><dd>거의 없음: 붉어짐 또는 가벼운 부기</dd><dt>권장 체류 기간</dt><dd>1~2일</dd></dl></div>
       </div>
-      <figure class="devimg"><img src="https://hifuseoul.com/images/procedures/sofwave/device.webp" alt="Sofwave 초음파 장비 본체와 핸드피스" decoding="async"></figure>
+      <figure class="devimg"><img src="https://www.delightdermatologyclinic.com/assets/treatments/sofwave-device.jpg" alt="Sofwave 초음파 장비 본체와 핸드피스" decoding="async"></figure>
     </div>
     <p class="reviewed">의학 감수: 윤상열 원장(한국 피부과 전문의). 최종 검토 2026년 12월 20일.</p>
   </div>
 </div>
+
+<section id="four">
+  <div class="wrap">
+    <p class="eyebrow">결정하기 전에</p><h2>통증, 회복, 지속 기간, 가격</h2>
+    <div class="four-grid"><div><h3>통증</h3><p>임상시험에서 통증은 10점 중 약 6점으로 평가되어, 시술 전에 통증 완화 방법을 먼저 정합니다. 펄스마다 피부 표면을 냉각합니다.</p></div><div><h3>회복</h3><p>거의 없음: 붉어짐 또는 가벼운 부기</p></div><div><h3>지속 기간</h3><p>변화는 보통 4~8주에 느껴지며, 약 3개월 무렵 가장 뚜렷합니다.</p></div><div><h3>가격</h3><p>가격대는 가격 페이지에 있으며, 시술 전에 서면 견적을 받으십니다.</p><p class="four-link"><a href="/ko/pricing/#sofwave-seoul">가격 보기</a></p></div></div>
+  </div>
+</section>
+
+<section id="expect">
+  <div class="wrap">
+    <div class="approach-head">
+      <div><p class="eyebrow">기대할 수 있는 변화</p><h2>잔주름과 얼굴살 적은 얼굴에 소프웨이브가 하는 일</h2></div>
+      <p>소프웨이브는 피부 표면을 냉각하면서 콜라겐이 있는 피부 아래 약 1.5mm 층을 데웁니다. 대부분 1회로 시작합니다.</p>
+    </div>
+    <div class="expect-grid"><div><h3>잔주름</h3><p>소프웨이브는 얼굴 주름 개선 용도로 FDA 510(k) 허가를 받았습니다. 눈가와 볼의 잔주름이 4~8주에 걸쳐 서서히 옅어질 수 있습니다.</p></div><div><h3>지방층이 아닌 피부층을 겨냥한 리프팅</h3><p>눈썹과 턱 아래·목의 늘어진 피부를 올리는 용도로도 허가되었습니다. 아시아인 42명 연구에서 3개월째 83.3%가 턱 아래·목 탄력이 좋아졌습니다.</p></div><div><h3>얼굴살이 적은 분께</h3><p>지방층이 아니라 피부 자체에 작용합니다. 얼굴살이 적고 잔주름이 가장 고민이라면 잘 맞는지 의사와 상의해 보세요.</p></div><div><h3>짧은 시술 시간</h3><p>시술 자체는 약 10분이며, 소프웨이브 장비를 2대 보유하고 있습니다. 대부분 가벼운 붉은기 정도로 바로 일상으로 돌아갑니다.</p></div><div><h3>점점 차오르는 변화</h3><p>시술 후에도 새 콜라겐이 계속 만들어져 약 3개월에 변화가 가장 큽니다. 한 연구에서 눈썹 리프팅과 주름 개선이 최대 9개월까지 유지되었습니다.</p></div></div>
+    <p class="expect-note">결과는 사람마다 다릅니다. 출처: FDA 510(k) K211483; Chung et al., Lasers in Surgery and Medicine, 2026.</p>
+  </div>
+</section>
 
 <section id="fit">
   <div class="wrap two">
@@ -541,7 +577,7 @@ html[lang=ar] *{letter-spacing:0!important}
 <section id="price">
   <div class="wrap">
     <p class="eyebrow">의료진</p><h2>담당 의사</h2>
-    <div class="dr"><img src="https://hifuseoul.com/images/site/doctors/yun.webp?v=d4ba25f9d485" alt="윤상열 원장" loading="lazy" decoding="async"><div><h3>윤상열 원장</h3><p class="role">설립자 · 대표원장, 피부과 전문의(한국)</p><p class="body-text" style="margin-top:0">미국피부과학회 국제 펠로우. Galderma Sculptra® Master. Thermage FLX® TTT Master Trainer. Elravie Re2O 및 ADVATx KOL. <a href="/ko/gangnam-skin-clinic-cost-itinerary-guide/#doctors">전체 경력 보기</a></p></div></div>
+    <div class="dr"><img src="https://hifuseoul.com/images/site/doctors/yun.webp?v=d4ba25f9d485" alt="윤상열 원장" loading="lazy" decoding="async"><div><h3>윤상열 원장</h3><p class="role">설립자 · 대표원장, 피부과 전문의(한국)</p><p class="body-text" style="margin-top:0">미국피부과학회 국제 펠로우. Galderma Sculptra® Master. Thermage FLX® TTT Master Trainer. Elravie Re2O 및 ADVATx KOL. <a href="/ko/about/#doctors">전체 경력 보기</a></p></div></div>
     <p class="price-note">가격은 가격 페이지에 정리되어 있습니다. 최종 금액은 진찰 후 확정되며, 먼저 서면 견적을 드립니다.</p>
     <p><a class="btn ghost" href="/ko/pricing/#sofwave-seoul">가격 보기</a></p>
     <div class="why-strip"><div><strong>피부과 전문의가 시술합니다</strong><span>치료는 피부과 전문의가 계획하고 직접 시행합니다.</span></div><div><strong>트레이너·KOL 경력</strong><span>Sculptra Master, Thermage FLX TTT Master Trainer, Elravie Re2O 및 ADVATx KOL.</span></div><div><strong>가격 공개</strong><span>가격대는 가격 페이지에 있으며, 시술 전에 서면 견적을 받으십니다.</span></div></div>
@@ -584,7 +620,7 @@ html[lang=ar] *{letter-spacing:0!important}
 </main>
 <footer>
   <div class="wrap">
-    <div class="foot-brand"><img class="foot-logo" src="/assets/brand/delight-logo.png" alt="Delight Dermatology" width="66" height="84" loading="lazy"><p>Delight Dermatology Clinic, 509 Gangnam-daero, Seocho-gu, Seoul. 대표자: 윤상열. 사업자등록번호 357-15-02460. 외국인환자 유치의료기관 등록(보건복지부, M-2024-01-08-8248). 이 페이지는 일반적인 정보를 제공하며 의학적 조언이 아닙니다. 적합성, 결과, 위험성은 사람마다 다르며 상담 시 함께 논의합니다. 가격은 2026년 12월 20일에 확인했습니다.</p></div>
+    <div class="foot-brand"><img class="foot-logo" src="/assets/brand/delight-logo.png" alt="딜라이트피부과 Delight Dermatology" width="66" height="84" loading="lazy"><p>Delight Dermatology Clinic, 509 Gangnam-daero, Seocho-gu, Seoul. 대표자: 윤상열. 사업자등록번호 357-15-02460. 외국인환자 유치의료기관 등록(보건복지부, M-2024-01-08-8248). 이 페이지는 일반적인 정보를 제공하며 의학적 조언이 아닙니다. 적합성, 결과, 위험성은 사람마다 다르며 상담 시 함께 논의합니다. 가격은 2026년 12월 20일에 확인했습니다.</p></div>
     <p><a href="/ko/treatments/">전체 진료 항목</a> · <a href="/ko/gangnam-skin-clinic-cost-itinerary-guide/">비용·일정 가이드</a></p>
     <p>시술 전후 일정을 계획 중이신가요? <a href="https://seoulskinroute.com/en/" target="_blank" rel="noopener">Seoul Skin Route</a> — 클리닉 근처 맛집, 호텔, 동네를 찾아볼 수 있는 여행 플래너입니다.</p>
     <p><a href="https://www.instagram.com/delight_gangnam/" target="_blank" rel="me noopener">Instagram @delight_gangnam</a></p>

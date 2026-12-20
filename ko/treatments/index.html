@@ -349,6 +349,24 @@ footer a{color:#C9CDD2}
 @media(max-width:800px){.why-grid,.season-grid,.why-strip{grid-template-columns:1fr}.why-grid>div,.why-grid>div:not(:nth-child(3n+1)){padding:22px 0;border-left:0;border-top:1px solid rgba(255,255,255,.14)}}
 @media(max-width:520px){.country-grid{grid-template-columns:1fr}}
 
+.four-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:30px;border-top:1px solid var(--gold)}
+.four-grid>div{padding:24px 24px 24px 0}
+.four-grid>div:not(:first-child){padding-left:24px;border-left:1px solid var(--line)}
+.four-grid h3{font-size:1.1rem;margin:0 0 10px}
+.four-grid p{font-size:.92rem;color:var(--ink-2);margin:0;line-height:1.6}
+.four-grid .four-link{margin-top:12px}
+@media(max-width:900px){.four-grid{grid-template-columns:1fr 1fr}.four-grid>div:nth-child(3){padding-left:0;border-left:0}.four-grid>div{border-top:1px solid var(--line)}}
+@media(max-width:600px){.four-grid{grid-template-columns:1fr}.four-grid>div{padding-left:0!important;border-left:0!important}}
+
+.expect-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0;margin-top:30px;border-top:1px solid var(--gold)}
+.expect-grid>div{padding:24px 24px 24px 0}
+.expect-grid>div:not(:first-child){padding-left:24px;border-left:1px solid var(--line)}
+.expect-grid h3{font-size:1.05rem;margin:0 0 10px}
+.expect-grid p{margin:0;font-size:.95rem;line-height:1.7}
+.expect-fig{margin:30px 0 0;max-width:520px}.expect-fig img{display:block;width:100%;height:auto}
+.expect-note{margin-top:22px;font-size:.82rem;color:var(--muted,#7a6a60)}
+@media(max-width:760px){.expect-grid{grid-template-columns:1fr}.expect-grid>div{padding:20px 0!important;border-left:0!important;border-bottom:1px solid var(--line)}}
+
 .pr-list{border-top:1px solid var(--gold);margin:0 0 34px}.pr-row{display:grid;grid-template-columns:minmax(180px,1fr) 2fr;gap:8px 28px;padding:15px 0;border-bottom:1px solid var(--line);scroll-margin-top:100px}.pr-row a{font-family:var(--serif);font-size:1.08rem;color:var(--ink);text-decoration:none}.pr-row a:hover{color:var(--clay-d)}.pr-row span{color:var(--ink-2);font-size:.95rem}.pr-row:target{background:#F8F1EC}.pr-notes{margin:30px 0 40px}@media(max-width:700px){.pr-row{grid-template-columns:1fr}}
 
 .tx-hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:48px;align-items:start}
@@ -533,7 +551,7 @@ html[lang=ar] *{letter-spacing:0!important}
 </main>
 <footer>
   <div class="wrap">
-    <div class="foot-brand"><img class="foot-logo" src="/assets/brand/delight-logo.png" alt="Delight Dermatology" width="66" height="84" loading="lazy"><p>Delight Dermatology Clinic, 509 Gangnam-daero, Seocho-gu, Seoul. 대표자: 윤상열. 사업자등록번호 357-15-02460. 외국인환자 유치의료기관 등록(보건복지부, M-2024-01-08-8248). 이 페이지는 일반적인 정보를 제공하며 의학적 조언이 아닙니다. 적합성, 결과, 위험성은 사람마다 다르며 상담 시 함께 논의합니다. 가격은 2026년 12월 20일에 확인했습니다.</p></div>
+    <div class="foot-brand"><img class="foot-logo" src="/assets/brand/delight-logo.png" alt="딜라이트피부과 Delight Dermatology" width="66" height="84" loading="lazy"><p>Delight Dermatology Clinic, 509 Gangnam-daero, Seocho-gu, Seoul. 대표자: 윤상열. 사업자등록번호 357-15-02460. 외국인환자 유치의료기관 등록(보건복지부, M-2024-01-08-8248). 이 페이지는 일반적인 정보를 제공하며 의학적 조언이 아닙니다. 적합성, 결과, 위험성은 사람마다 다르며 상담 시 함께 논의합니다. 가격은 2026년 12월 20일에 확인했습니다.</p></div>
     <p><a href="/ko/treatments/">전체 진료 항목</a> · <a href="/ko/gangnam-skin-clinic-cost-itinerary-guide/">비용·일정 가이드</a></p>
     <p>시술 전후 일정을 계획 중이신가요? <a href="https://seoulskinroute.com/en/" target="_blank" rel="noopener">Seoul Skin Route</a> — 클리닉 근처 맛집, 호텔, 동네를 찾아볼 수 있는 여행 플래너입니다.</p>
     <p><a href="https://www.instagram.com/delight_gangnam/" target="_blank" rel="me noopener">Instagram @delight_gangnam</a></p>

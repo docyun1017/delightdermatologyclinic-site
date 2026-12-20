@@ -348,6 +348,24 @@ footer a{color:#C9CDD2}
 @media(max-width:800px){.why-grid,.season-grid,.why-strip{grid-template-columns:1fr}.why-grid>div,.why-grid>div:not(:nth-child(3n+1)){padding:22px 0;border-left:0;border-top:1px solid rgba(255,255,255,.14)}}
 @media(max-width:520px){.country-grid{grid-template-columns:1fr}}
 
+.four-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:30px;border-top:1px solid var(--gold)}
+.four-grid>div{padding:24px 24px 24px 0}
+.four-grid>div:not(:first-child){padding-left:24px;border-left:1px solid var(--line)}
+.four-grid h3{font-size:1.1rem;margin:0 0 10px}
+.four-grid p{font-size:.92rem;color:var(--ink-2);margin:0;line-height:1.6}
+.four-grid .four-link{margin-top:12px}
+@media(max-width:900px){.four-grid{grid-template-columns:1fr 1fr}.four-grid>div:nth-child(3){padding-left:0;border-left:0}.four-grid>div{border-top:1px solid var(--line)}}
+@media(max-width:600px){.four-grid{grid-template-columns:1fr}.four-grid>div{padding-left:0!important;border-left:0!important}}
+
+.expect-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0;margin-top:30px;border-top:1px solid var(--gold)}
+.expect-grid>div{padding:24px 24px 24px 0}
+.expect-grid>div:not(:first-child){padding-left:24px;border-left:1px solid var(--line)}
+.expect-grid h3{font-size:1.05rem;margin:0 0 10px}
+.expect-grid p{margin:0;font-size:.95rem;line-height:1.7}
+.expect-fig{margin:30px 0 0;max-width:520px}.expect-fig img{display:block;width:100%;height:auto}
+.expect-note{margin-top:22px;font-size:.82rem;color:var(--muted,#7a6a60)}
+@media(max-width:760px){.expect-grid{grid-template-columns:1fr}.expect-grid>div{padding:20px 0!important;border-left:0!important;border-bottom:1px solid var(--line)}}
+
 .pr-list{border-top:1px solid var(--gold);margin:0 0 34px}.pr-row{display:grid;grid-template-columns:minmax(180px,1fr) 2fr;gap:8px 28px;padding:15px 0;border-bottom:1px solid var(--line);scroll-margin-top:100px}.pr-row a{font-family:var(--serif);font-size:1.08rem;color:var(--ink);text-decoration:none}.pr-row a:hover{color:var(--clay-d)}.pr-row span{color:var(--ink-2);font-size:.95rem}.pr-row:target{background:#F8F1EC}.pr-notes{margin:30px 0 40px}@media(max-width:700px){.pr-row{grid-template-columns:1fr}}
 
 .tx-hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:48px;align-items:start}
@@ -516,6 +534,13 @@ html[lang=ar] *{letter-spacing:0!important}
   </div>
 </div>
 
+<section id="four">
+  <div class="wrap">
+    <p class="eyebrow">ก่อนตัดสินใจ</p><h2>ความเจ็บ การพักฟื้น ระยะเวลาของผล และราคา</h2>
+    <div class="four-grid"><div><h3>ความเจ็บ</h3><p>ก่อนทำ แพทย์จะวางแผนลดความเจ็บร่วมกับคุณ เช่น ทาครีมชาเมื่อช่วยได้</p></div><div><h3>การพักฟื้น</h3><p>บวมเล็กน้อยและอาจมีรอยช้ำในช่วงสองสามวันแรก</p></div><div><h3>ผลอยู่ได้นานแค่ไหน</h3><p>อาจเห็นการเปลี่ยนแปลงเล็กน้อยตั้งแต่สัปดาห์ที่ 4 ถึง 8 และค่อย ๆ เพิ่มขึ้นในช่วง 3 ถึง 6 เดือน ระยะเวลาที่ผลอยู่ได้แตกต่างกันไป จึงจะกำหนดระยะการดูแลต่อเนื่องหลังจากเห็นการตอบสนองของคุณแล้วเท่านั้น</p></div><div><h3>ราคา</h3><p>ช่วงราคาอยู่ในหน้าราคา และคุณจะได้รับใบเสนอราคาเป็นลายลักษณ์อักษรก่อนทำหัตถการ</p><p class="four-link"><a href="/th/pricing/#sculptra-seoul">ดูราคา</a></p></div></div>
+  </div>
+</section>
+
 <section id="fit">
   <div class="wrap two">
     <div><p class="eyebrow">อาจเหมาะกับใคร</p><h2>ควรปรึกษาหากคุณมี</h2><ul class="plain"><li>การสูญเสียวอลุ่มหรือร่องลึกในระยะแรก</li><li>ผู้ที่ต้องการการเปลี่ยนแปลงแบบค่อยเป็นค่อยไปมากกว่าแบบทันที</li><li>ผู้ที่สามารถกลับมาหรือติดตามผลทางไกลได้ในช่วงหลายเดือน</li></ul></div>
@@ -540,7 +565,7 @@ html[lang=ar] *{letter-spacing:0!important}
 <section id="price">
   <div class="wrap">
     <p class="eyebrow">แพทย์ของคุณ</p><h2>แพทย์ผู้ดูแลคุณ</h2>
-    <div class="dr"><img src="https://hifuseoul.com/images/site/doctors/yun.webp?v=d4ba25f9d485" alt="Dr. Sang Youl Yun" loading="lazy" decoding="async"><div><h3>Dr. Sang Youl Yun</h3><p class="role">ผู้ก่อตั้งและผู้อำนวยการแพทย์ แพทย์ผู้เชี่ยวชาญโรคผิวหนังที่ได้รับวุฒิบัตร (เกาหลี)</p><p class="body-text" style="margin-top:0">International Fellow ของ American Academy of Dermatology · Sculptra® Master ของ Galderma · Thermage FLX® TTT Master Trainer · KOL ของ Elravie Re2O และ ADVATx <a href="/th/gangnam-skin-clinic-cost-itinerary-guide/#doctors">คุณวุฒิทั้งหมด</a></p></div></div>
+    <div class="dr"><img src="https://hifuseoul.com/images/site/doctors/yun.webp?v=d4ba25f9d485" alt="Dr. Sang Youl Yun" loading="lazy" decoding="async"><div><h3>Dr. Sang Youl Yun</h3><p class="role">ผู้ก่อตั้งและผู้อำนวยการแพทย์ แพทย์ผู้เชี่ยวชาญโรคผิวหนังที่ได้รับวุฒิบัตร (เกาหลี)</p><p class="body-text" style="margin-top:0">International Fellow ของ American Academy of Dermatology · Sculptra® Master ของ Galderma · Thermage FLX® TTT Master Trainer · KOL ของ Elravie Re2O และ ADVATx <a href="/th/about/#doctors">คุณวุฒิทั้งหมด</a></p></div></div>
     <p class="price-note">ราคาอยู่ในหน้าราคา ยอดสุดท้ายจะยืนยันหลังการตรวจ และคุณจะได้รับใบเสนอราคาเป็นลายลักษณ์อักษรก่อน</p>
     <p><a class="btn ghost" href="/th/pricing/#sculptra-seoul">ดูราคา</a></p>
     <div class="why-strip"><div><strong>แพทย์ผิวหนังเป็นผู้รักษาคุณ</strong><span>การรักษาของคุณได้รับการวางแผนและดำเนินการโดยแพทย์ผู้เชี่ยวชาญโรคผิวหนังที่ได้รับวุฒิบัตร</span></div><div><strong>ประสบการณ์ด้านการเป็นผู้ฝึกสอนและ KOL</strong><span>Sculptra Master, Thermage FLX TTT Master Trainer, KOL ของ Elravie Re2O และ ADVATx</span></div><div><strong>ประกาศราคาไว้</strong><span>ช่วงราคาอยู่ในหน้าราคา และคุณจะได้รับใบเสนอราคาเป็นลายลักษณ์อักษรก่อนทำหัตถการ</span></div></div>

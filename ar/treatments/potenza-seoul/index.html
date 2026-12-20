@@ -348,6 +348,24 @@ footer a{color:#C9CDD2}
 @media(max-width:800px){.why-grid,.season-grid,.why-strip{grid-template-columns:1fr}.why-grid>div,.why-grid>div:not(:nth-child(3n+1)){padding:22px 0;border-left:0;border-top:1px solid rgba(255,255,255,.14)}}
 @media(max-width:520px){.country-grid{grid-template-columns:1fr}}
 
+.four-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:30px;border-top:1px solid var(--gold)}
+.four-grid>div{padding:24px 24px 24px 0}
+.four-grid>div:not(:first-child){padding-left:24px;border-left:1px solid var(--line)}
+.four-grid h3{font-size:1.1rem;margin:0 0 10px}
+.four-grid p{font-size:.92rem;color:var(--ink-2);margin:0;line-height:1.6}
+.four-grid .four-link{margin-top:12px}
+@media(max-width:900px){.four-grid{grid-template-columns:1fr 1fr}.four-grid>div:nth-child(3){padding-left:0;border-left:0}.four-grid>div{border-top:1px solid var(--line)}}
+@media(max-width:600px){.four-grid{grid-template-columns:1fr}.four-grid>div{padding-left:0!important;border-left:0!important}}
+
+.expect-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0;margin-top:30px;border-top:1px solid var(--gold)}
+.expect-grid>div{padding:24px 24px 24px 0}
+.expect-grid>div:not(:first-child){padding-left:24px;border-left:1px solid var(--line)}
+.expect-grid h3{font-size:1.05rem;margin:0 0 10px}
+.expect-grid p{margin:0;font-size:.95rem;line-height:1.7}
+.expect-fig{margin:30px 0 0;max-width:520px}.expect-fig img{display:block;width:100%;height:auto}
+.expect-note{margin-top:22px;font-size:.82rem;color:var(--muted,#7a6a60)}
+@media(max-width:760px){.expect-grid{grid-template-columns:1fr}.expect-grid>div{padding:20px 0!important;border-left:0!important;border-bottom:1px solid var(--line)}}
+
 .pr-list{border-top:1px solid var(--gold);margin:0 0 34px}.pr-row{display:grid;grid-template-columns:minmax(180px,1fr) 2fr;gap:8px 28px;padding:15px 0;border-bottom:1px solid var(--line);scroll-margin-top:100px}.pr-row a{font-family:var(--serif);font-size:1.08rem;color:var(--ink);text-decoration:none}.pr-row a:hover{color:var(--clay-d)}.pr-row span{color:var(--ink-2);font-size:.95rem}.pr-row:target{background:#F8F1EC}.pr-notes{margin:30px 0 40px}@media(max-width:700px){.pr-row{grid-template-columns:1fr}}
 
 .tx-hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:48px;align-items:start}
@@ -516,6 +534,13 @@ html[lang=ar] *{letter-spacing:0!important}
   </div>
 </div>
 
+<section id="four">
+  <div class="wrap">
+    <p class="eyebrow">قبل أن تقرر</p><h2>الألم والتعافي ومدة النتيجة والسعر</h2>
+    <div class="four-grid"><div><h3>الألم</h3><p>قد يوضع كريم مخدّر قبل العلاج.</p></div><div><h3>التعافي</h3><p>احمرار وتورم ونزف نقطي، يهدأ عادةً خلال أيام</p></div><div><h3>كم تدوم النتيجة</h3><p>لا تحدّد الدراسات وقتًا أو مدة موثوقة لنتيجة فردية. ويراجع طبيبك التغيّر في زيارة المتابعة.</p></div><div><h3>السعر</h3><p>نطاقات الأسعار موجودة في صفحة الأسعار، وتحصل على عرض سعر مكتوب قبل العلاج.</p><p class="four-link"><a href="/ar/pricing/#potenza-seoul">عرض الأسعار</a></p></div></div>
+  </div>
+</section>
+
 <section id="fit">
   <div class="wrap two">
     <div><p class="eyebrow">لمن قد يناسب</p><h2>يستحق النقاش إذا كان لديك</h2><ul class="plain"><li>ندبات حب الشباب والملمس غير المنتظم</li><li>المسام الواسعة</li><li>الأشخاص القادرون على التخطيط لعدة جلسات</li></ul></div>
@@ -540,7 +565,7 @@ html[lang=ar] *{letter-spacing:0!important}
 <section id="price">
   <div class="wrap">
     <p class="eyebrow">طبيبك</p><h2>من يعالجك</h2>
-    <div class="dr"><img src="https://hifuseoul.com/images/site/doctors/yun.webp?v=d4ba25f9d485" alt="د. سانغ يول يون" loading="lazy" decoding="async"><div><h3>د. سانغ يول يون</h3><p class="role">المؤسس والمدير الطبي، طبيب جلدية معتمد (كوريا)</p><p class="body-text" style="margin-top:0">زميل دولي في الأكاديمية الأمريكية للأمراض الجلدية. Sculptra® Master لدى Galderma. Thermage FLX® TTT Master Trainer. وKOL لدى Elravie Re2O و ADVATx. <a href="/ar/gangnam-skin-clinic-cost-itinerary-guide/#doctors">المؤهلات الكاملة</a></p></div></div>
+    <div class="dr"><img src="https://hifuseoul.com/images/site/doctors/yun.webp?v=d4ba25f9d485" alt="د. سانغ يول يون" loading="lazy" decoding="async"><div><h3>د. سانغ يول يون</h3><p class="role">المؤسس والمدير الطبي، طبيب جلدية معتمد (كوريا)</p><p class="body-text" style="margin-top:0">زميل دولي في الأكاديمية الأمريكية للأمراض الجلدية. Sculptra® Master لدى Galderma. Thermage FLX® TTT Master Trainer. وKOL لدى Elravie Re2O و ADVATx. <a href="/ar/about/#doctors">المؤهلات الكاملة</a></p></div></div>
     <p class="price-note">الأسعار مدرجة في صفحة الأسعار. يُؤكَّد المبلغ النهائي بعد الفحص، وتحصل أولًا على عرض سعر مكتوب.</p>
     <p><a class="btn ghost" href="/ar/pricing/#potenza-seoul">عرض الأسعار</a></p>
     <div class="why-strip"><div><strong>يعالجك طبيب جلدية</strong><span>يخطّط لعلاجك وينفّذه طبيب جلدية معتمد.</span></div><div><strong>خبرة التدريب و KOL</strong><span>Sculptra Master، و Thermage FLX TTT Master Trainer، و KOL لدى Elravie Re2O و ADVATx.</span></div><div><strong>أسعار معلنة</strong><span>نطاقات الأسعار موجودة في صفحة الأسعار، وتحصل على عرض سعر مكتوب قبل العلاج.</span></div></div>

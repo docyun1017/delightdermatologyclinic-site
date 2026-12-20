@@ -348,6 +348,24 @@ footer a{color:#C9CDD2}
 @media(max-width:800px){.why-grid,.season-grid,.why-strip{grid-template-columns:1fr}.why-grid>div,.why-grid>div:not(:nth-child(3n+1)){padding:22px 0;border-left:0;border-top:1px solid rgba(255,255,255,.14)}}
 @media(max-width:520px){.country-grid{grid-template-columns:1fr}}
 
+.four-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:30px;border-top:1px solid var(--gold)}
+.four-grid>div{padding:24px 24px 24px 0}
+.four-grid>div:not(:first-child){padding-left:24px;border-left:1px solid var(--line)}
+.four-grid h3{font-size:1.1rem;margin:0 0 10px}
+.four-grid p{font-size:.92rem;color:var(--ink-2);margin:0;line-height:1.6}
+.four-grid .four-link{margin-top:12px}
+@media(max-width:900px){.four-grid{grid-template-columns:1fr 1fr}.four-grid>div:nth-child(3){padding-left:0;border-left:0}.four-grid>div{border-top:1px solid var(--line)}}
+@media(max-width:600px){.four-grid{grid-template-columns:1fr}.four-grid>div{padding-left:0!important;border-left:0!important}}
+
+.expect-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0;margin-top:30px;border-top:1px solid var(--gold)}
+.expect-grid>div{padding:24px 24px 24px 0}
+.expect-grid>div:not(:first-child){padding-left:24px;border-left:1px solid var(--line)}
+.expect-grid h3{font-size:1.05rem;margin:0 0 10px}
+.expect-grid p{margin:0;font-size:.95rem;line-height:1.7}
+.expect-fig{margin:30px 0 0;max-width:520px}.expect-fig img{display:block;width:100%;height:auto}
+.expect-note{margin-top:22px;font-size:.82rem;color:var(--muted,#7a6a60)}
+@media(max-width:760px){.expect-grid{grid-template-columns:1fr}.expect-grid>div{padding:20px 0!important;border-left:0!important;border-bottom:1px solid var(--line)}}
+
 .pr-list{border-top:1px solid var(--gold);margin:0 0 34px}.pr-row{display:grid;grid-template-columns:minmax(180px,1fr) 2fr;gap:8px 28px;padding:15px 0;border-bottom:1px solid var(--line);scroll-margin-top:100px}.pr-row a{font-family:var(--serif);font-size:1.08rem;color:var(--ink);text-decoration:none}.pr-row a:hover{color:var(--clay-d)}.pr-row span{color:var(--ink-2);font-size:.95rem}.pr-row:target{background:#F8F1EC}.pr-notes{margin:30px 0 40px}@media(max-width:700px){.pr-row{grid-template-columns:1fr}}
 
 .tx-hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:48px;align-items:start}
@@ -516,6 +534,13 @@ html[lang=ar] *{letter-spacing:0!important}
   </div>
 </div>
 
+<section id="four">
+  <div class="wrap">
+    <p class="eyebrow">做決定之前</p><h2>疼痛、恢復、維持時間與價格</h2>
+    <div class="four-grid"><div><h3>疼痛</h3><p>療程前，醫師會與您一起規劃止痛方式，例如在有幫助時使用麻醉藥膏。</p></div><div><h3>恢復期</h3><p>肩膀：當天即可。臀部：48至72小時內避免久坐</p></div><div><h3>效果維持時間</h3><p>最終外觀約在2週後穩定。</p></div><div><h3>價格</h3><p>價格區間列在價格頁面上，療程前會提供書面報價。</p><p class="four-link"><a href="/zh-hant/pricing/#body-filler-seoul">查看價格</a></p></div></div>
+  </div>
+</section>
+
 <section id="fit">
   <div class="wrap two">
     <div><p class="eyebrow">可能適合的對象</p><h2>若您有以下情況，值得討論</h2><ul class="plain"><li>肩膀較窄或較平</li><li>減重後臀部份量流失</li></ul></div>
@@ -533,7 +558,7 @@ html[lang=ar] *{letter-spacing:0!important}
 <section id="price">
   <div class="wrap">
     <p class="eyebrow">您的醫師</p><h2>由誰為您治療</h2>
-    <div class="dr"><img src="https://hifuseoul.com/images/site/doctors/yun.webp?v=d4ba25f9d485" alt="尹相烈醫師" loading="lazy" decoding="async"><div><h3>尹相烈醫師</h3><p class="role">創辦人暨醫療總監，韓國皮膚科專科醫師</p><p class="body-text" style="margin-top:0">美國皮膚科醫學會國際會士（International Fellow）。Galderma Sculptra® Master。Thermage FLX® TTT Master Trainer。Elravie Re2O 與 ADVATx 的 KOL。<a href="/zh-hant/gangnam-skin-clinic-cost-itinerary-guide/#doctors">完整資歷</a></p></div></div>
+    <div class="dr"><img src="https://hifuseoul.com/images/site/doctors/yun.webp?v=d4ba25f9d485" alt="尹相烈醫師" loading="lazy" decoding="async"><div><h3>尹相烈醫師</h3><p class="role">創辦人暨醫療總監，韓國皮膚科專科醫師</p><p class="body-text" style="margin-top:0">美國皮膚科醫學會國際會士（International Fellow）。Galderma Sculptra® Master。Thermage FLX® TTT Master Trainer。Elravie Re2O 與 ADVATx 的 KOL。<a href="/zh-hant/about/#doctors">完整資歷</a></p></div></div>
     <p class="price-note">價格整理在價格頁面上。最終金額在檢查後確認，並會先提供書面報價。</p>
     <p><a class="btn ghost" href="/zh-hant/pricing/#body-filler-seoul">查看價格</a></p>
     <div class="why-strip"><div><strong>由皮膚科醫師為您治療</strong><span>您的療程由皮膚科專科醫師規劃並親自執行。</span></div><div><strong>培訓講師與 KOL 經歷</strong><span>Sculptra Master、Thermage FLX TTT Master Trainer、Elravie Re2O 與 ADVATx 的 KOL。</span></div><div><strong>公開價格</strong><span>價格區間列在價格頁面上，療程前會提供書面報價。</span></div></div>

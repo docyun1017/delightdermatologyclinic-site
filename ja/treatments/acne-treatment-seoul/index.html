@@ -317,7 +317,7 @@ footer a{color:#C9CDD2}
 .hero-full .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
 @media(max-width:900px){section{padding:84px 0}.hero-full{min-height:82vh}.hero-full .hero-copy{padding-bottom:48px}nav a{letter-spacing:.12em}}
 
-.sig-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;margin-top:36px}
+.sig-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:36px}
 .sig-card{display:flex;flex-direction:column;text-decoration:none;color:inherit;background:#fff;border:1px solid var(--line);transition:border-color .15s,transform .15s}
 .sig-card:hover{border-color:var(--clay);transform:translateY(-2px)}
 .sig-card .sig-img{aspect-ratio:1/1;background:var(--paper-2);display:flex;align-items:center;justify-content:center;overflow:hidden}
@@ -325,7 +325,7 @@ footer a{color:#C9CDD2}
 .sig-card .sig-body{padding:16px 16px 18px}
 .sig-card h3{font-size:1.15rem;margin:0 0 8px}
 .sig-card p{font-size:.88rem;color:var(--ink-2);margin:0;line-height:1.5}
-.sig-card .sig-price{margin-top:10px;font-size:.8rem;color:var(--clay);letter-spacing:.02em}
+.sig-more{margin-top:26px}.sig-card .sig-price{margin-top:10px;font-size:.8rem;color:var(--clay);letter-spacing:.02em}
 .why-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:36px;border-top:1px solid var(--gold)}
 .why-grid>div{padding:26px 28px 26px 0}
 .why-grid>div:not(:nth-child(3n+1)){padding-left:28px;border-left:1px solid rgba(255,255,255,.14)}
@@ -335,7 +335,7 @@ footer a{color:#C9CDD2}
 .season-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:32px}
 .season-grid h3{font-size:1.1rem;margin:0 0 8px}
 .season-grid p{font-size:.93rem;color:var(--ink-2);margin:0}
-.country-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:28px}
+.country-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
 .country-grid>div{background:#fff;border:1px solid var(--line);padding:20px}
 .country-grid h3{font-size:1.05rem;margin:0 0 8px;color:var(--ink)}
 .country-grid p{font-size:.9rem;color:var(--ink-2);margin:0}
@@ -347,6 +347,8 @@ footer a{color:#C9CDD2}
 @media(max-width:1000px){.sig-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.country-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:800px){.why-grid,.season-grid,.why-strip{grid-template-columns:1fr}.why-grid>div,.why-grid>div:not(:nth-child(3n+1)){padding:22px 0;border-left:0;border-top:1px solid rgba(255,255,255,.14)}}
 @media(max-width:520px){.country-grid{grid-template-columns:1fr}}
+
+.pr-list{border-top:1px solid var(--gold);margin:0 0 34px}.pr-row{display:grid;grid-template-columns:minmax(180px,1fr) 2fr;gap:8px 28px;padding:15px 0;border-bottom:1px solid var(--line);scroll-margin-top:100px}.pr-row a{font-family:var(--serif);font-size:1.08rem;color:var(--ink);text-decoration:none}.pr-row a:hover{color:var(--clay-d)}.pr-row span{color:var(--ink-2);font-size:.95rem}.pr-row:target{background:#F8F1EC}.pr-notes{margin:30px 0 40px}@media(max-width:700px){.pr-row{grid-template-columns:1fr}}
 
 .tx-hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:48px;align-items:start}
 .tx-hero .devimg{margin:0;background:var(--paper-2);border:1px solid var(--line);aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;overflow:hidden}
@@ -459,45 +461,26 @@ footer a{color:#C9CDD2}
 .hero-full .btn:hover{background:var(--gold);border-color:var(--gold);color:#111}
 .hero-full .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
 @media(max-width:900px){section{padding:84px 0}.hero-full{min-height:82vh}.hero-full .hero-copy{padding-bottom:48px}nav a{letter-spacing:.12em}}
-/* lang-menu */
-.lang{position:relative;margin-left:14px;font-size:.8rem;letter-spacing:.06em}
-.lang summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:6px;padding:8px 10px;border:1px solid var(--line);color:var(--ink)}
-.lang summary::-webkit-details-marker{display:none}
-.lang summary svg{width:16px;height:16px}
-.lang ul{position:absolute;right:0;top:calc(100% + 6px);z-index:40;list-style:none;margin:0;padding:6px 0;background:#fff;border:1px solid var(--line);box-shadow:0 10px 30px rgba(0,0,0,.10);min-width:170px}
-.lang li a{display:block;padding:8px 16px;text-decoration:none;color:var(--ink);letter-spacing:0;font-size:.9rem}
-.lang li a:hover,.lang li a[aria-current]{background:var(--paper-2)}
-[dir=rtl] .lang{margin-left:0;margin-right:14px}[dir=rtl] .lang ul{right:auto;left:0}
-[dir=rtl] .cta-bar{right:auto;left:16px}
-@media(max-width:900px){[dir=rtl] .cta-bar{left:8px}}
-/* lang-menu */
-.lang{position:relative;margin-left:14px;font-size:.8rem;letter-spacing:.06em}
-.lang summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:6px;padding:8px 10px;border:1px solid var(--line);color:var(--ink)}
-.lang summary::-webkit-details-marker{display:none}
-.lang summary svg{width:16px;height:16px}
-.lang ul{position:absolute;right:0;top:calc(100% + 6px);z-index:40;list-style:none;margin:0;padding:6px 0;background:#fff;border:1px solid var(--line);box-shadow:0 10px 30px rgba(0,0,0,.10);min-width:170px}
-.lang li a{display:block;padding:8px 16px;text-decoration:none;color:var(--ink);letter-spacing:0;font-size:.9rem}
-.lang li a:hover,.lang li a[aria-current]{background:var(--paper-2)}
-.lang summary::after{content:none!important;display:none}
-@media(max-width:600px){.lang{margin-left:8px}.lang summary{padding:6px 7px;gap:4px}.lang summary span{font-size:.72rem}header .btn{padding:10px 12px;font-size:.62rem;letter-spacing:.08em;white-space:nowrap}}
-[dir=rtl] .lang{margin-left:0;margin-right:14px}[dir=rtl] .lang ul{right:auto;left:0}
-[dir=rtl] .cta-bar{right:auto;left:16px}
-@media(max-width:900px){[dir=rtl] .cta-bar{left:8px}}
 /* type-A */:root{--serif:'Lora','Noto Serif JP',Georgia,serif;--sans:'Mulish','Noto Sans JP',system-ui,-apple-system,sans-serif;--ink-2:#5C4A42}body{font-weight:400!important;font-size:17px;line-height:1.8;color:#2A1F1A}h1,h2,h3{font-family:var(--serif);font-weight:500!important;letter-spacing:0}h1{line-height:1.14!important}h2{line-height:1.2!important}h3{line-height:1.32}p,li,dd,dt,summary,.lead,.body-text,.btn,nav a,.eyebrow{font-family:var(--sans)}.logo{font-family:var(--serif);font-weight:500}.lead{color:#3F302A;line-height:1.75}@media(max-width:600px){body{font-size:16.5px}.lead{font-size:1.05rem}}/* /type-A *//* lang-menu */
-.lang{position:relative;margin-left:14px;font-size:.8rem;letter-spacing:.06em}
-.lang summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:6px;padding:8px 10px;border:1px solid var(--line);color:var(--ink)}
+.lang{position:relative;margin-left:18px;font-size:.78rem;letter-spacing:.14em}
+.lang summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:7px;padding:10px 2px 8px;border:0;border-bottom:1px solid transparent;color:var(--ink);font-weight:500;transition:border-color .2s,color .2s}
+.lang summary:hover,.lang[open] summary{border-bottom-color:var(--gold);color:var(--clay-d)}
 .lang summary::-webkit-details-marker{display:none}
-.lang summary svg{width:16px;height:16px}
-.lang ul{position:absolute;right:0;top:calc(100% + 6px);z-index:40;list-style:none;margin:0;padding:6px 0;background:#fff;border:1px solid var(--line);box-shadow:0 10px 30px rgba(0,0,0,.10);min-width:170px}
-.lang li a{display:block;padding:8px 16px;text-decoration:none;color:var(--ink);letter-spacing:0;font-size:.9rem}
-.lang li a:hover,.lang li a[aria-current]{background:var(--paper-2)}
+.lang summary svg{width:15px;height:15px;opacity:.8}
+.lang summary svg.chev{width:10px;height:10px;transition:transform .2s}
+.lang[open] summary svg.chev{transform:rotate(180deg)}
+.lang ul{position:absolute;right:0;top:calc(100% + 12px);z-index:40;list-style:none;margin:0;padding:10px 0;background:#fff;border:1px solid var(--line);border-top:2px solid var(--gold);box-shadow:0 18px 40px rgba(122,75,50,.14);min-width:220px}
+.lang li a{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:10px 22px;text-decoration:none;color:var(--ink);letter-spacing:0;font-size:.92rem;border-left:2px solid transparent;transition:background .15s,color .15s}
+.lang li a small{font-size:.66rem;letter-spacing:.16em;color:var(--ink-2);opacity:.75}
+.lang li a:hover{background:#F8F1EC;color:var(--clay-d)}
+.lang li a[aria-current]{color:var(--clay-d);border-left-color:var(--gold);background:#FBF6F2}
 .lang summary::after{content:none!important;display:none}
-@media(max-width:600px){.lang{margin-left:8px}.lang summary{padding:6px 7px;gap:4px}.lang summary span{font-size:.72rem}header .btn{padding:10px 12px;font-size:.62rem;letter-spacing:.08em;white-space:nowrap}}
+@media(max-width:600px){.lang{margin-left:10px}.lang summary{padding:8px 0 6px;gap:5px}.lang summary span{font-size:.72rem}header .btn{padding:10px 12px;font-size:.62rem;letter-spacing:.08em;white-space:nowrap}.lang ul{min-width:200px}}
 html[lang=ar] *{letter-spacing:0!important}
-[dir=rtl] .lang{margin-left:0;margin-right:14px}[dir=rtl] .lang ul{right:auto;left:0}
+[dir=rtl] .lang{margin-left:0;margin-right:18px}[dir=rtl] .lang ul{right:auto;left:0}[dir=rtl] .lang li a{border-left:0;border-right:2px solid transparent}[dir=rtl] .lang li a[aria-current]{border-right-color:var(--gold)}
 [dir=rtl] .cta-bar{right:auto;left:16px}
 @media(max-width:900px){[dir=rtl] .cta-bar{left:8px}}
-/* rose */:root{--paper:#FFFFFF;--paper-2:#F8F1EC;--ink:#2A1F1A;--ink-2:#5C4A42;--line:#E8DCD3;--forest:#F6ECE5;--clay:#A87757;--clay-d:#8F5E40;--gold:#C79370;--rose-1:#DDAE8A;--rose-2:#C79370;--rose-3:#A87757;--rose-ink:#7A4B32}body{color:var(--ink)}.btn{background:linear-gradient(135deg,#7A4B32 0%,#9A6748 100%);border-color:#86553A;color:#fff}.btn:hover{background:#6E4129;border-color:#6E4129}.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}.btn.ghost:hover{background:var(--rose-ink);border-color:var(--rose-ink);color:#fff}.logo{display:inline-flex;align-items:center;gap:10px;color:var(--ink)}.logo img{height:38px;width:auto;flex:none}.logo span{color:var(--clay-d)}@media(max-width:600px){.logo img{height:30px}}header{border-bottom:1px solid var(--line)}.dark,.contact{background:#F6ECE5;color:var(--ink)}.dark h2,.dark h3,.contact h2,.contact h3,.ch-title{color:var(--ink)!important}.dark .eyebrow,.contact .eyebrow,.contact dt,.tx-list .n,.tx-list .arr,.contact dd a,.note a,.map a,.why-grid .n{color:var(--clay-d)}.tx-head p,.tx-list p,.contact p,label,.map p{color:var(--ink-2)}.tx-list{border-top-color:rgba(122,75,50,.25)}.tx-list li{border-bottom-color:rgba(122,75,50,.2)}.why-grid{border-top-color:var(--gold)}.why-grid>div:not(:nth-child(3n+1)){border-left-color:rgba(122,75,50,.18)}.why-grid p{opacity:1;color:var(--ink-2)}@media(max-width:900px){.why-grid>div,.why-grid>div:not(:nth-child(3n+1)){border-top-color:rgba(122,75,50,.18)}}input,select,textarea{color:var(--ink);border-bottom-color:rgba(122,75,50,.45)}input:focus,select:focus,textarea:focus{border-color:var(--clay)}.btn.ghost.light{color:var(--ink);border-color:var(--ink)}.btn.ghost.light:hover{background:var(--rose-ink);border-color:var(--rose-ink);color:#fff}.dark a:not(.btn):not(.ch),.contact a:not(.btn):not(.ch){color:var(--clay-d)}.ch-tel .ic{color:var(--ink)}.note{color:var(--ink-2)}.contact .ch,.dark .ch{color:var(--ink)}.cta-bar .ch span{background:var(--rose-ink)}footer{background:#F6ECE5;color:var(--ink-2);border-top:1px solid var(--gold)}footer a{color:var(--clay-d)}.foot-logo{display:block;height:84px;width:auto;margin:0 0 18px}.foot-brand{max-width:620px}.lead{color:#3F302A}.hero-full{background:#3A2A24}.hero-full::after{background:linear-gradient(to top,rgba(52,32,24,.84) 0%,rgba(52,32,24,.46) 38%,rgba(52,32,24,.06) 72%)}.hero-full .eyebrow,.hero-full h1 em{color:var(--rose-1)}.hero-full .btn{background:#fff;color:var(--ink);border-color:#fff}.hero-full .btn:hover{background:var(--rose-1);border-color:var(--rose-1);color:var(--ink)}.hero-full .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}.hero-full .btn.ghost:hover{background:#fff;color:var(--ink)}.steps{border-top-color:var(--gold)}.glance{border-top-color:var(--gold)}.sig-card:hover{border-color:var(--gold)}.sig-card .sig-price{color:var(--clay-d)}.lang ul{box-shadow:0 10px 30px rgba(122,75,50,.12)}:focus-visible{outline-color:var(--clay)}nav a,header .btn{white-space:nowrap}nav ul{gap:24px}nav a{letter-spacing:.1em}.logo{font-size:1.02rem;letter-spacing:.12em;white-space:nowrap}@media(max-width:1320px){nav ul{display:none}}@media(max-width:600px){.logo{font-size:.82rem;letter-spacing:.06em;gap:7px}}/* /rose */</style>
+/* rose */:root{--paper:#FFFFFF;--paper-2:#F8F1EC;--ink:#2A1F1A;--ink-2:#5C4A42;--line:#E8DCD3;--forest:#F6ECE5;--clay:#A87757;--clay-d:#8F5E40;--gold:#C79370;--rose-1:#DDAE8A;--rose-2:#C79370;--rose-3:#A87757;--rose-ink:#7A4B32}body{color:var(--ink)}.btn{background:linear-gradient(135deg,#7A4B32 0%,#9A6748 100%);border-color:#86553A;color:#fff}.btn:hover{background:#6E4129;border-color:#6E4129}.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}.btn.ghost:hover{background:var(--rose-ink);border-color:var(--rose-ink);color:#fff}.logo{display:inline-flex;align-items:center;gap:10px;color:var(--ink)}.logo img{height:38px;width:auto;flex:none}.logo span{color:var(--clay-d)}@media(max-width:600px){.logo img{height:30px}}header{border-bottom:1px solid var(--line)}.dark,.contact{background:#F6ECE5;color:var(--ink)}.dark h2,.dark h3,.contact h2,.contact h3,.ch-title{color:var(--ink)!important}.dark .eyebrow,.contact .eyebrow,.contact dt,.tx-list .n,.tx-list .arr,.contact dd a,.note a,.map a,.why-grid .n{color:var(--clay-d)}.tx-head p,.tx-list p,.contact p,label,.map p{color:var(--ink-2)}.tx-list{border-top-color:rgba(122,75,50,.25)}.tx-list li{border-bottom-color:rgba(122,75,50,.2)}.why-grid{border-top-color:var(--gold)}.why-grid>div:not(:nth-child(3n+1)){border-left-color:rgba(122,75,50,.18)}.why-grid p{opacity:1;color:var(--ink-2)}@media(max-width:900px){.why-grid>div,.why-grid>div:not(:nth-child(3n+1)){border-top-color:rgba(122,75,50,.18)}}input,select,textarea{color:var(--ink);border-bottom-color:rgba(122,75,50,.45)}input:focus,select:focus,textarea:focus{border-color:var(--clay)}.btn.ghost.light{color:var(--ink);border-color:var(--ink)}.btn.ghost.light:hover{background:var(--rose-ink);border-color:var(--rose-ink);color:#fff}.dark a:not(.btn):not(.ch),.contact a:not(.btn):not(.ch){color:var(--clay-d)}.ch-tel .ic{color:var(--ink)}.note{color:var(--ink-2)}.contact .ch,.dark .ch{color:var(--ink)}.cta-bar .ch span{background:var(--rose-ink)}footer{background:#F6ECE5;color:var(--ink-2);border-top:1px solid var(--gold)}footer a{color:var(--clay-d)}.foot-logo{display:block;height:84px;width:auto;margin:0 0 18px}.foot-brand{max-width:620px}.lead{color:#3F302A}.hero-full{background:#3A2A24}.hero-full::after{background:linear-gradient(to top,rgba(52,32,24,.84) 0%,rgba(52,32,24,.46) 38%,rgba(52,32,24,.06) 72%)}.hero-full .eyebrow,.hero-full h1 em{color:var(--rose-1)}.hero-full .btn{background:#fff;color:var(--ink);border-color:#fff}.hero-full .btn:hover{background:var(--rose-1);border-color:var(--rose-1);color:var(--ink)}.hero-full .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}.hero-full .btn.ghost:hover{background:#fff;color:var(--ink)}.steps{border-top-color:var(--gold)}.glance{border-top-color:var(--gold)}.sig-card:hover{border-color:var(--gold)}.sig-card .sig-price{color:var(--clay-d)}.lang ul{box-shadow:0 10px 30px rgba(122,75,50,.12)}:focus-visible{outline-color:var(--clay)}nav a,header .btn{white-space:nowrap}nav ul{gap:24px}nav a{letter-spacing:.1em}.logo{font-size:1.02rem;letter-spacing:.12em;white-space:nowrap}@media(max-width:1320px){.nav{height:auto!important;flex-wrap:wrap;padding-top:12px;row-gap:0}header nav{order:5;width:100%;border-top:1px solid var(--line);margin-top:12px}header nav ul{display:flex!important;gap:24px;overflow-x:auto;padding:11px 0 12px;margin:0;scrollbar-width:none;-webkit-overflow-scrolling:touch}header nav ul::-webkit-scrollbar{display:none}header nav a{font-size:.72rem}}@media(max-width:600px){.logo{font-size:.82rem;letter-spacing:.06em;gap:7px}}/* /rose */</style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MedicalWebPage", "@id": "https://www.delightdermatologyclinic.com/ja/treatments/acne-treatment-seoul/#page", "url": "https://www.delightdermatologyclinic.com/ja/treatments/acne-treatment-seoul/", "name": "ソウル・江南のニキビ治療 | Delight Dermatology", "description": "ソウル・江南のDelight Dermatology Clinicでのニキビ治療:活動性ニキビに対する面皰圧出、ピーリング、レーザー、注射と、1〜7日間の滞在に合わせたプラン。", "inLanguage": "ja", "lastReviewed": "2026-12-20", "reviewedBy": {"@type": "Physician", "name": "ユン・サンヨル医師", "medicalSpecialty": "Dermatology"}, "publisher": {"@id": "https://www.delightdermatologyclinic.com/#clinic"}, "about": {"@id": "https://www.delightdermatologyclinic.com/ja/treatments/acne-treatment-seoul/#procedure"}}, {"@type": "MedicalProcedure", "@id": "https://www.delightdermatologyclinic.com/ja/treatments/acne-treatment-seoul/#procedure", "name": "ニキビ治療", "procedureType": "https://schema.org/TherapeuticProcedure"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://www.delightdermatologyclinic.com/"}, {"@type": "ListItem", "position": 2, "name": "治療メニュー", "item": "https://www.delightdermatologyclinic.com/treatments/"}, {"@type": "ListItem", "position": 3, "name": "ニキビ治療", "item": "https://www.delightdermatologyclinic.com/ja/treatments/acne-treatment-seoul/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ニキビ跡治療とはどう違いますか?", "acceptedAnswer": {"@type": "Answer", "text": "ニキビ治療は活動性のニキビを鎮める治療で、ニキビ跡治療はニキビが落ち着いた後に肌の質感に働きかける治療です。"}}, {"@type": "Question", "name": "短期の滞在でも治療を受けられますか?", "acceptedAnswer": {"@type": "Answer", "text": "はい。ソウルでの滞在日数に合わせてプランを立てます。"}}, {"@type": "Question", "name": "面皰圧出はフェイシャルエステですか?", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。無菌的に行う医療処置です。"}}]}]}</script>
 </head>
 <body>
@@ -506,11 +489,13 @@ html[lang=ar] *{letter-spacing:0!important}
     <a class="logo" href="/ja/"><img src="/assets/brand/delight-symbol.png" alt="" width="39" height="38">Delight <span>Dermatology</span> Clinic</a>
     <nav aria-label="メイン"><ul>
       <li><a href="/ja/treatments/">治療メニュー</a></li>
-      <li><a href="/ja/gangnam-skin-clinic-cost-itinerary-guide/">費用と滞在</a></li>
-      <li><a href="/ja/#doctors">医師紹介</a></li>
-      <li><a href="#contact">お問い合わせ</a></li>
+      <li><a href="/ja/pricing/">料金</a></li>
+      <li><a href="/ja/about/">クリニック紹介</a></li>
+      <li><a href="/ja/visit/">ご来院の案内</a></li>
+      <li><a href="/ja/videos/">動画</a></li>
+      <li><a href="/ja/aftercare/">施術後の注意事項</a></li>
     </ul></nav>
-    <a class="btn" href="#contact">カウンセリングを予約</a><details class="lang"><summary aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Zm-9 9h18M12 3c2.5 2.6 3.7 5.6 3.7 9s-1.2 6.4-3.7 9c-2.5-2.6-3.7-5.6-3.7-9S9.5 5.6 12 3Z"/></svg><span>JA</span></summary><ul><li><a href="/treatments/acne-treatment-seoul/" hreflang="en" lang="en">English</a></li><li><a href="/ko/treatments/acne-treatment-seoul/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/ja/treatments/acne-treatment-seoul/" hreflang="ja" lang="ja" aria-current="true">日本語</a></li><li><a href="/zh-hant/treatments/acne-treatment-seoul/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="/zh-hans/treatments/acne-treatment-seoul/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="/th/treatments/acne-treatment-seoul/" hreflang="th" lang="th">ไทย</a></li><li><a href="/vi/treatments/acne-treatment-seoul/" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="/id/treatments/acne-treatment-seoul/" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="/ar/treatments/acne-treatment-seoul/" hreflang="ar" lang="ar">العربية</a></li><li><a href="/ru/treatments/acne-treatment-seoul/" hreflang="ru" lang="ru">Русский</a></li></ul></details>
+    <a class="btn" href="#contact">カウンセリングを予約</a><details class="lang"><summary aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Zm-9 9h18M12 3c2.5 2.6 3.7 5.6 3.7 9s-1.2 6.4-3.7 9c-2.5-2.6-3.7-5.6-3.7-9S9.5 5.6 12 3Z"/></svg><span>JA</span><svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.3" d="M2.5 4.5 6 8l3.5-3.5"/></svg></summary><ul><li><a href="/treatments/acne-treatment-seoul/" hreflang="en" lang="en"><span>English</span><small>EN</small></a></li><li><a href="/ko/treatments/acne-treatment-seoul/" hreflang="ko" lang="ko"><span>한국어</span><small>KO</small></a></li><li><a href="/ja/treatments/acne-treatment-seoul/" hreflang="ja" lang="ja" aria-current="true"><span>日本語</span><small>JA</small></a></li><li><a href="/zh-hant/treatments/acne-treatment-seoul/" hreflang="zh-Hant" lang="zh-Hant"><span>繁體中文</span><small>TW</small></a></li><li><a href="/zh-hans/treatments/acne-treatment-seoul/" hreflang="zh-Hans" lang="zh-Hans"><span>简体中文</span><small>CN</small></a></li><li><a href="/th/treatments/acne-treatment-seoul/" hreflang="th" lang="th"><span>ไทย</span><small>TH</small></a></li><li><a href="/vi/treatments/acne-treatment-seoul/" hreflang="vi" lang="vi"><span>Tiếng Việt</span><small>VI</small></a></li><li><a href="/id/treatments/acne-treatment-seoul/" hreflang="id" lang="id"><span>Bahasa Indonesia</span><small>ID</small></a></li><li><a href="/ar/treatments/acne-treatment-seoul/" hreflang="ar" lang="ar"><span>العربية</span><small>AR</small></a></li><li><a href="/ru/treatments/acne-treatment-seoul/" hreflang="ru" lang="ru"><span>Русский</span><small>RU</small></a></li></ul></details>
   </div>
 </header>
 <main id="top">
@@ -522,7 +507,7 @@ html[lang=ar] *{letter-spacing:0!important}
       <div>
         <h1>ソウル・江南のニキビ治療</h1>
         <p class="lead">活動性のニキビには、まず医療的なケアが必要です。肌の状態に応じて、面皰圧出、ピーリング、レーザー、光治療、痛みのあるニキビへの注射を組み合わせ、ご自宅で続けるケアもご案内します。</p>
-        <div class="glance"><p class="glance-title">概要 · 価格は付加価値税(VAT)10%別</p><dl><dt>料金</dt><dd>ジェスナーピール+面皰圧出 KRW 100,000〜200,000。その他はお見積もり</dd><dt>回数</dt><dd>通常4〜6回の来院</dd><dt>回復</dt><dd>治療によりなし〜7日</dd><dt>滞在の目安</dt><dd>面皰圧出は1〜2日、導入プログラムは7日以上</dd></dl></div>
+        <div class="glance"><p class="glance-title">概要</p><dl><dt>回数</dt><dd>通常4〜6回の来院</dd><dt>回復</dt><dd>治療によりなし〜7日</dd><dt>滞在の目安</dt><dd>面皰圧出は1〜2日、導入プログラムは7日以上</dd></dl></div>
       </div>
       <figure class="devimg"><img src="https://hifuseoul.com/images/site/devices/gentle_max_pro-1.webp" alt="Candela GentleMax Proレーザー" decoding="async"></figure>
     </div>
@@ -546,11 +531,11 @@ html[lang=ar] *{letter-spacing:0!important}
 
 <section id="price">
   <div class="wrap">
-    <p class="eyebrow">料金と担当医</p><h2>費用と担当する医師</h2>
-    <div class="glance" style="margin-top:24px"><dl><dt>料金</dt><dd>ジェスナーピール+面皰圧出 KRW 100,000〜200,000。その他はお見積もり</dd></dl></div>
-    <p class="price-note">価格はVAT 10%別です。ユン・サンヨル医師が行う治療は、2026年12月1日から10%高くなります。カウンセリング料:ユン・サンヨル医師はKRW 55,000、その他の医師はKRW 33,000(VAT込み)。最終金額は診察後に確定します。</p>
+    <p class="eyebrow">担当医について</p><h2>担当医</h2>
     <div class="dr"><img src="https://hifuseoul.com/images/site/doctors/yun.webp?v=d4ba25f9d485" alt="ユン・サンヨル医師" loading="lazy" decoding="async"><div><h3>ユン・サンヨル医師</h3><p class="role">創設者・総院長、皮膚科専門医(韓国)</p><p class="body-text" style="margin-top:0">米国皮膚科学会 国際フェロー。Galderma Sculptra® Master。Thermage FLX® TTT Master Trainer。Elravie Re2OおよびADVATxのKOL。<a href="/ja/gangnam-skin-clinic-cost-itinerary-guide/#doctors">経歴の詳細</a></p></div></div>
-    <div class="why-strip"><div><strong>皮膚科医が治療します</strong><span>治療は皮膚科専門医が計画し、施術します。</span></div><div><strong>トレーナー・KOLとしての経験</strong><span>Sculptra Master、Thermage FLX TTT Master Trainer、Elravie Re2OおよびADVATxのKOL。</span></div><div><strong>料金を公開</strong><span>VATを別に表示した価格帯を公開し、治療前に書面で見積もりをお渡しします。</span></div></div>
+    <p class="price-note">料金は料金ページにまとめています。最終金額は診察後に確定し、先に書面のお見積もりをお渡しします。</p>
+    <p><a class="btn ghost" href="/ja/pricing/#acne-treatment-seoul">料金を見る</a></p>
+    <div class="why-strip"><div><strong>皮膚科医が治療します</strong><span>治療は皮膚科専門医が計画し、施術します。</span></div><div><strong>トレーナー・KOLとしての経験</strong><span>Sculptra Master、Thermage FLX TTT Master Trainer、Elravie Re2OおよびADVATxのKOL。</span></div><div><strong>料金を公開</strong><span>料金の目安は料金ページにあり、施術前に書面のお見積もりをお渡しします。</span></div></div>
   </div>
 </section>
 

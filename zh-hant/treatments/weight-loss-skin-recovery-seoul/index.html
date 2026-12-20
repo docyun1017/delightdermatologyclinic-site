@@ -317,7 +317,7 @@ footer a{color:#C9CDD2}
 .hero-full .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
 @media(max-width:900px){section{padding:84px 0}.hero-full{min-height:82vh}.hero-full .hero-copy{padding-bottom:48px}nav a{letter-spacing:.12em}}
 
-.sig-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;margin-top:36px}
+.sig-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:36px}
 .sig-card{display:flex;flex-direction:column;text-decoration:none;color:inherit;background:#fff;border:1px solid var(--line);transition:border-color .15s,transform .15s}
 .sig-card:hover{border-color:var(--clay);transform:translateY(-2px)}
 .sig-card .sig-img{aspect-ratio:1/1;background:var(--paper-2);display:flex;align-items:center;justify-content:center;overflow:hidden}
@@ -325,7 +325,7 @@ footer a{color:#C9CDD2}
 .sig-card .sig-body{padding:16px 16px 18px}
 .sig-card h3{font-size:1.15rem;margin:0 0 8px}
 .sig-card p{font-size:.88rem;color:var(--ink-2);margin:0;line-height:1.5}
-.sig-card .sig-price{margin-top:10px;font-size:.8rem;color:var(--clay);letter-spacing:.02em}
+.sig-more{margin-top:26px}.sig-card .sig-price{margin-top:10px;font-size:.8rem;color:var(--clay);letter-spacing:.02em}
 .why-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:36px;border-top:1px solid var(--gold)}
 .why-grid>div{padding:26px 28px 26px 0}
 .why-grid>div:not(:nth-child(3n+1)){padding-left:28px;border-left:1px solid rgba(255,255,255,.14)}
@@ -335,7 +335,7 @@ footer a{color:#C9CDD2}
 .season-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:32px}
 .season-grid h3{font-size:1.1rem;margin:0 0 8px}
 .season-grid p{font-size:.93rem;color:var(--ink-2);margin:0}
-.country-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:28px}
+.country-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
 .country-grid>div{background:#fff;border:1px solid var(--line);padding:20px}
 .country-grid h3{font-size:1.05rem;margin:0 0 8px;color:var(--ink)}
 .country-grid p{font-size:.9rem;color:var(--ink-2);margin:0}
@@ -347,6 +347,8 @@ footer a{color:#C9CDD2}
 @media(max-width:1000px){.sig-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.country-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:800px){.why-grid,.season-grid,.why-strip{grid-template-columns:1fr}.why-grid>div,.why-grid>div:not(:nth-child(3n+1)){padding:22px 0;border-left:0;border-top:1px solid rgba(255,255,255,.14)}}
 @media(max-width:520px){.country-grid{grid-template-columns:1fr}}
+
+.pr-list{border-top:1px solid var(--gold);margin:0 0 34px}.pr-row{display:grid;grid-template-columns:minmax(180px,1fr) 2fr;gap:8px 28px;padding:15px 0;border-bottom:1px solid var(--line);scroll-margin-top:100px}.pr-row a{font-family:var(--serif);font-size:1.08rem;color:var(--ink);text-decoration:none}.pr-row a:hover{color:var(--clay-d)}.pr-row span{color:var(--ink-2);font-size:.95rem}.pr-row:target{background:#F8F1EC}.pr-notes{margin:30px 0 40px}@media(max-width:700px){.pr-row{grid-template-columns:1fr}}
 
 .tx-hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:48px;align-items:start}
 .tx-hero .devimg{margin:0;background:var(--paper-2);border:1px solid var(--line);aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;overflow:hidden}
@@ -459,45 +461,26 @@ footer a{color:#C9CDD2}
 .hero-full .btn:hover{background:var(--gold);border-color:var(--gold);color:#111}
 .hero-full .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
 @media(max-width:900px){section{padding:84px 0}.hero-full{min-height:82vh}.hero-full .hero-copy{padding-bottom:48px}nav a{letter-spacing:.12em}}
-/* lang-menu */
-.lang{position:relative;margin-left:14px;font-size:.8rem;letter-spacing:.06em}
-.lang summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:6px;padding:8px 10px;border:1px solid var(--line);color:var(--ink)}
-.lang summary::-webkit-details-marker{display:none}
-.lang summary svg{width:16px;height:16px}
-.lang ul{position:absolute;right:0;top:calc(100% + 6px);z-index:40;list-style:none;margin:0;padding:6px 0;background:#fff;border:1px solid var(--line);box-shadow:0 10px 30px rgba(0,0,0,.10);min-width:170px}
-.lang li a{display:block;padding:8px 16px;text-decoration:none;color:var(--ink);letter-spacing:0;font-size:.9rem}
-.lang li a:hover,.lang li a[aria-current]{background:var(--paper-2)}
-[dir=rtl] .lang{margin-left:0;margin-right:14px}[dir=rtl] .lang ul{right:auto;left:0}
-[dir=rtl] .cta-bar{right:auto;left:16px}
-@media(max-width:900px){[dir=rtl] .cta-bar{left:8px}}
-/* lang-menu */
-.lang{position:relative;margin-left:14px;font-size:.8rem;letter-spacing:.06em}
-.lang summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:6px;padding:8px 10px;border:1px solid var(--line);color:var(--ink)}
-.lang summary::-webkit-details-marker{display:none}
-.lang summary svg{width:16px;height:16px}
-.lang ul{position:absolute;right:0;top:calc(100% + 6px);z-index:40;list-style:none;margin:0;padding:6px 0;background:#fff;border:1px solid var(--line);box-shadow:0 10px 30px rgba(0,0,0,.10);min-width:170px}
-.lang li a{display:block;padding:8px 16px;text-decoration:none;color:var(--ink);letter-spacing:0;font-size:.9rem}
-.lang li a:hover,.lang li a[aria-current]{background:var(--paper-2)}
-.lang summary::after{content:none!important;display:none}
-@media(max-width:600px){.lang{margin-left:8px}.lang summary{padding:6px 7px;gap:4px}.lang summary span{font-size:.72rem}header .btn{padding:10px 12px;font-size:.62rem;letter-spacing:.08em;white-space:nowrap}}
-[dir=rtl] .lang{margin-left:0;margin-right:14px}[dir=rtl] .lang ul{right:auto;left:0}
-[dir=rtl] .cta-bar{right:auto;left:16px}
-@media(max-width:900px){[dir=rtl] .cta-bar{left:8px}}
 /* type-A */:root{--serif:'Lora','Noto Serif TC',Georgia,serif;--sans:'Mulish','Noto Sans TC',system-ui,-apple-system,sans-serif;--ink-2:#5C4A42}body{font-weight:400!important;font-size:17px;line-height:1.8;color:#2A1F1A}h1,h2,h3{font-family:var(--serif);font-weight:500!important;letter-spacing:0}h1{line-height:1.14!important}h2{line-height:1.2!important}h3{line-height:1.32}p,li,dd,dt,summary,.lead,.body-text,.btn,nav a,.eyebrow{font-family:var(--sans)}.logo{font-family:var(--serif);font-weight:500}.lead{color:#3F302A;line-height:1.75}@media(max-width:600px){body{font-size:16.5px}.lead{font-size:1.05rem}}/* /type-A *//* lang-menu */
-.lang{position:relative;margin-left:14px;font-size:.8rem;letter-spacing:.06em}
-.lang summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:6px;padding:8px 10px;border:1px solid var(--line);color:var(--ink)}
+.lang{position:relative;margin-left:18px;font-size:.78rem;letter-spacing:.14em}
+.lang summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:7px;padding:10px 2px 8px;border:0;border-bottom:1px solid transparent;color:var(--ink);font-weight:500;transition:border-color .2s,color .2s}
+.lang summary:hover,.lang[open] summary{border-bottom-color:var(--gold);color:var(--clay-d)}
 .lang summary::-webkit-details-marker{display:none}
-.lang summary svg{width:16px;height:16px}
-.lang ul{position:absolute;right:0;top:calc(100% + 6px);z-index:40;list-style:none;margin:0;padding:6px 0;background:#fff;border:1px solid var(--line);box-shadow:0 10px 30px rgba(0,0,0,.10);min-width:170px}
-.lang li a{display:block;padding:8px 16px;text-decoration:none;color:var(--ink);letter-spacing:0;font-size:.9rem}
-.lang li a:hover,.lang li a[aria-current]{background:var(--paper-2)}
+.lang summary svg{width:15px;height:15px;opacity:.8}
+.lang summary svg.chev{width:10px;height:10px;transition:transform .2s}
+.lang[open] summary svg.chev{transform:rotate(180deg)}
+.lang ul{position:absolute;right:0;top:calc(100% + 12px);z-index:40;list-style:none;margin:0;padding:10px 0;background:#fff;border:1px solid var(--line);border-top:2px solid var(--gold);box-shadow:0 18px 40px rgba(122,75,50,.14);min-width:220px}
+.lang li a{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:10px 22px;text-decoration:none;color:var(--ink);letter-spacing:0;font-size:.92rem;border-left:2px solid transparent;transition:background .15s,color .15s}
+.lang li a small{font-size:.66rem;letter-spacing:.16em;color:var(--ink-2);opacity:.75}
+.lang li a:hover{background:#F8F1EC;color:var(--clay-d)}
+.lang li a[aria-current]{color:var(--clay-d);border-left-color:var(--gold);background:#FBF6F2}
 .lang summary::after{content:none!important;display:none}
-@media(max-width:600px){.lang{margin-left:8px}.lang summary{padding:6px 7px;gap:4px}.lang summary span{font-size:.72rem}header .btn{padding:10px 12px;font-size:.62rem;letter-spacing:.08em;white-space:nowrap}}
+@media(max-width:600px){.lang{margin-left:10px}.lang summary{padding:8px 0 6px;gap:5px}.lang summary span{font-size:.72rem}header .btn{padding:10px 12px;font-size:.62rem;letter-spacing:.08em;white-space:nowrap}.lang ul{min-width:200px}}
 html[lang=ar] *{letter-spacing:0!important}
-[dir=rtl] .lang{margin-left:0;margin-right:14px}[dir=rtl] .lang ul{right:auto;left:0}
+[dir=rtl] .lang{margin-left:0;margin-right:18px}[dir=rtl] .lang ul{right:auto;left:0}[dir=rtl] .lang li a{border-left:0;border-right:2px solid transparent}[dir=rtl] .lang li a[aria-current]{border-right-color:var(--gold)}
 [dir=rtl] .cta-bar{right:auto;left:16px}
 @media(max-width:900px){[dir=rtl] .cta-bar{left:8px}}
-/* rose */:root{--paper:#FFFFFF;--paper-2:#F8F1EC;--ink:#2A1F1A;--ink-2:#5C4A42;--line:#E8DCD3;--forest:#F6ECE5;--clay:#A87757;--clay-d:#8F5E40;--gold:#C79370;--rose-1:#DDAE8A;--rose-2:#C79370;--rose-3:#A87757;--rose-ink:#7A4B32}body{color:var(--ink)}.btn{background:linear-gradient(135deg,#7A4B32 0%,#9A6748 100%);border-color:#86553A;color:#fff}.btn:hover{background:#6E4129;border-color:#6E4129}.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}.btn.ghost:hover{background:var(--rose-ink);border-color:var(--rose-ink);color:#fff}.logo{display:inline-flex;align-items:center;gap:10px;color:var(--ink)}.logo img{height:38px;width:auto;flex:none}.logo span{color:var(--clay-d)}@media(max-width:600px){.logo img{height:30px}}header{border-bottom:1px solid var(--line)}.dark,.contact{background:#F6ECE5;color:var(--ink)}.dark h2,.dark h3,.contact h2,.contact h3,.ch-title{color:var(--ink)!important}.dark .eyebrow,.contact .eyebrow,.contact dt,.tx-list .n,.tx-list .arr,.contact dd a,.note a,.map a,.why-grid .n{color:var(--clay-d)}.tx-head p,.tx-list p,.contact p,label,.map p{color:var(--ink-2)}.tx-list{border-top-color:rgba(122,75,50,.25)}.tx-list li{border-bottom-color:rgba(122,75,50,.2)}.why-grid{border-top-color:var(--gold)}.why-grid>div:not(:nth-child(3n+1)){border-left-color:rgba(122,75,50,.18)}.why-grid p{opacity:1;color:var(--ink-2)}@media(max-width:900px){.why-grid>div,.why-grid>div:not(:nth-child(3n+1)){border-top-color:rgba(122,75,50,.18)}}input,select,textarea{color:var(--ink);border-bottom-color:rgba(122,75,50,.45)}input:focus,select:focus,textarea:focus{border-color:var(--clay)}.btn.ghost.light{color:var(--ink);border-color:var(--ink)}.btn.ghost.light:hover{background:var(--rose-ink);border-color:var(--rose-ink);color:#fff}.dark a:not(.btn):not(.ch),.contact a:not(.btn):not(.ch){color:var(--clay-d)}.ch-tel .ic{color:var(--ink)}.note{color:var(--ink-2)}.contact .ch,.dark .ch{color:var(--ink)}.cta-bar .ch span{background:var(--rose-ink)}footer{background:#F6ECE5;color:var(--ink-2);border-top:1px solid var(--gold)}footer a{color:var(--clay-d)}.foot-logo{display:block;height:84px;width:auto;margin:0 0 18px}.foot-brand{max-width:620px}.lead{color:#3F302A}.hero-full{background:#3A2A24}.hero-full::after{background:linear-gradient(to top,rgba(52,32,24,.84) 0%,rgba(52,32,24,.46) 38%,rgba(52,32,24,.06) 72%)}.hero-full .eyebrow,.hero-full h1 em{color:var(--rose-1)}.hero-full .btn{background:#fff;color:var(--ink);border-color:#fff}.hero-full .btn:hover{background:var(--rose-1);border-color:var(--rose-1);color:var(--ink)}.hero-full .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}.hero-full .btn.ghost:hover{background:#fff;color:var(--ink)}.steps{border-top-color:var(--gold)}.glance{border-top-color:var(--gold)}.sig-card:hover{border-color:var(--gold)}.sig-card .sig-price{color:var(--clay-d)}.lang ul{box-shadow:0 10px 30px rgba(122,75,50,.12)}:focus-visible{outline-color:var(--clay)}nav a,header .btn{white-space:nowrap}nav ul{gap:24px}nav a{letter-spacing:.1em}.logo{font-size:1.02rem;letter-spacing:.12em;white-space:nowrap}@media(max-width:1320px){nav ul{display:none}}@media(max-width:600px){.logo{font-size:.82rem;letter-spacing:.06em;gap:7px}}/* /rose */</style>
+/* rose */:root{--paper:#FFFFFF;--paper-2:#F8F1EC;--ink:#2A1F1A;--ink-2:#5C4A42;--line:#E8DCD3;--forest:#F6ECE5;--clay:#A87757;--clay-d:#8F5E40;--gold:#C79370;--rose-1:#DDAE8A;--rose-2:#C79370;--rose-3:#A87757;--rose-ink:#7A4B32}body{color:var(--ink)}.btn{background:linear-gradient(135deg,#7A4B32 0%,#9A6748 100%);border-color:#86553A;color:#fff}.btn:hover{background:#6E4129;border-color:#6E4129}.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}.btn.ghost:hover{background:var(--rose-ink);border-color:var(--rose-ink);color:#fff}.logo{display:inline-flex;align-items:center;gap:10px;color:var(--ink)}.logo img{height:38px;width:auto;flex:none}.logo span{color:var(--clay-d)}@media(max-width:600px){.logo img{height:30px}}header{border-bottom:1px solid var(--line)}.dark,.contact{background:#F6ECE5;color:var(--ink)}.dark h2,.dark h3,.contact h2,.contact h3,.ch-title{color:var(--ink)!important}.dark .eyebrow,.contact .eyebrow,.contact dt,.tx-list .n,.tx-list .arr,.contact dd a,.note a,.map a,.why-grid .n{color:var(--clay-d)}.tx-head p,.tx-list p,.contact p,label,.map p{color:var(--ink-2)}.tx-list{border-top-color:rgba(122,75,50,.25)}.tx-list li{border-bottom-color:rgba(122,75,50,.2)}.why-grid{border-top-color:var(--gold)}.why-grid>div:not(:nth-child(3n+1)){border-left-color:rgba(122,75,50,.18)}.why-grid p{opacity:1;color:var(--ink-2)}@media(max-width:900px){.why-grid>div,.why-grid>div:not(:nth-child(3n+1)){border-top-color:rgba(122,75,50,.18)}}input,select,textarea{color:var(--ink);border-bottom-color:rgba(122,75,50,.45)}input:focus,select:focus,textarea:focus{border-color:var(--clay)}.btn.ghost.light{color:var(--ink);border-color:var(--ink)}.btn.ghost.light:hover{background:var(--rose-ink);border-color:var(--rose-ink);color:#fff}.dark a:not(.btn):not(.ch),.contact a:not(.btn):not(.ch){color:var(--clay-d)}.ch-tel .ic{color:var(--ink)}.note{color:var(--ink-2)}.contact .ch,.dark .ch{color:var(--ink)}.cta-bar .ch span{background:var(--rose-ink)}footer{background:#F6ECE5;color:var(--ink-2);border-top:1px solid var(--gold)}footer a{color:var(--clay-d)}.foot-logo{display:block;height:84px;width:auto;margin:0 0 18px}.foot-brand{max-width:620px}.lead{color:#3F302A}.hero-full{background:#3A2A24}.hero-full::after{background:linear-gradient(to top,rgba(52,32,24,.84) 0%,rgba(52,32,24,.46) 38%,rgba(52,32,24,.06) 72%)}.hero-full .eyebrow,.hero-full h1 em{color:var(--rose-1)}.hero-full .btn{background:#fff;color:var(--ink);border-color:#fff}.hero-full .btn:hover{background:var(--rose-1);border-color:var(--rose-1);color:var(--ink)}.hero-full .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}.hero-full .btn.ghost:hover{background:#fff;color:var(--ink)}.steps{border-top-color:var(--gold)}.glance{border-top-color:var(--gold)}.sig-card:hover{border-color:var(--gold)}.sig-card .sig-price{color:var(--clay-d)}.lang ul{box-shadow:0 10px 30px rgba(122,75,50,.12)}:focus-visible{outline-color:var(--clay)}nav a,header .btn{white-space:nowrap}nav ul{gap:24px}nav a{letter-spacing:.1em}.logo{font-size:1.02rem;letter-spacing:.12em;white-space:nowrap}@media(max-width:1320px){.nav{height:auto!important;flex-wrap:wrap;padding-top:12px;row-gap:0}header nav{order:5;width:100%;border-top:1px solid var(--line);margin-top:12px}header nav ul{display:flex!important;gap:24px;overflow-x:auto;padding:11px 0 12px;margin:0;scrollbar-width:none;-webkit-overflow-scrolling:touch}header nav ul::-webkit-scrollbar{display:none}header nav a{font-size:.72rem}}@media(max-width:600px){.logo{font-size:.82rem;letter-spacing:.06em;gap:7px}}/* /rose */</style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MedicalWebPage", "@id": "https://www.delightdermatologyclinic.com/zh-hant/treatments/weight-loss-skin-recovery-seoul/#page", "url": "https://www.delightdermatologyclinic.com/zh-hant/treatments/weight-loss-skin-recovery-seoul/", "name": "減重後的肌膚修復 | Delight Dermatology 首爾", "description": "Delight Dermatology 首爾的減重後肌膚修復：醫療減重後的臉部與身體療程規劃，KRW 250,000 起，採分階段方案。", "inLanguage": "zh-Hant", "lastReviewed": "2026-12-20", "reviewedBy": {"@type": "Physician", "name": "尹相烈醫師", "medicalSpecialty": "Dermatology"}, "publisher": {"@id": "https://www.delightdermatologyclinic.com/#clinic"}, "about": {"@id": "https://www.delightdermatologyclinic.com/zh-hant/treatments/weight-loss-skin-recovery-seoul/#procedure"}}, {"@type": "MedicalProcedure", "@id": "https://www.delightdermatologyclinic.com/zh-hant/treatments/weight-loss-skin-recovery-seoul/#procedure", "name": "減重後的肌膚修復", "procedureType": "https://schema.org/TherapeuticProcedure"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首頁", "item": "https://www.delightdermatologyclinic.com/"}, {"@type": "ListItem", "position": 2, "name": "療程項目", "item": "https://www.delightdermatologyclinic.com/treatments/"}, {"@type": "ListItem", "position": 3, "name": "減重後的肌膚修復", "item": "https://www.delightdermatologyclinic.com/zh-hant/treatments/weight-loss-skin-recovery-seoul/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "一次治療就能同時改善臉部與身體嗎？", "acceptedAnswer": {"@type": "Answer", "text": "不能。多數方案會在多次就診中分階段進行。"}}, {"@type": "Question", "name": "我應該先停用減重藥物嗎？", "acceptedAnswer": {"@type": "Answer", "text": "請詢問開立處方的醫師。我們會以穩定的體重為前提進行規劃。"}}, {"@type": "Question", "name": "什麼情況下應該等待？", "acceptedAnswer": {"@type": "Answer", "text": "若您的體重仍在快速變化，或旅行前沒有時間恢復。"}}]}]}</script>
 </head>
 <body>
@@ -506,11 +489,13 @@ html[lang=ar] *{letter-spacing:0!important}
     <a class="logo" href="/zh-hant/"><img src="/assets/brand/delight-symbol.png" alt="" width="39" height="38">Delight <span>Dermatology</span> Clinic</a>
     <nav aria-label="主選單"><ul>
       <li><a href="/zh-hant/treatments/">療程項目</a></li>
-      <li><a href="/zh-hant/gangnam-skin-clinic-cost-itinerary-guide/">費用與停留天數</a></li>
-      <li><a href="/zh-hant/#doctors">醫師團隊</a></li>
-      <li><a href="#contact">聯絡我們</a></li>
+      <li><a href="/zh-hant/pricing/">價格</a></li>
+      <li><a href="/zh-hant/about/">關於我們</a></li>
+      <li><a href="/zh-hant/visit/">來訪指南</a></li>
+      <li><a href="/zh-hant/videos/">影片</a></li>
+      <li><a href="/zh-hant/aftercare/">術後注意事項</a></li>
     </ul></nav>
-    <a class="btn" href="#contact">預約諮詢</a><details class="lang"><summary aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Zm-9 9h18M12 3c2.5 2.6 3.7 5.6 3.7 9s-1.2 6.4-3.7 9c-2.5-2.6-3.7-5.6-3.7-9S9.5 5.6 12 3Z"/></svg><span>繁中</span></summary><ul><li><a href="/treatments/weight-loss-skin-recovery-seoul/" hreflang="en" lang="en">English</a></li><li><a href="/ko/treatments/weight-loss-skin-recovery-seoul/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/ja/treatments/weight-loss-skin-recovery-seoul/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/zh-hant/treatments/weight-loss-skin-recovery-seoul/" hreflang="zh-Hant" lang="zh-Hant" aria-current="true">繁體中文</a></li><li><a href="/zh-hans/treatments/weight-loss-skin-recovery-seoul/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="/th/treatments/weight-loss-skin-recovery-seoul/" hreflang="th" lang="th">ไทย</a></li><li><a href="/vi/treatments/weight-loss-skin-recovery-seoul/" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="/id/treatments/weight-loss-skin-recovery-seoul/" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="/ar/treatments/weight-loss-skin-recovery-seoul/" hreflang="ar" lang="ar">العربية</a></li><li><a href="/ru/treatments/weight-loss-skin-recovery-seoul/" hreflang="ru" lang="ru">Русский</a></li></ul></details>
+    <a class="btn" href="#contact">預約諮詢</a><details class="lang"><summary aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Zm-9 9h18M12 3c2.5 2.6 3.7 5.6 3.7 9s-1.2 6.4-3.7 9c-2.5-2.6-3.7-5.6-3.7-9S9.5 5.6 12 3Z"/></svg><span>繁中</span><svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.3" d="M2.5 4.5 6 8l3.5-3.5"/></svg></summary><ul><li><a href="/treatments/weight-loss-skin-recovery-seoul/" hreflang="en" lang="en"><span>English</span><small>EN</small></a></li><li><a href="/ko/treatments/weight-loss-skin-recovery-seoul/" hreflang="ko" lang="ko"><span>한국어</span><small>KO</small></a></li><li><a href="/ja/treatments/weight-loss-skin-recovery-seoul/" hreflang="ja" lang="ja"><span>日本語</span><small>JA</small></a></li><li><a href="/zh-hant/treatments/weight-loss-skin-recovery-seoul/" hreflang="zh-Hant" lang="zh-Hant" aria-current="true"><span>繁體中文</span><small>TW</small></a></li><li><a href="/zh-hans/treatments/weight-loss-skin-recovery-seoul/" hreflang="zh-Hans" lang="zh-Hans"><span>简体中文</span><small>CN</small></a></li><li><a href="/th/treatments/weight-loss-skin-recovery-seoul/" hreflang="th" lang="th"><span>ไทย</span><small>TH</small></a></li><li><a href="/vi/treatments/weight-loss-skin-recovery-seoul/" hreflang="vi" lang="vi"><span>Tiếng Việt</span><small>VI</small></a></li><li><a href="/id/treatments/weight-loss-skin-recovery-seoul/" hreflang="id" lang="id"><span>Bahasa Indonesia</span><small>ID</small></a></li><li><a href="/ar/treatments/weight-loss-skin-recovery-seoul/" hreflang="ar" lang="ar"><span>العربية</span><small>AR</small></a></li><li><a href="/ru/treatments/weight-loss-skin-recovery-seoul/" hreflang="ru" lang="ru"><span>Русский</span><small>RU</small></a></li></ul></details>
   </div>
 </header>
 <main id="top">
@@ -522,7 +507,7 @@ html[lang=ar] *{letter-spacing:0!important}
       <div>
         <h1>首爾江南減重後的臉部與身體修復</h1>
         <p class="lead">快速減重（包括使用 GLP-1 藥物）可能使臉部凹陷、皮膚鬆弛。我們會在您的體重與用藥穩定後，規劃膠原蛋白、份量與緊緻療程。</p>
-        <div class="glance"><p class="glance-title">重點摘要 · 價格未含10%附加價值稅（VAT）</p><dl><dt>價格</dt><dd>KRW 250,000 至 7,500,000，依方案而定</dd><dt>次數</dt><dd>分階段；評估後決定</dd><dt>恢復期</dt><dd>依方案而異；可能出現瘀青或腫脹</dd><dt>建議停留</dt><dd>請在方案確定後再選擇旅行日期</dd></dl></div>
+        <div class="glance"><p class="glance-title">重點一覽</p><dl><dt>次數</dt><dd>分階段；評估後決定</dd><dt>恢復期</dt><dd>依方案而異；可能出現瘀青或腫脹</dd><dt>建議停留</dt><dd>請在方案確定後再選擇旅行日期</dd></dl></div>
       </div>
       
     </div>
@@ -546,11 +531,11 @@ html[lang=ar] *{letter-spacing:0!important}
 
 <section id="price">
   <div class="wrap">
-    <p class="eyebrow">價格與醫師</p><h2>費用，以及為您治療的醫師</h2>
-    <div class="glance" style="margin-top:24px"><dl><dt>價格</dt><dd>KRW 250,000 至 7,500,000，依方案而定</dd></dl></div>
-    <p class="price-note">價格未含10%附加價值稅（VAT）。自2026年12月1日起，由尹相烈醫師執行的療程價格高出10%。諮詢費：尹相烈醫師 KRW 55,000，其他醫師 KRW 33,000（含 VAT）。最終金額會在檢查後確認。</p>
+    <p class="eyebrow">您的醫師</p><h2>由誰為您治療</h2>
     <div class="dr"><img src="https://hifuseoul.com/images/site/doctors/yun.webp?v=d4ba25f9d485" alt="尹相烈醫師" loading="lazy" decoding="async"><div><h3>尹相烈醫師</h3><p class="role">創辦人暨醫療總監，韓國皮膚科專科醫師</p><p class="body-text" style="margin-top:0">美國皮膚科醫學會國際會士（International Fellow）。Galderma Sculptra® Master。Thermage FLX® TTT Master Trainer。Elravie Re2O 與 ADVATx 的 KOL。<a href="/zh-hant/gangnam-skin-clinic-cost-itinerary-guide/#doctors">完整資歷</a></p></div></div>
-    <div class="why-strip"><div><strong>由皮膚科醫師為您治療</strong><span>您的療程由皮膚科專科醫師規劃並親自執行。</span></div><div><strong>培訓講師與 KOL 經歷</strong><span>Sculptra Master、Thermage FLX TTT Master Trainer、Elravie Re2O 與 ADVATx 的 KOL。</span></div><div><strong>公開價格</strong><span>價格區間另外標示 VAT，治療前提供書面報價。</span></div></div>
+    <p class="price-note">價格整理在價格頁面上。最終金額在檢查後確認，並會先提供書面報價。</p>
+    <p><a class="btn ghost" href="/zh-hant/pricing/#weight-loss-skin-recovery-seoul">查看價格</a></p>
+    <div class="why-strip"><div><strong>由皮膚科醫師為您治療</strong><span>您的療程由皮膚科專科醫師規劃並親自執行。</span></div><div><strong>培訓講師與 KOL 經歷</strong><span>Sculptra Master、Thermage FLX TTT Master Trainer、Elravie Re2O 與 ADVATx 的 KOL。</span></div><div><strong>公開價格</strong><span>價格區間列在價格頁面上，療程前會提供書面報價。</span></div></div>
   </div>
 </section>
 

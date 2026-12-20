@@ -318,7 +318,7 @@ footer a{color:#C9CDD2}
 .hero-full .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
 @media(max-width:900px){section{padding:84px 0}.hero-full{min-height:82vh}.hero-full .hero-copy{padding-bottom:48px}nav a{letter-spacing:.12em}}
 
-.sig-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;margin-top:36px}
+.sig-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:36px}
 .sig-card{display:flex;flex-direction:column;text-decoration:none;color:inherit;background:#fff;border:1px solid var(--line);transition:border-color .15s,transform .15s}
 .sig-card:hover{border-color:var(--clay);transform:translateY(-2px)}
 .sig-card .sig-img{aspect-ratio:1/1;background:var(--paper-2);display:flex;align-items:center;justify-content:center;overflow:hidden}
@@ -326,7 +326,7 @@ footer a{color:#C9CDD2}
 .sig-card .sig-body{padding:16px 16px 18px}
 .sig-card h3{font-size:1.15rem;margin:0 0 8px}
 .sig-card p{font-size:.88rem;color:var(--ink-2);margin:0;line-height:1.5}
-.sig-card .sig-price{margin-top:10px;font-size:.8rem;color:var(--clay);letter-spacing:.02em}
+.sig-more{margin-top:26px}.sig-card .sig-price{margin-top:10px;font-size:.8rem;color:var(--clay);letter-spacing:.02em}
 .why-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:36px;border-top:1px solid var(--gold)}
 .why-grid>div{padding:26px 28px 26px 0}
 .why-grid>div:not(:nth-child(3n+1)){padding-left:28px;border-left:1px solid rgba(255,255,255,.14)}
@@ -336,7 +336,7 @@ footer a{color:#C9CDD2}
 .season-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:32px}
 .season-grid h3{font-size:1.1rem;margin:0 0 8px}
 .season-grid p{font-size:.93rem;color:var(--ink-2);margin:0}
-.country-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:28px}
+.country-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
 .country-grid>div{background:#fff;border:1px solid var(--line);padding:20px}
 .country-grid h3{font-size:1.05rem;margin:0 0 8px;color:var(--ink)}
 .country-grid p{font-size:.9rem;color:var(--ink-2);margin:0}
@@ -348,6 +348,8 @@ footer a{color:#C9CDD2}
 @media(max-width:1000px){.sig-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.country-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:800px){.why-grid,.season-grid,.why-strip{grid-template-columns:1fr}.why-grid>div,.why-grid>div:not(:nth-child(3n+1)){padding:22px 0;border-left:0;border-top:1px solid rgba(255,255,255,.14)}}
 @media(max-width:520px){.country-grid{grid-template-columns:1fr}}
+
+.pr-list{border-top:1px solid var(--gold);margin:0 0 34px}.pr-row{display:grid;grid-template-columns:minmax(180px,1fr) 2fr;gap:8px 28px;padding:15px 0;border-bottom:1px solid var(--line);scroll-margin-top:100px}.pr-row a{font-family:var(--serif);font-size:1.08rem;color:var(--ink);text-decoration:none}.pr-row a:hover{color:var(--clay-d)}.pr-row span{color:var(--ink-2);font-size:.95rem}.pr-row:target{background:#F8F1EC}.pr-notes{margin:30px 0 40px}@media(max-width:700px){.pr-row{grid-template-columns:1fr}}
 
 .tx-hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:48px;align-items:start}
 .tx-hero .devimg{margin:0;background:var(--paper-2);border:1px solid var(--line);aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;overflow:hidden}
@@ -460,45 +462,26 @@ footer a{color:#C9CDD2}
 .hero-full .btn:hover{background:var(--gold);border-color:var(--gold);color:#111}
 .hero-full .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
 @media(max-width:900px){section{padding:84px 0}.hero-full{min-height:82vh}.hero-full .hero-copy{padding-bottom:48px}nav a{letter-spacing:.12em}}
-/* lang-menu */
-.lang{position:relative;margin-left:14px;font-size:.8rem;letter-spacing:.06em}
-.lang summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:6px;padding:8px 10px;border:1px solid var(--line);color:var(--ink)}
-.lang summary::-webkit-details-marker{display:none}
-.lang summary svg{width:16px;height:16px}
-.lang ul{position:absolute;right:0;top:calc(100% + 6px);z-index:40;list-style:none;margin:0;padding:6px 0;background:#fff;border:1px solid var(--line);box-shadow:0 10px 30px rgba(0,0,0,.10);min-width:170px}
-.lang li a{display:block;padding:8px 16px;text-decoration:none;color:var(--ink);letter-spacing:0;font-size:.9rem}
-.lang li a:hover,.lang li a[aria-current]{background:var(--paper-2)}
-[dir=rtl] .lang{margin-left:0;margin-right:14px}[dir=rtl] .lang ul{right:auto;left:0}
-[dir=rtl] .cta-bar{right:auto;left:16px}
-@media(max-width:900px){[dir=rtl] .cta-bar{left:8px}}
-/* lang-menu */
-.lang{position:relative;margin-left:14px;font-size:.8rem;letter-spacing:.06em}
-.lang summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:6px;padding:8px 10px;border:1px solid var(--line);color:var(--ink)}
-.lang summary::-webkit-details-marker{display:none}
-.lang summary svg{width:16px;height:16px}
-.lang ul{position:absolute;right:0;top:calc(100% + 6px);z-index:40;list-style:none;margin:0;padding:6px 0;background:#fff;border:1px solid var(--line);box-shadow:0 10px 30px rgba(0,0,0,.10);min-width:170px}
-.lang li a{display:block;padding:8px 16px;text-decoration:none;color:var(--ink);letter-spacing:0;font-size:.9rem}
-.lang li a:hover,.lang li a[aria-current]{background:var(--paper-2)}
-.lang summary::after{content:none!important;display:none}
-@media(max-width:600px){.lang{margin-left:8px}.lang summary{padding:6px 7px;gap:4px}.lang summary span{font-size:.72rem}header .btn{padding:10px 12px;font-size:.62rem;letter-spacing:.08em;white-space:nowrap}}
-[dir=rtl] .lang{margin-left:0;margin-right:14px}[dir=rtl] .lang ul{right:auto;left:0}
-[dir=rtl] .cta-bar{right:auto;left:16px}
-@media(max-width:900px){[dir=rtl] .cta-bar{left:8px}}
 /* type-A */:root{--serif:'Lora','Nanum Myeongjo',Georgia,serif;--sans:'Mulish','Pretendard',system-ui,-apple-system,sans-serif;--ink-2:#5C4A42}body{font-weight:400!important;font-size:17px;line-height:1.8;color:#2A1F1A}h1,h2,h3{font-family:var(--serif);font-weight:700!important;letter-spacing:0}h1{line-height:1.14!important}h2{line-height:1.2!important}h3{line-height:1.32}p,li,dd,dt,summary,.lead,.body-text,.btn,nav a,.eyebrow{font-family:var(--sans)}.logo{font-family:var(--serif);font-weight:500}.lead{color:#3F302A;line-height:1.75}@media(max-width:600px){body{font-size:16.5px}.lead{font-size:1.05rem}}/* /type-A *//* lang-menu */
-.lang{position:relative;margin-left:14px;font-size:.8rem;letter-spacing:.06em}
-.lang summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:6px;padding:8px 10px;border:1px solid var(--line);color:var(--ink)}
+.lang{position:relative;margin-left:18px;font-size:.78rem;letter-spacing:.14em}
+.lang summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:7px;padding:10px 2px 8px;border:0;border-bottom:1px solid transparent;color:var(--ink);font-weight:500;transition:border-color .2s,color .2s}
+.lang summary:hover,.lang[open] summary{border-bottom-color:var(--gold);color:var(--clay-d)}
 .lang summary::-webkit-details-marker{display:none}
-.lang summary svg{width:16px;height:16px}
-.lang ul{position:absolute;right:0;top:calc(100% + 6px);z-index:40;list-style:none;margin:0;padding:6px 0;background:#fff;border:1px solid var(--line);box-shadow:0 10px 30px rgba(0,0,0,.10);min-width:170px}
-.lang li a{display:block;padding:8px 16px;text-decoration:none;color:var(--ink);letter-spacing:0;font-size:.9rem}
-.lang li a:hover,.lang li a[aria-current]{background:var(--paper-2)}
+.lang summary svg{width:15px;height:15px;opacity:.8}
+.lang summary svg.chev{width:10px;height:10px;transition:transform .2s}
+.lang[open] summary svg.chev{transform:rotate(180deg)}
+.lang ul{position:absolute;right:0;top:calc(100% + 12px);z-index:40;list-style:none;margin:0;padding:10px 0;background:#fff;border:1px solid var(--line);border-top:2px solid var(--gold);box-shadow:0 18px 40px rgba(122,75,50,.14);min-width:220px}
+.lang li a{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:10px 22px;text-decoration:none;color:var(--ink);letter-spacing:0;font-size:.92rem;border-left:2px solid transparent;transition:background .15s,color .15s}
+.lang li a small{font-size:.66rem;letter-spacing:.16em;color:var(--ink-2);opacity:.75}
+.lang li a:hover{background:#F8F1EC;color:var(--clay-d)}
+.lang li a[aria-current]{color:var(--clay-d);border-left-color:var(--gold);background:#FBF6F2}
 .lang summary::after{content:none!important;display:none}
-@media(max-width:600px){.lang{margin-left:8px}.lang summary{padding:6px 7px;gap:4px}.lang summary span{font-size:.72rem}header .btn{padding:10px 12px;font-size:.62rem;letter-spacing:.08em;white-space:nowrap}}
+@media(max-width:600px){.lang{margin-left:10px}.lang summary{padding:8px 0 6px;gap:5px}.lang summary span{font-size:.72rem}header .btn{padding:10px 12px;font-size:.62rem;letter-spacing:.08em;white-space:nowrap}.lang ul{min-width:200px}}
 html[lang=ar] *{letter-spacing:0!important}
-[dir=rtl] .lang{margin-left:0;margin-right:14px}[dir=rtl] .lang ul{right:auto;left:0}
+[dir=rtl] .lang{margin-left:0;margin-right:18px}[dir=rtl] .lang ul{right:auto;left:0}[dir=rtl] .lang li a{border-left:0;border-right:2px solid transparent}[dir=rtl] .lang li a[aria-current]{border-right-color:var(--gold)}
 [dir=rtl] .cta-bar{right:auto;left:16px}
 @media(max-width:900px){[dir=rtl] .cta-bar{left:8px}}
-/* rose */:root{--paper:#FFFFFF;--paper-2:#F8F1EC;--ink:#2A1F1A;--ink-2:#5C4A42;--line:#E8DCD3;--forest:#F6ECE5;--clay:#A87757;--clay-d:#8F5E40;--gold:#C79370;--rose-1:#DDAE8A;--rose-2:#C79370;--rose-3:#A87757;--rose-ink:#7A4B32}body{color:var(--ink)}.btn{background:linear-gradient(135deg,#7A4B32 0%,#9A6748 100%);border-color:#86553A;color:#fff}.btn:hover{background:#6E4129;border-color:#6E4129}.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}.btn.ghost:hover{background:var(--rose-ink);border-color:var(--rose-ink);color:#fff}.logo{display:inline-flex;align-items:center;gap:10px;color:var(--ink)}.logo img{height:38px;width:auto;flex:none}.logo span{color:var(--clay-d)}@media(max-width:600px){.logo img{height:30px}}header{border-bottom:1px solid var(--line)}.dark,.contact{background:#F6ECE5;color:var(--ink)}.dark h2,.dark h3,.contact h2,.contact h3,.ch-title{color:var(--ink)!important}.dark .eyebrow,.contact .eyebrow,.contact dt,.tx-list .n,.tx-list .arr,.contact dd a,.note a,.map a,.why-grid .n{color:var(--clay-d)}.tx-head p,.tx-list p,.contact p,label,.map p{color:var(--ink-2)}.tx-list{border-top-color:rgba(122,75,50,.25)}.tx-list li{border-bottom-color:rgba(122,75,50,.2)}.why-grid{border-top-color:var(--gold)}.why-grid>div:not(:nth-child(3n+1)){border-left-color:rgba(122,75,50,.18)}.why-grid p{opacity:1;color:var(--ink-2)}@media(max-width:900px){.why-grid>div,.why-grid>div:not(:nth-child(3n+1)){border-top-color:rgba(122,75,50,.18)}}input,select,textarea{color:var(--ink);border-bottom-color:rgba(122,75,50,.45)}input:focus,select:focus,textarea:focus{border-color:var(--clay)}.btn.ghost.light{color:var(--ink);border-color:var(--ink)}.btn.ghost.light:hover{background:var(--rose-ink);border-color:var(--rose-ink);color:#fff}.dark a:not(.btn):not(.ch),.contact a:not(.btn):not(.ch){color:var(--clay-d)}.ch-tel .ic{color:var(--ink)}.note{color:var(--ink-2)}.contact .ch,.dark .ch{color:var(--ink)}.cta-bar .ch span{background:var(--rose-ink)}footer{background:#F6ECE5;color:var(--ink-2);border-top:1px solid var(--gold)}footer a{color:var(--clay-d)}.foot-logo{display:block;height:84px;width:auto;margin:0 0 18px}.foot-brand{max-width:620px}.lead{color:#3F302A}.hero-full{background:#3A2A24}.hero-full::after{background:linear-gradient(to top,rgba(52,32,24,.84) 0%,rgba(52,32,24,.46) 38%,rgba(52,32,24,.06) 72%)}.hero-full .eyebrow,.hero-full h1 em{color:var(--rose-1)}.hero-full .btn{background:#fff;color:var(--ink);border-color:#fff}.hero-full .btn:hover{background:var(--rose-1);border-color:var(--rose-1);color:var(--ink)}.hero-full .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}.hero-full .btn.ghost:hover{background:#fff;color:var(--ink)}.steps{border-top-color:var(--gold)}.glance{border-top-color:var(--gold)}.sig-card:hover{border-color:var(--gold)}.sig-card .sig-price{color:var(--clay-d)}.lang ul{box-shadow:0 10px 30px rgba(122,75,50,.12)}:focus-visible{outline-color:var(--clay)}nav a,header .btn{white-space:nowrap}nav ul{gap:24px}nav a{letter-spacing:.1em}.logo{font-size:1.02rem;letter-spacing:.12em;white-space:nowrap}@media(max-width:1320px){nav ul{display:none}}@media(max-width:600px){.logo{font-size:.82rem;letter-spacing:.06em;gap:7px}}/* /rose */</style>
+/* rose */:root{--paper:#FFFFFF;--paper-2:#F8F1EC;--ink:#2A1F1A;--ink-2:#5C4A42;--line:#E8DCD3;--forest:#F6ECE5;--clay:#A87757;--clay-d:#8F5E40;--gold:#C79370;--rose-1:#DDAE8A;--rose-2:#C79370;--rose-3:#A87757;--rose-ink:#7A4B32}body{color:var(--ink)}.btn{background:linear-gradient(135deg,#7A4B32 0%,#9A6748 100%);border-color:#86553A;color:#fff}.btn:hover{background:#6E4129;border-color:#6E4129}.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}.btn.ghost:hover{background:var(--rose-ink);border-color:var(--rose-ink);color:#fff}.logo{display:inline-flex;align-items:center;gap:10px;color:var(--ink)}.logo img{height:38px;width:auto;flex:none}.logo span{color:var(--clay-d)}@media(max-width:600px){.logo img{height:30px}}header{border-bottom:1px solid var(--line)}.dark,.contact{background:#F6ECE5;color:var(--ink)}.dark h2,.dark h3,.contact h2,.contact h3,.ch-title{color:var(--ink)!important}.dark .eyebrow,.contact .eyebrow,.contact dt,.tx-list .n,.tx-list .arr,.contact dd a,.note a,.map a,.why-grid .n{color:var(--clay-d)}.tx-head p,.tx-list p,.contact p,label,.map p{color:var(--ink-2)}.tx-list{border-top-color:rgba(122,75,50,.25)}.tx-list li{border-bottom-color:rgba(122,75,50,.2)}.why-grid{border-top-color:var(--gold)}.why-grid>div:not(:nth-child(3n+1)){border-left-color:rgba(122,75,50,.18)}.why-grid p{opacity:1;color:var(--ink-2)}@media(max-width:900px){.why-grid>div,.why-grid>div:not(:nth-child(3n+1)){border-top-color:rgba(122,75,50,.18)}}input,select,textarea{color:var(--ink);border-bottom-color:rgba(122,75,50,.45)}input:focus,select:focus,textarea:focus{border-color:var(--clay)}.btn.ghost.light{color:var(--ink);border-color:var(--ink)}.btn.ghost.light:hover{background:var(--rose-ink);border-color:var(--rose-ink);color:#fff}.dark a:not(.btn):not(.ch),.contact a:not(.btn):not(.ch){color:var(--clay-d)}.ch-tel .ic{color:var(--ink)}.note{color:var(--ink-2)}.contact .ch,.dark .ch{color:var(--ink)}.cta-bar .ch span{background:var(--rose-ink)}footer{background:#F6ECE5;color:var(--ink-2);border-top:1px solid var(--gold)}footer a{color:var(--clay-d)}.foot-logo{display:block;height:84px;width:auto;margin:0 0 18px}.foot-brand{max-width:620px}.lead{color:#3F302A}.hero-full{background:#3A2A24}.hero-full::after{background:linear-gradient(to top,rgba(52,32,24,.84) 0%,rgba(52,32,24,.46) 38%,rgba(52,32,24,.06) 72%)}.hero-full .eyebrow,.hero-full h1 em{color:var(--rose-1)}.hero-full .btn{background:#fff;color:var(--ink);border-color:#fff}.hero-full .btn:hover{background:var(--rose-1);border-color:var(--rose-1);color:var(--ink)}.hero-full .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}.hero-full .btn.ghost:hover{background:#fff;color:var(--ink)}.steps{border-top-color:var(--gold)}.glance{border-top-color:var(--gold)}.sig-card:hover{border-color:var(--gold)}.sig-card .sig-price{color:var(--clay-d)}.lang ul{box-shadow:0 10px 30px rgba(122,75,50,.12)}:focus-visible{outline-color:var(--clay)}nav a,header .btn{white-space:nowrap}nav ul{gap:24px}nav a{letter-spacing:.1em}.logo{font-size:1.02rem;letter-spacing:.12em;white-space:nowrap}@media(max-width:1320px){.nav{height:auto!important;flex-wrap:wrap;padding-top:12px;row-gap:0}header nav{order:5;width:100%;border-top:1px solid var(--line);margin-top:12px}header nav ul{display:flex!important;gap:24px;overflow-x:auto;padding:11px 0 12px;margin:0;scrollbar-width:none;-webkit-overflow-scrolling:touch}header nav ul::-webkit-scrollbar{display:none}header nav a{font-size:.72rem}}@media(max-width:600px){.logo{font-size:.82rem;letter-spacing:.06em;gap:7px}}/* /rose */</style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MedicalWebPage", "@id": "https://www.delightdermatologyclinic.com/ko/treatments/body-filler-seoul/#page", "url": "https://www.delightdermatologyclinic.com/ko/treatments/body-filler-seoul/", "name": "서울 강남 바디 필러 | Delight Dermatology", "description": "서울 강남 Delight Dermatology Clinic의 바디 필러: 어깨와 엉덩이를 위한 히알루론산 필러, 지속 기간, 여행 일정.", "inLanguage": "ko", "lastReviewed": "2026-12-20", "reviewedBy": {"@type": "Physician", "name": "윤상열 원장", "medicalSpecialty": "Dermatology"}, "publisher": {"@id": "https://www.delightdermatologyclinic.com/#clinic"}, "about": {"@id": "https://www.delightdermatologyclinic.com/ko/treatments/body-filler-seoul/#procedure"}}, {"@type": "MedicalProcedure", "@id": "https://www.delightdermatologyclinic.com/ko/treatments/body-filler-seoul/#procedure", "name": "바디 필러", "procedureType": "https://schema.org/PercutaneousProcedure"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://www.delightdermatologyclinic.com/"}, {"@type": "ListItem", "position": 2, "name": "진료 항목", "item": "https://www.delightdermatologyclinic.com/treatments/"}, {"@type": "ListItem", "position": 3, "name": "바디 필러", "item": "https://www.delightdermatologyclinic.com/ko/treatments/body-filler-seoul/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "비수술 BBL인가요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 큰 변화가 아니라 적당한 볼륨을 더합니다."}}, {"@type": "Question", "name": "되돌릴 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "히알루론산을 녹이는 효소로 일부 되돌릴 수 있습니다."}}, {"@type": "Question", "name": "얼마나 지속되나요?", "acceptedAnswer": {"@type": "Answer", "text": "어깨는 약 12~18개월, 엉덩이는 약 12~24개월입니다."}}]}]}</script>
 </head>
 <body>
@@ -507,11 +490,13 @@ html[lang=ar] *{letter-spacing:0!important}
     <a class="logo" href="/ko/"><img src="/assets/brand/delight-symbol.png" alt="" width="39" height="38">Delight <span>Dermatology</span> Clinic</a>
     <nav aria-label="메인"><ul>
       <li><a href="/ko/treatments/">진료 항목</a></li>
-      <li><a href="/ko/gangnam-skin-clinic-cost-itinerary-guide/">비용과 체류</a></li>
-      <li><a href="/ko/#doctors">의료진</a></li>
-      <li><a href="#contact">문의</a></li>
+      <li><a href="/ko/pricing/">가격</a></li>
+      <li><a href="/ko/about/">병원 소개</a></li>
+      <li><a href="/ko/visit/">방문 안내</a></li>
+      <li><a href="/ko/videos/">영상</a></li>
+      <li><a href="/ko/aftercare/">시술 후 주의사항</a></li>
     </ul></nav>
-    <a class="btn" href="#contact">상담 예약하기</a><details class="lang"><summary aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Zm-9 9h18M12 3c2.5 2.6 3.7 5.6 3.7 9s-1.2 6.4-3.7 9c-2.5-2.6-3.7-5.6-3.7-9S9.5 5.6 12 3Z"/></svg><span>KO</span></summary><ul><li><a href="/treatments/body-filler-seoul/" hreflang="en" lang="en">English</a></li><li><a href="/ko/treatments/body-filler-seoul/" hreflang="ko" lang="ko" aria-current="true">한국어</a></li><li><a href="/ja/treatments/body-filler-seoul/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/zh-hant/treatments/body-filler-seoul/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="/zh-hans/treatments/body-filler-seoul/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="/th/treatments/body-filler-seoul/" hreflang="th" lang="th">ไทย</a></li><li><a href="/vi/treatments/body-filler-seoul/" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="/id/treatments/body-filler-seoul/" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="/ar/treatments/body-filler-seoul/" hreflang="ar" lang="ar">العربية</a></li><li><a href="/ru/treatments/body-filler-seoul/" hreflang="ru" lang="ru">Русский</a></li></ul></details>
+    <a class="btn" href="#contact">상담 예약하기</a><details class="lang"><summary aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Zm-9 9h18M12 3c2.5 2.6 3.7 5.6 3.7 9s-1.2 6.4-3.7 9c-2.5-2.6-3.7-5.6-3.7-9S9.5 5.6 12 3Z"/></svg><span>KO</span><svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.3" d="M2.5 4.5 6 8l3.5-3.5"/></svg></summary><ul><li><a href="/treatments/body-filler-seoul/" hreflang="en" lang="en"><span>English</span><small>EN</small></a></li><li><a href="/ko/treatments/body-filler-seoul/" hreflang="ko" lang="ko" aria-current="true"><span>한국어</span><small>KO</small></a></li><li><a href="/ja/treatments/body-filler-seoul/" hreflang="ja" lang="ja"><span>日本語</span><small>JA</small></a></li><li><a href="/zh-hant/treatments/body-filler-seoul/" hreflang="zh-Hant" lang="zh-Hant"><span>繁體中文</span><small>TW</small></a></li><li><a href="/zh-hans/treatments/body-filler-seoul/" hreflang="zh-Hans" lang="zh-Hans"><span>简体中文</span><small>CN</small></a></li><li><a href="/th/treatments/body-filler-seoul/" hreflang="th" lang="th"><span>ไทย</span><small>TH</small></a></li><li><a href="/vi/treatments/body-filler-seoul/" hreflang="vi" lang="vi"><span>Tiếng Việt</span><small>VI</small></a></li><li><a href="/id/treatments/body-filler-seoul/" hreflang="id" lang="id"><span>Bahasa Indonesia</span><small>ID</small></a></li><li><a href="/ar/treatments/body-filler-seoul/" hreflang="ar" lang="ar"><span>العربية</span><small>AR</small></a></li><li><a href="/ru/treatments/body-filler-seoul/" hreflang="ru" lang="ru"><span>Русский</span><small>RU</small></a></li></ul></details>
   </div>
 </header>
 <main id="top">
@@ -523,7 +508,7 @@ html[lang=ar] *{letter-spacing:0!important}
       <div>
         <h1>서울 강남 바디 필러</h1>
         <p class="lead">히알루론산 필러로 좁은 어깨나 체중 감량 후 꺼진 엉덩이에 볼륨을 더할 수 있습니다. 캐뉼라로 주입하며, 바디 사용은 허가 범위 외(오프라벨) 사용입니다.</p>
-        <div class="glance"><p class="glance-title">한눈에 보기 · 가격은 부가세(VAT) 10% 별도</p><dl><dt>가격</dt><dd>상담 후 견적</dd><dt>횟수</dt><dd>1회, 약 12~24개월에 보충</dd><dt>회복</dt><dd>어깨: 당일 회복. 엉덩이: 48~72시간 동안 오래 앉지 않기</dd><dt>권장 체류 기간</dt><dd>2~3일째 시술, 4~5일째 경과 확인 후 출국</dd></dl></div>
+        <div class="glance"><p class="glance-title">한눈에 보기</p><dl><dt>횟수</dt><dd>1회, 약 12~24개월에 보충</dd><dt>회복</dt><dd>어깨: 당일 회복. 엉덩이: 48~72시간 동안 오래 앉지 않기</dd><dt>권장 체류 기간</dt><dd>2~3일째 시술, 4~5일째 경과 확인 후 출국</dd></dl></div>
       </div>
       <figure class="devimg"><img src="https://hifuseoul.com/images/site/devices/belotero-product-box.webp" alt="Belotero 히알루론산 필러(Merz)" decoding="async"></figure>
     </div>
@@ -547,11 +532,11 @@ html[lang=ar] *{letter-spacing:0!important}
 
 <section id="price">
   <div class="wrap">
-    <p class="eyebrow">가격과 의료진</p><h2>비용, 그리고 시술하는 의사</h2>
-    <div class="glance" style="margin-top:24px"><dl><dt>가격</dt><dd>상담 후 견적</dd></dl></div>
-    <p class="price-note">가격은 VAT 10% 별도입니다. 윤상열 원장이 직접 하는 시술은 2026년 12월 1일부터 10% 높습니다. 상담료: 윤상열 원장 KRW 55,000, 그 외 원장 KRW 33,000(VAT 포함). 최종 금액은 진찰 후 확정됩니다.</p>
+    <p class="eyebrow">의료진</p><h2>담당 의사</h2>
     <div class="dr"><img src="https://hifuseoul.com/images/site/doctors/yun.webp?v=d4ba25f9d485" alt="윤상열 원장" loading="lazy" decoding="async"><div><h3>윤상열 원장</h3><p class="role">설립자 · 대표원장, 피부과 전문의(한국)</p><p class="body-text" style="margin-top:0">미국피부과학회 국제 펠로우. Galderma Sculptra® Master. Thermage FLX® TTT Master Trainer. Elravie Re2O 및 ADVATx KOL. <a href="/ko/gangnam-skin-clinic-cost-itinerary-guide/#doctors">전체 경력 보기</a></p></div></div>
-    <div class="why-strip"><div><strong>피부과 전문의가 시술합니다</strong><span>치료는 피부과 전문의가 계획하고 직접 시행합니다.</span></div><div><strong>트레이너·KOL 경력</strong><span>Sculptra Master, Thermage FLX TTT Master Trainer, Elravie Re2O 및 ADVATx KOL.</span></div><div><strong>가격 공개</strong><span>VAT를 따로 표시한 가격대, 그리고 시술 전 서면 견적.</span></div></div>
+    <p class="price-note">가격은 가격 페이지에 정리되어 있습니다. 최종 금액은 진찰 후 확정되며, 먼저 서면 견적을 드립니다.</p>
+    <p><a class="btn ghost" href="/ko/pricing/#body-filler-seoul">가격 보기</a></p>
+    <div class="why-strip"><div><strong>피부과 전문의가 시술합니다</strong><span>치료는 피부과 전문의가 계획하고 직접 시행합니다.</span></div><div><strong>트레이너·KOL 경력</strong><span>Sculptra Master, Thermage FLX TTT Master Trainer, Elravie Re2O 및 ADVATx KOL.</span></div><div><strong>가격 공개</strong><span>가격대는 가격 페이지에 있으며, 시술 전에 서면 견적을 받으십니다.</span></div></div>
   </div>
 </section>
 
@@ -591,7 +576,7 @@ html[lang=ar] *{letter-spacing:0!important}
 </main>
 <footer>
   <div class="wrap">
-    <div class="foot-brand"><img class="foot-logo" src="/assets/brand/delight-logo.png" alt="딜라이트피부과 Delight Dermatology" width="66" height="84" loading="lazy"><p>Delight Dermatology Clinic, 509 Gangnam-daero, Seocho-gu, Seoul. 대표자: 윤상열. 사업자등록번호 357-15-02460. 외국인환자 유치의료기관 등록(보건복지부, M-2024-01-08-8248). 이 페이지는 일반적인 정보를 제공하며 의학적 조언이 아닙니다. 적합성, 결과, 위험성은 사람마다 다르며 상담 시 함께 논의합니다. 가격은 2026년 12월 20일에 확인했습니다.</p></div>
+    <div class="foot-brand"><img class="foot-logo" src="/assets/brand/delight-logo.png" alt="Delight Dermatology" width="66" height="84" loading="lazy"><p>Delight Dermatology Clinic, 509 Gangnam-daero, Seocho-gu, Seoul. 대표자: 윤상열. 사업자등록번호 357-15-02460. 외국인환자 유치의료기관 등록(보건복지부, M-2024-01-08-8248). 이 페이지는 일반적인 정보를 제공하며 의학적 조언이 아닙니다. 적합성, 결과, 위험성은 사람마다 다르며 상담 시 함께 논의합니다. 가격은 2026년 12월 20일에 확인했습니다.</p></div>
     <p><a href="/ko/treatments/">전체 진료 항목</a> · <a href="/ko/gangnam-skin-clinic-cost-itinerary-guide/">비용·일정 가이드</a></p>
     <p>시술 전후 일정을 계획 중이신가요? <a href="https://seoulskinroute.com/en/" target="_blank" rel="noopener">Seoul Skin Route</a> — 클리닉 근처 맛집, 호텔, 동네를 찾아볼 수 있는 여행 플래너입니다.</p>
     <p><a href="https://www.instagram.com/delight_gangnam/" target="_blank" rel="me noopener">Instagram @delight_gangnam</a></p>

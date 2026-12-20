@@ -286,7 +286,7 @@ footer a{color:#C9CDD2}
 .hero-full .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
 @media(max-width:900px){section{padding:84px 0}.hero-full{min-height:82vh}.hero-full .hero-copy{padding-bottom:48px}nav a{letter-spacing:.12em}}
 
-.sig-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;margin-top:36px}
+.sig-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:36px}
 .sig-card{display:flex;flex-direction:column;text-decoration:none;color:inherit;background:#fff;border:1px solid var(--line);transition:border-color .15s,transform .15s}
 .sig-card:hover{border-color:var(--clay);transform:translateY(-2px)}
 .sig-card .sig-img{aspect-ratio:1/1;background:var(--paper-2);display:flex;align-items:center;justify-content:center;overflow:hidden}
@@ -294,7 +294,7 @@ footer a{color:#C9CDD2}
 .sig-card .sig-body{padding:16px 16px 18px}
 .sig-card h3{font-size:1.15rem;margin:0 0 8px}
 .sig-card p{font-size:.88rem;color:var(--ink-2);margin:0;line-height:1.5}
-.sig-card .sig-price{margin-top:10px;font-size:.8rem;color:var(--clay);letter-spacing:.02em}
+.sig-more{margin-top:26px}.sig-card .sig-price{margin-top:10px;font-size:.8rem;color:var(--clay);letter-spacing:.02em}
 .why-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:36px;border-top:1px solid var(--gold)}
 .why-grid>div{padding:26px 28px 26px 0}
 .why-grid>div:not(:nth-child(3n+1)){padding-left:28px;border-left:1px solid rgba(255,255,255,.14)}
@@ -316,45 +316,26 @@ footer a{color:#C9CDD2}
 @media(max-width:1000px){.sig-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.country-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:800px){.why-grid,.season-grid,.why-strip{grid-template-columns:1fr}.why-grid>div,.why-grid>div:not(:nth-child(3n+1)){padding:22px 0;border-left:0;border-top:1px solid rgba(255,255,255,.14)}}
 @media(max-width:520px){.country-grid{grid-template-columns:1fr}}
-/* lang-menu */
-.lang{position:relative;margin-left:14px;font-size:.8rem;letter-spacing:.06em}
-.lang summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:6px;padding:8px 10px;border:1px solid var(--line);color:var(--ink)}
+/* ig */.ig{padding:96px 0}.ig h2{margin:0 0 12px}.ig-lead{color:var(--ink-2);max-width:620px;margin:0 0 34px}.ig-grid{list-style:none;margin:0 0 22px;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.ig-card{position:relative;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;width:100%;aspect-ratio:9/16;max-height:560px;padding:26px 22px;border:0;cursor:pointer;text-align:left;font:inherit;color:#fff;overflow:hidden;background:linear-gradient(160deg,#DDAE8A 0%,#C79370 45%,#8F5E40 100%)}.ig-card::before{content:"";position:absolute;inset:0;background:url(/assets/brand/delight-symbol.png) center 32%/46% no-repeat;opacity:.22;filter:brightness(4)}.ig-card::after{content:"";position:absolute;inset:auto 0 0 0;height:55%;background:linear-gradient(to top,rgba(58,36,26,.72),rgba(58,36,26,0))}.ig-card>*{position:relative;z-index:1}.ig-card strong{font-family:var(--serif);font-weight:600;font-size:1.22rem;line-height:1.25}.ig-card small{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;opacity:.92}.ig-play{position:absolute!important;left:50%;top:42%;transform:translate(-50%,-50%);width:64px;height:64px;border-radius:50%;background:rgba(255,255,255,.92);color:#7A4B32;display:grid;place-items:center;box-shadow:0 8px 24px rgba(58,36,26,.25);transition:transform .2s}.ig-play svg{width:26px;height:26px;margin-left:3px}.ig-card:hover .ig-play,.ig-card:focus-visible .ig-play{transform:translate(-50%,-50%) scale(1.07)}.ig-frame{display:block;width:100%;border:0;background:#fff;min-height:560px}.ig-note{font-size:.85rem;color:var(--ink-2);margin:0 0 26px}@media(max-width:900px){.ig{padding:72px 0}.ig-grid{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:72%;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding-bottom:8px}.ig-grid li{scroll-snap-align:start}.ig-card{max-height:none}}/* /ig *//* pages */.page-hero{padding:64px 0 8px}.page-hero .crumbs{font-size:.85rem;color:var(--ink-2);margin:0 0 18px}.page-hero .crumbs a{color:inherit}.page-hero h1{font-size:clamp(2.2rem,4.4vw,3.4rem);margin:6px 0 14px;line-height:1.14}.page-hero .lead{max-width:720px}.ex-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:34px}.ex-grid a{display:flex;flex-direction:column;gap:10px;padding:28px 24px;background:#fff;border:1px solid var(--line);border-top:2px solid var(--gold);text-decoration:none;color:var(--ink);transition:transform .15s,border-color .15s}.ex-grid a:hover{transform:translateY(-2px);border-color:var(--gold)}.ex-grid h3{margin:0;font-size:1.25rem}.ex-grid p{margin:0;font-size:.93rem;color:var(--ink-2)}.ex-grid span{margin-top:auto;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--clay-d)}.visit-more{margin-top:30px}.ac-gen{border:1px solid var(--line);border-top:2px solid var(--gold);padding:26px 30px;margin:10px 0 40px;background:#fff}.ac-gen h2{font-size:1.5rem;margin:0 0 12px}.ac-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.ac-grid>div{border-top:1px solid var(--gold);padding-top:18px}.ac-grid h3{font-size:1.25rem;margin:0 0 10px}.ac ul{margin:0;padding-left:1.1em}.ac li{margin:0 0 8px;color:var(--ink-2)}.ac-note{margin-top:28px;font-size:.9rem;color:var(--ink-2)}@media(max-width:800px){.ac-grid{grid-template-columns:1fr}}@media(max-width:1000px){.ex-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.ex-grid{grid-template-columns:1fr}}/* /pages *//* type-A */:root{--serif:'Lora','Noto Serif JP',Georgia,serif;--sans:'Mulish','Noto Sans JP',system-ui,-apple-system,sans-serif;--ink-2:#5C4A42}body{font-weight:400!important;font-size:17px;line-height:1.8;color:#2A1F1A}h1,h2,h3{font-family:var(--serif);font-weight:500!important;letter-spacing:0}h1{line-height:1.14!important}h2{line-height:1.2!important}h3{line-height:1.32}p,li,dd,dt,summary,.lead,.body-text,.btn,nav a,.eyebrow{font-family:var(--sans)}.logo{font-family:var(--serif);font-weight:500}.lead{color:#3F302A;line-height:1.75}@media(max-width:600px){body{font-size:16.5px}.lead{font-size:1.05rem}}/* /type-A *//* lang-menu */
+.lang{position:relative;margin-left:18px;font-size:.78rem;letter-spacing:.14em}
+.lang summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:7px;padding:10px 2px 8px;border:0;border-bottom:1px solid transparent;color:var(--ink);font-weight:500;transition:border-color .2s,color .2s}
+.lang summary:hover,.lang[open] summary{border-bottom-color:var(--gold);color:var(--clay-d)}
 .lang summary::-webkit-details-marker{display:none}
-.lang summary svg{width:16px;height:16px}
-.lang ul{position:absolute;right:0;top:calc(100% + 6px);z-index:40;list-style:none;margin:0;padding:6px 0;background:#fff;border:1px solid var(--line);box-shadow:0 10px 30px rgba(0,0,0,.10);min-width:170px}
-.lang li a{display:block;padding:8px 16px;text-decoration:none;color:var(--ink);letter-spacing:0;font-size:.9rem}
-.lang li a:hover,.lang li a[aria-current]{background:var(--paper-2)}
-[dir=rtl] .lang{margin-left:0;margin-right:14px}[dir=rtl] .lang ul{right:auto;left:0}
-[dir=rtl] .cta-bar{right:auto;left:16px}
-@media(max-width:900px){[dir=rtl] .cta-bar{left:8px}}
-/* lang-menu */
-.lang{position:relative;margin-left:14px;font-size:.8rem;letter-spacing:.06em}
-.lang summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:6px;padding:8px 10px;border:1px solid var(--line);color:var(--ink)}
-.lang summary::-webkit-details-marker{display:none}
-.lang summary svg{width:16px;height:16px}
-.lang ul{position:absolute;right:0;top:calc(100% + 6px);z-index:40;list-style:none;margin:0;padding:6px 0;background:#fff;border:1px solid var(--line);box-shadow:0 10px 30px rgba(0,0,0,.10);min-width:170px}
-.lang li a{display:block;padding:8px 16px;text-decoration:none;color:var(--ink);letter-spacing:0;font-size:.9rem}
-.lang li a:hover,.lang li a[aria-current]{background:var(--paper-2)}
+.lang summary svg{width:15px;height:15px;opacity:.8}
+.lang summary svg.chev{width:10px;height:10px;transition:transform .2s}
+.lang[open] summary svg.chev{transform:rotate(180deg)}
+.lang ul{position:absolute;right:0;top:calc(100% + 12px);z-index:40;list-style:none;margin:0;padding:10px 0;background:#fff;border:1px solid var(--line);border-top:2px solid var(--gold);box-shadow:0 18px 40px rgba(122,75,50,.14);min-width:220px}
+.lang li a{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:10px 22px;text-decoration:none;color:var(--ink);letter-spacing:0;font-size:.92rem;border-left:2px solid transparent;transition:background .15s,color .15s}
+.lang li a small{font-size:.66rem;letter-spacing:.16em;color:var(--ink-2);opacity:.75}
+.lang li a:hover{background:#F8F1EC;color:var(--clay-d)}
+.lang li a[aria-current]{color:var(--clay-d);border-left-color:var(--gold);background:#FBF6F2}
 .lang summary::after{content:none!important;display:none}
-@media(max-width:600px){.lang{margin-left:8px}.lang summary{padding:6px 7px;gap:4px}.lang summary span{font-size:.72rem}header .btn{padding:10px 12px;font-size:.62rem;letter-spacing:.08em;white-space:nowrap}}
-[dir=rtl] .lang{margin-left:0;margin-right:14px}[dir=rtl] .lang ul{right:auto;left:0}
-[dir=rtl] .cta-bar{right:auto;left:16px}
-@media(max-width:900px){[dir=rtl] .cta-bar{left:8px}}
-/* ig */.ig{padding:96px 0}.ig h2{margin:0 0 12px}.ig-lead{color:var(--ink-2);max-width:620px;margin:0 0 34px}.ig-grid{list-style:none;margin:0 0 22px;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.ig-card{position:relative;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;width:100%;aspect-ratio:9/16;max-height:560px;padding:26px 22px;border:0;cursor:pointer;text-align:left;font:inherit;color:#fff;overflow:hidden;background:linear-gradient(160deg,#DDAE8A 0%,#C79370 45%,#8F5E40 100%)}.ig-card::before{content:"";position:absolute;inset:0;background:url(/assets/brand/delight-symbol.png) center 32%/46% no-repeat;opacity:.22;filter:brightness(4)}.ig-card::after{content:"";position:absolute;inset:auto 0 0 0;height:55%;background:linear-gradient(to top,rgba(58,36,26,.72),rgba(58,36,26,0))}.ig-card>*{position:relative;z-index:1}.ig-card strong{font-family:var(--serif);font-weight:600;font-size:1.22rem;line-height:1.25}.ig-card small{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;opacity:.92}.ig-play{position:absolute!important;left:50%;top:42%;transform:translate(-50%,-50%);width:64px;height:64px;border-radius:50%;background:rgba(255,255,255,.92);color:#7A4B32;display:grid;place-items:center;box-shadow:0 8px 24px rgba(58,36,26,.25);transition:transform .2s}.ig-play svg{width:26px;height:26px;margin-left:3px}.ig-card:hover .ig-play,.ig-card:focus-visible .ig-play{transform:translate(-50%,-50%) scale(1.07)}.ig-frame{display:block;width:100%;border:0;background:#fff;min-height:560px}.ig-note{font-size:.85rem;color:var(--ink-2);margin:0 0 26px}@media(max-width:900px){.ig{padding:72px 0}.ig-grid{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:72%;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding-bottom:8px}.ig-grid li{scroll-snap-align:start}.ig-card{max-height:none}}/* /ig *//* type-A */:root{--serif:'Lora','Noto Serif JP',Georgia,serif;--sans:'Mulish','Noto Sans JP',system-ui,-apple-system,sans-serif;--ink-2:#5C4A42}body{font-weight:400!important;font-size:17px;line-height:1.8;color:#2A1F1A}h1,h2,h3{font-family:var(--serif);font-weight:500!important;letter-spacing:0}h1{line-height:1.14!important}h2{line-height:1.2!important}h3{line-height:1.32}p,li,dd,dt,summary,.lead,.body-text,.btn,nav a,.eyebrow{font-family:var(--sans)}.logo{font-family:var(--serif);font-weight:500}.lead{color:#3F302A;line-height:1.75}@media(max-width:600px){body{font-size:16.5px}.lead{font-size:1.05rem}}/* /type-A *//* lang-menu */
-.lang{position:relative;margin-left:14px;font-size:.8rem;letter-spacing:.06em}
-.lang summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:6px;padding:8px 10px;border:1px solid var(--line);color:var(--ink)}
-.lang summary::-webkit-details-marker{display:none}
-.lang summary svg{width:16px;height:16px}
-.lang ul{position:absolute;right:0;top:calc(100% + 6px);z-index:40;list-style:none;margin:0;padding:6px 0;background:#fff;border:1px solid var(--line);box-shadow:0 10px 30px rgba(0,0,0,.10);min-width:170px}
-.lang li a{display:block;padding:8px 16px;text-decoration:none;color:var(--ink);letter-spacing:0;font-size:.9rem}
-.lang li a:hover,.lang li a[aria-current]{background:var(--paper-2)}
-.lang summary::after{content:none!important;display:none}
-@media(max-width:600px){.lang{margin-left:8px}.lang summary{padding:6px 7px;gap:4px}.lang summary span{font-size:.72rem}header .btn{padding:10px 12px;font-size:.62rem;letter-spacing:.08em;white-space:nowrap}}
+@media(max-width:600px){.lang{margin-left:10px}.lang summary{padding:8px 0 6px;gap:5px}.lang summary span{font-size:.72rem}header .btn{padding:10px 12px;font-size:.62rem;letter-spacing:.08em;white-space:nowrap}.lang ul{min-width:200px}}
 html[lang=ar] *{letter-spacing:0!important}
-[dir=rtl] .lang{margin-left:0;margin-right:14px}[dir=rtl] .lang ul{right:auto;left:0}
+[dir=rtl] .lang{margin-left:0;margin-right:18px}[dir=rtl] .lang ul{right:auto;left:0}[dir=rtl] .lang li a{border-left:0;border-right:2px solid transparent}[dir=rtl] .lang li a[aria-current]{border-right-color:var(--gold)}
 [dir=rtl] .cta-bar{right:auto;left:16px}
 @media(max-width:900px){[dir=rtl] .cta-bar{left:8px}}
-/* rose */:root{--paper:#FFFFFF;--paper-2:#F8F1EC;--ink:#2A1F1A;--ink-2:#5C4A42;--line:#E8DCD3;--forest:#F6ECE5;--clay:#A87757;--clay-d:#8F5E40;--gold:#C79370;--rose-1:#DDAE8A;--rose-2:#C79370;--rose-3:#A87757;--rose-ink:#7A4B32}body{color:var(--ink)}.btn{background:linear-gradient(135deg,#7A4B32 0%,#9A6748 100%);border-color:#86553A;color:#fff}.btn:hover{background:#6E4129;border-color:#6E4129}.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}.btn.ghost:hover{background:var(--rose-ink);border-color:var(--rose-ink);color:#fff}.logo{display:inline-flex;align-items:center;gap:10px;color:var(--ink)}.logo img{height:38px;width:auto;flex:none}.logo span{color:var(--clay-d)}@media(max-width:600px){.logo img{height:30px}}header{border-bottom:1px solid var(--line)}.dark,.contact{background:#F6ECE5;color:var(--ink)}.dark h2,.dark h3,.contact h2,.contact h3,.ch-title{color:var(--ink)!important}.dark .eyebrow,.contact .eyebrow,.contact dt,.tx-list .n,.tx-list .arr,.contact dd a,.note a,.map a,.why-grid .n{color:var(--clay-d)}.tx-head p,.tx-list p,.contact p,label,.map p{color:var(--ink-2)}.tx-list{border-top-color:rgba(122,75,50,.25)}.tx-list li{border-bottom-color:rgba(122,75,50,.2)}.why-grid{border-top-color:var(--gold)}.why-grid>div:not(:nth-child(3n+1)){border-left-color:rgba(122,75,50,.18)}.why-grid p{opacity:1;color:var(--ink-2)}@media(max-width:900px){.why-grid>div,.why-grid>div:not(:nth-child(3n+1)){border-top-color:rgba(122,75,50,.18)}}input,select,textarea{color:var(--ink);border-bottom-color:rgba(122,75,50,.45)}input:focus,select:focus,textarea:focus{border-color:var(--clay)}.btn.ghost.light{color:var(--ink);border-color:var(--ink)}.btn.ghost.light:hover{background:var(--rose-ink);border-color:var(--rose-ink);color:#fff}.dark a:not(.btn):not(.ch),.contact a:not(.btn):not(.ch){color:var(--clay-d)}.ch-tel .ic{color:var(--ink)}.note{color:var(--ink-2)}.contact .ch,.dark .ch{color:var(--ink)}.cta-bar .ch span{background:var(--rose-ink)}footer{background:#F6ECE5;color:var(--ink-2);border-top:1px solid var(--gold)}footer a{color:var(--clay-d)}.foot-logo{display:block;height:84px;width:auto;margin:0 0 18px}.foot-brand{max-width:620px}.lead{color:#3F302A}.hero-full{background:#3A2A24}.hero-full::after{background:linear-gradient(to top,rgba(52,32,24,.84) 0%,rgba(52,32,24,.46) 38%,rgba(52,32,24,.06) 72%)}.hero-full .eyebrow,.hero-full h1 em{color:var(--rose-1)}.hero-full .btn{background:#fff;color:var(--ink);border-color:#fff}.hero-full .btn:hover{background:var(--rose-1);border-color:var(--rose-1);color:var(--ink)}.hero-full .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}.hero-full .btn.ghost:hover{background:#fff;color:var(--ink)}.steps{border-top-color:var(--gold)}.glance{border-top-color:var(--gold)}.sig-card:hover{border-color:var(--gold)}.sig-card .sig-price{color:var(--clay-d)}.lang ul{box-shadow:0 10px 30px rgba(122,75,50,.12)}:focus-visible{outline-color:var(--clay)}nav a,header .btn{white-space:nowrap}nav ul{gap:24px}nav a{letter-spacing:.1em}.logo{font-size:1.02rem;letter-spacing:.12em;white-space:nowrap}@media(max-width:1320px){nav ul{display:none}}@media(max-width:600px){.logo{font-size:.82rem;letter-spacing:.06em;gap:7px}}/* /rose */</style>
+/* rose */:root{--paper:#FFFFFF;--paper-2:#F8F1EC;--ink:#2A1F1A;--ink-2:#5C4A42;--line:#E8DCD3;--forest:#F6ECE5;--clay:#A87757;--clay-d:#8F5E40;--gold:#C79370;--rose-1:#DDAE8A;--rose-2:#C79370;--rose-3:#A87757;--rose-ink:#7A4B32}body{color:var(--ink)}.btn{background:linear-gradient(135deg,#7A4B32 0%,#9A6748 100%);border-color:#86553A;color:#fff}.btn:hover{background:#6E4129;border-color:#6E4129}.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}.btn.ghost:hover{background:var(--rose-ink);border-color:var(--rose-ink);color:#fff}.logo{display:inline-flex;align-items:center;gap:10px;color:var(--ink)}.logo img{height:38px;width:auto;flex:none}.logo span{color:var(--clay-d)}@media(max-width:600px){.logo img{height:30px}}header{border-bottom:1px solid var(--line)}.dark,.contact{background:#F6ECE5;color:var(--ink)}.dark h2,.dark h3,.contact h2,.contact h3,.ch-title{color:var(--ink)!important}.dark .eyebrow,.contact .eyebrow,.contact dt,.tx-list .n,.tx-list .arr,.contact dd a,.note a,.map a,.why-grid .n{color:var(--clay-d)}.tx-head p,.tx-list p,.contact p,label,.map p{color:var(--ink-2)}.tx-list{border-top-color:rgba(122,75,50,.25)}.tx-list li{border-bottom-color:rgba(122,75,50,.2)}.why-grid{border-top-color:var(--gold)}.why-grid>div:not(:nth-child(3n+1)){border-left-color:rgba(122,75,50,.18)}.why-grid p{opacity:1;color:var(--ink-2)}@media(max-width:900px){.why-grid>div,.why-grid>div:not(:nth-child(3n+1)){border-top-color:rgba(122,75,50,.18)}}input,select,textarea{color:var(--ink);border-bottom-color:rgba(122,75,50,.45)}input:focus,select:focus,textarea:focus{border-color:var(--clay)}.btn.ghost.light{color:var(--ink);border-color:var(--ink)}.btn.ghost.light:hover{background:var(--rose-ink);border-color:var(--rose-ink);color:#fff}.dark a:not(.btn):not(.ch),.contact a:not(.btn):not(.ch){color:var(--clay-d)}.ch-tel .ic{color:var(--ink)}.note{color:var(--ink-2)}.contact .ch,.dark .ch{color:var(--ink)}.cta-bar .ch span{background:var(--rose-ink)}footer{background:#F6ECE5;color:var(--ink-2);border-top:1px solid var(--gold)}footer a{color:var(--clay-d)}.foot-logo{display:block;height:84px;width:auto;margin:0 0 18px}.foot-brand{max-width:620px}.lead{color:#3F302A}.hero-full{background:#3A2A24}.hero-full::after{background:linear-gradient(to top,rgba(52,32,24,.84) 0%,rgba(52,32,24,.46) 38%,rgba(52,32,24,.06) 72%)}.hero-full .eyebrow,.hero-full h1 em{color:var(--rose-1)}.hero-full .btn{background:#fff;color:var(--ink);border-color:#fff}.hero-full .btn:hover{background:var(--rose-1);border-color:var(--rose-1);color:var(--ink)}.hero-full .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}.hero-full .btn.ghost:hover{background:#fff;color:var(--ink)}.steps{border-top-color:var(--gold)}.glance{border-top-color:var(--gold)}.sig-card:hover{border-color:var(--gold)}.sig-card .sig-price{color:var(--clay-d)}.lang ul{box-shadow:0 10px 30px rgba(122,75,50,.12)}:focus-visible{outline-color:var(--clay)}nav a,header .btn{white-space:nowrap}nav ul{gap:24px}nav a{letter-spacing:.1em}.logo{font-size:1.02rem;letter-spacing:.12em;white-space:nowrap}@media(max-width:1320px){.nav{height:auto!important;flex-wrap:wrap;padding-top:12px;row-gap:0}header nav{order:5;width:100%;border-top:1px solid var(--line);margin-top:12px}header nav ul{display:flex!important;gap:24px;overflow-x:auto;padding:11px 0 12px;margin:0;scrollbar-width:none;-webkit-overflow-scrolling:touch}header nav ul::-webkit-scrollbar{display:none}header nav a{font-size:.72rem}}@media(max-width:600px){.logo{font-size:.82rem;letter-spacing:.06em;gap:7px}}/* /rose */</style>
 </head>
 <body>
 
@@ -362,18 +343,16 @@ html[lang=ar] *{letter-spacing:0!important}
   <div class="wrap nav">
     <a class="logo" href="#top"><img src="/assets/brand/delight-symbol.png" alt="" width="39" height="38">Delight <span>Dermatology</span> Clinic</a>
     <nav aria-label="メイン"><ul>
-      <li><a href="#approach">私たちの考え方</a></li>
       <li><a href="/ja/treatments/">治療メニュー</a></li>
-      <li><a href="#results">症例</a></li>
-      <li><a href="#doctors">医師紹介</a></li>
-      <li><a href="#journal">コラム</a></li>
-      <li><a href="#faq">よくある質問</a></li>
-      <li><a href="/ja/gangnam-skin-clinic-cost-itinerary-guide/">費用と滞在</a></li>
+      <li><a href="/ja/pricing/">料金</a></li>
+      <li><a href="/ja/about/">クリニック紹介</a></li>
+      <li><a href="/ja/visit/">ご来院の案内</a></li>
+      <li><a href="/ja/videos/">動画</a></li>
+      <li><a href="/ja/aftercare/">施術後の注意事項</a></li>
     </ul></nav>
-    <a class="btn" href="#contact">カウンセリングを予約</a><details class="lang"><summary aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Zm-9 9h18M12 3c2.5 2.6 3.7 5.6 3.7 9s-1.2 6.4-3.7 9c-2.5-2.6-3.7-5.6-3.7-9S9.5 5.6 12 3Z"/></svg><span>JA</span></summary><ul><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/ko/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/ja/" hreflang="ja" lang="ja" aria-current="true">日本語</a></li><li><a href="/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="/zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="/th/" hreflang="th" lang="th">ไทย</a></li><li><a href="/vi/" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="/id/" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="/ar/" hreflang="ar" lang="ar">العربية</a></li><li><a href="/ru/" hreflang="ru" lang="ru">Русский</a></li></ul></details>
+    <a class="btn" href="#contact">カウンセリングを予約</a><details class="lang"><summary aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Zm-9 9h18M12 3c2.5 2.6 3.7 5.6 3.7 9s-1.2 6.4-3.7 9c-2.5-2.6-3.7-5.6-3.7-9S9.5 5.6 12 3Z"/></svg><span>JA</span><svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.3" d="M2.5 4.5 6 8l3.5-3.5"/></svg></summary><ul><li><a href="/" hreflang="en" lang="en"><span>English</span><small>EN</small></a></li><li><a href="/ko/" hreflang="ko" lang="ko"><span>한국어</span><small>KO</small></a></li><li><a href="/ja/" hreflang="ja" lang="ja" aria-current="true"><span>日本語</span><small>JA</small></a></li><li><a href="/zh-hant/" hreflang="zh-Hant" lang="zh-Hant"><span>繁體中文</span><small>TW</small></a></li><li><a href="/zh-hans/" hreflang="zh-Hans" lang="zh-Hans"><span>简体中文</span><small>CN</small></a></li><li><a href="/th/" hreflang="th" lang="th"><span>ไทย</span><small>TH</small></a></li><li><a href="/vi/" hreflang="vi" lang="vi"><span>Tiếng Việt</span><small>VI</small></a></li><li><a href="/id/" hreflang="id" lang="id"><span>Bahasa Indonesia</span><small>ID</small></a></li><li><a href="/ar/" hreflang="ar" lang="ar"><span>العربية</span><small>AR</small></a></li><li><a href="/ru/" hreflang="ru" lang="ru"><span>Русский</span><small>RU</small></a></li></ul></details>
   </div>
 </header>
-
 <main id="top">
 <div class="hero hero-full">
   <img class="hero-bg" src="https://hifuseoul.com/images/site/hero/delight-medical-team-20261002.webp" alt="江南のクリニックロビーに立つDelight Dermatologyの医療チーム" width="1536" height="1024" fetchpriority="high">
@@ -383,7 +362,7 @@ html[lang=ar] *{letter-spacing:0!important}
       <p class="lead">Delight Dermatology Clinicでは、レーザーやリフトアップの治療をご提案する前に、医師が肌を診察し、あなたのご希望をお聞きします。急かすことはなく、ご理解いただけていないプランを進めることもありません。</p>
       <div class="hero-actions">
         <a class="btn" href="#contact">カウンセリングを予約</a>
-        <a class="btn ghost" href="#treatments">治療内容を見る</a>
+        <a class="btn ghost" href="/ja/treatments/">治療内容を見る</a>
       </div>
     </div>
 </div>
@@ -400,121 +379,20 @@ html[lang=ar] *{letter-spacing:0!important}
       <div><p class="eyebrow">シグネチャー治療</p><h2>当院を代表する治療</h2></div>
       <p>当院の医師が最も多く行い、他の医師への指導も行っている治療です。ご自身に合うかどうかは、カウンセリングで判断します。</p>
     </div>
-    <div class="sig-grid"><a class="sig-card" href="/ja/treatments/ultherapy-prime-seoul/"><div class="sig-img"><img src="https://hifuseoul.com/images/procedures/ultherapy/device.webp" alt="Ulthera System本体とハンドピース" loading="lazy" decoding="async"></div><div class="sig-body"><h3>Ultherapy Prime</h3><p>リアルタイム画像を見ながら行う集束超音波。治療時間は約15分で、当院には2台の機器があります。</p><p class="sig-price">1回 KRW 300,000〜2,700,000(ライン数による)</p></div></a><a class="sig-card" href="/ja/treatments/sofwave-seoul/"><div class="sig-img"><img src="https://hifuseoul.com/images/procedures/sofwave/device.webp" alt="Sofwave超音波装置の本体とハンドピース" loading="lazy" decoding="async"></div><div class="sig-body"><h3>Sofwave</h3><p>冷却した皮膚表面の下、約1.5 mmの深さに届く超音波。治療時間は約10分で、当院には2台の機器があります。</p><p class="sig-price">1回 KRW 2,000,000〜2,200,000</p></div></a><a class="sig-card" href="/ja/treatments/thermage-flx-seoul/"><div class="sig-img"><img src="https://hifuseoul.com/images/procedures/thermage/device.webp" alt="Thermage FLX(Solta Medical)の高周波(RF)装置とチップ" loading="lazy" decoding="async"></div><div class="sig-body"><h3>Thermage FLX</h3><p>顔と首の高周波(RF)によるタイトニング。ユン医師はThermage FLX TTT Master Trainerです。</p><p class="sig-price">1回 KRW 1,000,000〜2,600,000(ショット数による)</p></div></a><a class="sig-card" href="/ja/treatments/onda-seoul/"><div class="sig-img"><img src="https://hifuseoul.com/images/procedures/onda/device.webp" alt="ONDA(DEKA)マイクロ波装置と各ハンドピース" loading="lazy" decoding="async"></div><div class="sig-body"><h3>顔とボディのONDA</h3><p>顔とフェイスライン、そしてボディの脂肪と皮膚に用いるマイクロ波エネルギー。</p><p class="sig-price">顔:カウンセリング後にお見積もり。ボディ:1回 KRW 750,000〜2,600,000…</p></div></a><a class="sig-card" href="/ja/treatments/sculptra-seoul/"><div class="sig-img"><img src="https://hifuseoul.com/images/procedures/sculptra/device.webp" alt="Sculptra(Galderma)ポリ-L-乳酸" loading="lazy" decoding="async"></div><div class="sig-body"><h3>Sculptra</h3><p>コラーゲンの生成を促す注入剤。ユン医師はGalderma社のSculptra Masterです。</p><p class="sig-price">量はプランによって異なるため、診察後にお見積もり</p></div></a><a class="sig-card" href="/ja/treatments/elravie-re2o-seoul/"><div class="sig-img"><img src="https://hifuseoul.com/images/procedures/re2o/device.webp" alt="Re2Oと表示されたシリンジ" loading="lazy" decoding="async"></div><div class="sig-body"><h3>Elravie Re2O</h3><p>少量ずつ注入するスキンブースター。ユン医師はElravie Re2OのKOLです。</p><p class="sig-price">診察後にお見積もり</p></div></a><a class="sig-card" href="/ja/treatments/skinvive-seoul/"><div class="sig-img"><img src="https://hifuseoul.com/images/procedures/skinvive/device.webp" alt="SKINVIVE by Juvederm" loading="lazy" decoding="async"></div><div class="sig-body"><h3>SKINVIVE</h3><p>肌をよりなめらかに見せるための、ヒアルロン酸の微小な粒。</p><p class="sig-price">SKINVIVE 1cc KRW 400,000〜600,000</p></div></a><a class="sig-card" href="/ja/treatments/advatx-seoul/"><div class="sig-img"><img src="https://hifuseoul.com/images/procedures/advatx/device.webp" alt="ADVATxレーザー装置" loading="lazy" decoding="async"></div><div class="sig-body"><h3>ADVATx</h3><p>赤みとニキビのためのレーザー。ユン医師はADVATxのKOLです。</p><p class="sig-price">カウンセリング後に項目別のお見積もり</p></div></a><a class="sig-card" href="/ja/treatments/potenza-seoul/"><div class="sig-img"><img src="https://hifuseoul.com/images/procedures/potenza/device.webp" alt="Potenza RFマイクロニードリング装置" loading="lazy" decoding="async"></div><div class="sig-body"><h3>Potenza</h3><p>ニキビ跡と毛穴のための高周波(RF)マイクロニードリング。</p><p class="sig-price">1回 KRW 350,000〜1,300,000(単回またはパッケージ)</p></div></a><a class="sig-card" href="/ja/treatments/hyaluronic-acid-filler-seoul/"><div class="sig-img"><img src="https://hifuseoul.com/images/procedures/ha/device-1.webp" alt="ヒアルロン酸フィラー" loading="lazy" decoding="async"></div><div class="sig-body"><h3>ヒアルロン酸フィラー</h3><p>部位ごとに製剤を選んで行うヒアルロン酸フィラー。</p><p class="sig-price">1ccあたり KRW 100,000〜500,000(製剤による)</p></div></a></div>
+    <div class="sig-grid"><a class="sig-card" href="/ja/treatments/ultherapy-prime-seoul/"><div class="sig-img"><img src="https://hifuseoul.com/images/procedures/ultherapy/device.webp" alt="Ulthera System本体とハンドピース" loading="lazy" decoding="async"></div><div class="sig-body"><h3>Ultherapy Prime</h3><p>リアルタイム画像を見ながら行う集束超音波。治療時間は約15分で、当院には2台の機器があります。</p></div></a><a class="sig-card" href="/ja/treatments/thermage-flx-seoul/"><div class="sig-img"><img src="https://hifuseoul.com/images/procedures/thermage/device.webp" alt="Thermage FLX(Solta Medical)の高周波(RF)装置とチップ" loading="lazy" decoding="async"></div><div class="sig-body"><h3>Thermage FLX</h3><p>顔と首の高周波(RF)によるタイトニング。ユン医師はThermage FLX TTT Master Trainerです。</p></div></a><a class="sig-card" href="/ja/treatments/sofwave-seoul/"><div class="sig-img"><img src="https://hifuseoul.com/images/procedures/sofwave/device.webp" alt="Sofwave超音波装置の本体とハンドピース" loading="lazy" decoding="async"></div><div class="sig-body"><h3>Sofwave</h3><p>冷却した皮膚表面の下、約1.5 mmの深さに届く超音波。治療時間は約10分で、当院には2台の機器があります。</p></div></a><a class="sig-card" href="/ja/treatments/onda-seoul/"><div class="sig-img"><img src="https://hifuseoul.com/images/procedures/onda/device.webp" alt="ONDA(DEKA)マイクロ波装置と各ハンドピース" loading="lazy" decoding="async"></div><div class="sig-body"><h3>顔とボディのONDA</h3><p>顔とフェイスライン、そしてボディの脂肪と皮膚に用いるマイクロ波エネルギー。</p></div></a><a class="sig-card" href="/ja/treatments/potenza-seoul/"><div class="sig-img"><img src="https://hifuseoul.com/images/procedures/potenza/device.webp" alt="Potenza RFマイクロニードリング装置" loading="lazy" decoding="async"></div><div class="sig-body"><h3>Potenza</h3><p>ニキビ跡と毛穴のための高周波(RF)マイクロニードリング。</p></div></a><a class="sig-card" href="/ja/treatments/hollywood-spectra-seoul/"><div class="sig-img"><img src="https://hifuseoul.com/images/procedures/spectra/device.webp" alt="Lutronic Hollywood Spectraレーザー" loading="lazy" decoding="async"></div><div class="sig-body"><h3>Hollywood Spectra</h3><p>色素のためのレーザートーニングと、皮脂の多いくすんだ肌のためのカーボンピール。</p></div></a><a class="sig-card" href="/ja/treatments/pico-laser-seoul/"><div class="sig-img"><img src="https://hifuseoul.com/images/procedures/pico/device.webp" alt="ピコ秒色素レーザー機器" loading="lazy" decoding="async"></div><div class="sig-body"><h3>ピコレーザー</h3><p>そばかす、日光によるシミ、深い色素のためのPicoPlusピコ秒レーザー。</p></div></a><a class="sig-card" href="/ja/treatments/advatx-seoul/"><div class="sig-img"><img src="https://hifuseoul.com/images/procedures/advatx/device.webp" alt="ADVATxレーザー装置" loading="lazy" decoding="async"></div><div class="sig-body"><h3>ADVATx</h3><p>赤みとニキビのためのレーザー。ユン医師はADVATxのKOLです。</p></div></a><a class="sig-card" href="/ja/treatments/sculptra-seoul/"><div class="sig-img"><img src="https://hifuseoul.com/images/procedures/sculptra/device.webp" alt="Sculptra(Galderma)ポリ-L-乳酸" loading="lazy" decoding="async"></div><div class="sig-body"><h3>Sculptra</h3><p>コラーゲンの生成を促す注入剤。ユン医師はGalderma社のSculptra Masterです。</p></div></a><a class="sig-card" href="/ja/treatments/elravie-re2o-seoul/"><div class="sig-img"><img src="https://hifuseoul.com/images/procedures/re2o/device.webp" alt="Re2Oと表示されたシリンジ" loading="lazy" decoding="async"></div><div class="sig-body"><h3>Elravie Re2O</h3><p>少量ずつ注入するスキンブースター。ユン医師はElravie Re2OのKOLです。</p></div></a><a class="sig-card" href="/ja/treatments/skinvive-seoul/"><div class="sig-img"><img src="https://hifuseoul.com/images/procedures/skinvive/device.webp" alt="SKINVIVE by Juvederm" loading="lazy" decoding="async"></div><div class="sig-body"><h3>SKINVIVE</h3><p>肌をよりなめらかに見せるための、ヒアルロン酸の微小な粒。</p></div></a><a class="sig-card" href="/ja/treatments/hyaluronic-acid-filler-seoul/"><div class="sig-img"><img src="https://hifuseoul.com/images/procedures/ha/device-1.webp" alt="ヒアルロン酸フィラー" loading="lazy" decoding="async"></div><div class="sig-body"><h3>ヒアルロン酸フィラー</h3><p>部位ごとに製剤を選んで行うヒアルロン酸フィラー。</p></div></a></div>
+    <p class="sig-more"><a href="/ja/pricing/">すべての施術の料金を見る</a></p>
   </div>
 </section>
 
-<section id="why" class="dark">
+<section id="explore" class="journal">
   <div class="wrap">
-    <div class="tx-head">
-      <div><p class="eyebrow">Delightを選ぶ理由</p><h2>当院で受けられること</h2></div>
-      <p>当院の診療の進め方についての事実です。ご自身で判断する材料としてご覧ください。</p>
-    </div>
-    <div class="why-grid"><div><span class="n">01</span><h3>皮膚科医が治療を計画し、施術します</h3><p>治療は皮膚科専門医が計画・実施し、技術スタッフに任せることはありません。</p></div><div><span class="n">02</span><h3>トレーナー・KOLとしての経験</h3><p>ユン・サンヨル医師は、Sculptra Master(Galderma)、Thermage FLX TTT Master Trainer、Elravie Re2OおよびADVATxのKOL、ALASTIN SkincareとL’OréalのファカルティメンバーおよびKOLです。また、米国皮膚科学会の国際フェロー(IFAAD)であり、ASLMSの会員でもあります。</p></div><div><span class="n">03</span><h3>Ultherapy Prime 2台、Sofwave 2台</h3><p>治療時間はUltherapyが約15分、Sofwaveが約10分のため、通常は待ち時間が短く、当日の予約枠も調整しやすくなります。</p></div><div><span class="n">04</span><h3>海外からの患者さまの診療経験</h3><p>毎月、30か国以上から約500名の海外の患者さまを診療しています。当院は外国人患者を受け入れる医療機関として保健福祉部に登録されています。</p></div><div><span class="n">05</span><h3>お使いのアプリでメッセージを</h3><p>WhatsApp、LINE、KakaoTalk、Instagramに対応しています。当院の皮膚科医とのカウンセリングは英語で受けられます。</p></div><div><span class="n">06</span><h3>来院前に価格を公開</h3><p>各治療ページに価格帯を掲載しており、VATは別途表示しています。治療を始める前に、項目別の見積書を書面でお渡しします。</p></div></div>
-  </div>
-</section>
-
-<section id="approach">
-  <div class="wrap">
-    <div class="approach-head">
-      <div><p class="eyebrow">診療の流れ</p><h2>3つのステップを、この順番で。</h2></div>
-      <p>肌のお悩みの多くは、原因がひとつではありません。治療を選ぶ前に、時間をかけてあなたに当てはまる原因を見極めます。</p>
-    </div>
-    <div class="steps">
-      <div class="step"><span class="n">01</span><h3>診察</h3><p>皮膚科医が、肌の状態、これまでの経過、すでに試したことを確認します。必要に応じて肌分析も行います。</p></div>
-      <div class="step"><span class="n">02</span><h3>プラン</h3><p>選択肢と、それぞれの内容、想定されるダウンタイム、リスクをご説明します。ご自身のペースでお決めください。</p></div>
-      <div class="step"><span class="n">03</span><h3>フォローアップ</h3><p>治療後は書面でアフターケアのご案内をお渡しし、経過確認の来院を設けるため、気になる点を早めに確認できます。</p></div>
-    </div>
-    <div class="gallery"><figure><img src="https://hifuseoul.com/images/site/look/main-lobby.webp" alt="Delight Dermatology Clinic(江南)のメインロビーと受付" loading="lazy" decoding="async" width="1006" height="637"><figcaption>メインロビーと受付</figcaption></figure><figure><img src="https://hifuseoul.com/images/site/look/consultation-room-1.webp" alt="Delight Dermatology Clinic(江南)のカウンセリングルーム" loading="lazy" decoding="async" width="1006" height="637"><figcaption>カウンセリングルーム</figcaption></figure><figure><img src="https://hifuseoul.com/images/site/look/treatment-room-with-sink.webp" alt="Delight Dermatology Clinic(江南)の施術室" loading="lazy" decoding="async" width="1006" height="637"><figcaption>施術室</figcaption></figure><figure><img src="https://hifuseoul.com/images/site/look/recovery-room-1.webp" alt="Delight Dermatology Clinic(江南)のリカバリールーム" loading="lazy" decoding="async" width="1006" height="637"><figcaption>リカバリールーム</figcaption></figure></div>
-    <p class="swipe-hint">スワイプして写真をもっと見る。</p>
-  </div>
-</section>
-
-<section id="treatments" class="dark">
-  <div class="wrap">
-    <div class="tx-head">
-      <div><p class="eyebrow">診療内容</p><h2>毎週のように診ている<br>よくあるお悩み</h2></div>
-      <p>治療が合うかどうかは、肌の状態と健康状態によります。カウンセリングで確認します。</p>
-    </div>
-    <ul class="tx-list">
-      <li><span class="n">01</span><h3><a href="/ja/treatments/acne-scar-treatment-seoul/" style="text-decoration:none">ニキビ跡</a></h3><p>ローリング型、ボックスカー型、癒着(テザード)型の瘢痕は、それぞれ異なるアプローチが必要です。まずタイプを見極めます。</p><span class="arr">&rarr;</span></li>
-      <li><span class="n">02</span><h3><a href="/ja/treatments/pico-laser-seoul/" style="text-decoration:none">色素沈着</a></h3><p>肝斑、日光によるシミ、炎症後の色素沈着は見た目が似ていても、治療への反応は異なります。</p><span class="arr">&rarr;</span></li>
-      <li><span class="n">03</span><h3><a href="/ja/treatments/thermage-flx-seoul/" style="text-decoration:none">リフトアップ・ハリ</a></h3><p>フェイスライン、頬、首のたるみに対する超音波・高周波(RF)の選択肢。</p><span class="arr">&rarr;</span></li>
-      <li><span class="n">04</span><h3><a href="/ja/treatments/pico-laser-seoul/" style="text-decoration:none">レーザー治療</a></h3><p>ピコ秒レーザーなどの各種レーザーを、肌タイプと回復スケジュールに合わせて選びます。</p><span class="arr">&rarr;</span></li>
-      <li><span class="n">05</span><h3><a href="/ja/treatments/rejuran-seoul/" style="text-decoration:none">スキンリニューアル</a></h3><p>くすみ、毛穴詰まり、乾燥が気になる肌に、AQUA Peelなどの保湿・リサーフェシングフェイシャル。</p><span class="arr">&rarr;</span></li>
-    </ul>
-    <p style="margin-top:32px"><a class="btn ghost light" href="/ja/treatments/">すべての治療と料金を見る</a></p>
-  </div>
-</section>
-
-<section id="results">
-  <div class="wrap">
-    <p class="eyebrow">症例</p>
-    <h2>当院の患者さまのビフォー・アフター</h2>
-    <div class="ba-grid"><figure class="ba"><div class="pair"><div><span class="tag">治療前</span><img src="https://hifuseoul.com/images/site/before-after/acne-before.webp" alt="治療前:ニキビ治療プログラム" loading="lazy" decoding="async"></div><div><span class="tag">治療後</span><img src="https://hifuseoul.com/images/site/before-after/acne-after.webp" alt="治療後:ニキビ治療プログラム" loading="lazy" decoding="async"></div></div><figcaption>ニキビ治療プログラム</figcaption></figure><figure class="ba"><div class="pair"><div><span class="tag">治療前</span><img src="https://hifuseoul.com/images/site/before-after/pigmentation-before.webp" alt="治療前:色素沈着のレーザー治療" loading="lazy" decoding="async"></div><div><span class="tag">治療後</span><img src="https://hifuseoul.com/images/site/before-after/pigmentation-after.webp" alt="治療後:色素沈着のレーザー治療" loading="lazy" decoding="async"></div></div><figcaption>色素沈着のレーザー治療</figcaption></figure><figure class="ba"><div class="pair"><div><span class="tag">治療前</span><img src="https://hifuseoul.com/images/site/before-after/ultherapy-before.webp" alt="治療前:Ultherapyリフトアップ治療" loading="lazy" decoding="async"></div><div><span class="tag">治療後</span><img src="https://hifuseoul.com/images/site/before-after/ultherapy-after.webp" alt="治療後:Ultherapyリフトアップ治療" loading="lazy" decoding="async"></div></div><figcaption>Ultherapyリフトアップ治療</figcaption></figure><figure class="ba"><div class="pair"><div><span class="tag">治療前</span><img src="https://hifuseoul.com/images/site/before-after/thermage-2-before.webp" alt="治療前:Thermage FLX タイトニング" loading="lazy" decoding="async"></div><div><span class="tag">治療後</span><img src="https://hifuseoul.com/images/site/before-after/thermage-2-after.webp" alt="治療後:Thermage FLX タイトニング" loading="lazy" decoding="async"></div></div><figcaption>Thermage FLX タイトニング</figcaption></figure><figure class="ba"><div class="pair"><div><span class="tag">治療前</span><img src="https://hifuseoul.com/images/site/before-after/skinbooster-before.webp" alt="治療前:スキンブースターによる肌再生" loading="lazy" decoding="async"></div><div><span class="tag">治療後</span><img src="https://hifuseoul.com/images/site/before-after/skinbooster-after.webp" alt="治療後:スキンブースターによる肌再生" loading="lazy" decoding="async"></div></div><figcaption>スキンブースターによる肌再生</figcaption></figure></div>
-    <p class="swipe-hint">スワイプして症例をもっと見る。</p>
-    <p class="ba-note">各写真は1名の患者さまのものです。結果には個人差があり、施術回数や撮影間隔は症例ごとに異なります。考えられる副作用には、一時的な赤み、腫れ、内出血、色素の変化があります。カウンセリングで医師がご説明します。</p>
-  </div>
-</section>
-
-<section id="doctors">
-  <div class="wrap">
-    <p class="eyebrow">医療チーム</p>
-    <h2>実際にお会いする医師たち</h2>
-    <div class="docs">
-      <article class="doc"><img class="doc-photo" src="https://hifuseoul.com/images/site/doctors/yun.webp?v=d4ba25f9d485" alt="ユン・サンヨル医師" loading="lazy" decoding="async"><h3>ユン・サンヨル医師</h3><p class="role">皮膚科医・リフトアップとレーザー医療</p><p>皮膚科専門医で、当院の代表院長。リフトアップ、レーザー、肌のお悩みについてカウンセリングを行っています。</p></article>
-      <article class="doc"><img class="doc-photo" src="https://hifuseoul.com/images/site/doctors/so.webp" alt="ソ・ビョンウ医師" loading="lazy" decoding="async"><h3>ソ・ビョンウ医師</h3><p class="role">皮膚科医・ニキビ跡と色素沈着</p><p>ニキビ跡や色素沈着のお悩みを診療し、治療後のフォローアップも行います。</p></article>
-      <article class="doc"><img class="doc-photo" src="https://hifuseoul.com/images/site/doctors/park.webp?v=f63b4dfe3429" alt="パク・ユンソ医師" loading="lazy" decoding="async"><h3>パク・ユンソ医師</h3><p class="role">医師・カウンセリングとアフターケア</p><p>カウンセリングとアフターケアを担当し、来院後のご質問に明確にお答えします。</p></article>
-    </div>
-  </div>
-</section>
-
-<section id="instagram" class="ig">
-  <div class="wrap">
-    <p class="eyebrow">Instagramより</p>
-    <h2>クリニックのショート動画</h2>
-    <p class="ig-lead">@delight_gangnamで特に多く再生されたリールです。動画をタップするとこのページで再生されます。一部は韓国語です。</p>
-    <ul class="ig-grid">
-      <li><button class="ig-card" type="button" data-reel="DJT0Y0wThb6"><span class="ig-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span><strong>施術ごとの推奨間隔</strong><small>韓国語</small></button></li>
-      <li><button class="ig-card" type="button" data-reel="Dbfyjehhdeq"><span class="ig-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span><strong>世界中からの患者さまをお迎えしています</strong><small>英語</small></button></li>
-      <li><button class="ig-card" type="button" data-reel="Dbx0KgLBAqc"><span class="ig-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span><strong>ニキビと食事：控えたいもの、選びたいもの</strong><small>韓国語</small></button></li>
-      <li><button class="ig-card" type="button" data-reel="Dghp7owx_5N"><span class="ig-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span><strong>顔の形に合う施術</strong><small>英語・韓国語</small></button></li>
-      <li><button class="ig-card" type="button" data-reel="DhFtFzEhJLM"><span class="ig-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span><strong>頬のこけが気になる方へ</strong><small>英語・韓国語</small></button></li>
-      <li><button class="ig-card" type="button" data-reel="Df_KUVsxbNo"><span class="ig-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span><strong>見えないところまで丁寧に</strong><small>英語・韓国語</small></button></li>
-    </ul>
-    <p class="ig-note">動画は一般的な情報です。適応や結果には個人差があり、副作用が生じることがあります。</p>
-    <a class="btn ghost" href="https://www.instagram.com/delight_gangnam/" target="_blank" rel="noopener">Instagramで@delight_gangnamをフォロー</a>
-  </div>
-</section>
-<section id="journal" class="journal">
-  <div class="wrap">
-    <p class="eyebrow">コラム</p>
-    <h2>医師が書いたコラム</h2>
-    <div class="posts">
-      <article class="post"><small>ニキビ跡</small><h3>レーザーだけでは足りないニキビ跡がある理由</h3><p>瘢痕の形、深さ、色によって、妥当なプランがどう変わるか。</p></article>
-      <article class="post"><small>色素沈着</small><h3>治りにくい色素沈着を治療する前に聞くべきこと</h3><p>原因を推測ではなく特定するために、医師に伝えるべきこと。</p></article>
-      <article class="post"><small>リフトアップ</small><h3>リフトアップのカウンセリングに向けた準備</h3><p>持参するもの、診察する内容、そして通常の回復の流れ。</p></article>
-    </div>
-  </div>
-</section>
-
-<section id="winter" class="journal">
-  <div class="wrap">
-    <p class="eyebrow">旅行の計画</p><h2>1月・2月が適している理由</h2>
-    <div class="season-grid"><div><h3>日差しが弱いソウルの冬</h3><p>ソウルの冬は夏に比べて日差しがかなり弱いため、レーザーや色素治療の後、滞在中の肌の保護がしやすくなります。</p></div><div><h3>比較的落ち着いた時期</h3><p>1月と2月は当院にとって比較的落ち着いた月のため、通常、ご希望の日程・時間・医師を確保しやすくなります。</p></div><div><h3>短い滞在にも組み込みやすい</h3><p>Ultherapy Prime 2台とSofwave 2台があるため、リフトアップ治療を短い旅行の日程に組み込めることが多くあります。</p></div></div>
-    <div class="country-grid"><div><h3>オーストラリア</h3><p>夏の学校休暇は、州によって1月下旬または2月上旬まで続きます。帰国後は強い夏の日差しの中に戻るため、レーザーや色素治療の後はご自宅でも徹底した紫外線対策が必要です。帰国日をお知らせいただければ、担当医がそれに合わせて治療を計画します。</p></div><div><h3>日本</h3><p>年末年始の休みや、1月の成人の日の3連休(2027年1月11日)は短い旅行にちょうどよく、ソウルは日本の多くの都市から短いフライトで行けます。</p></div><div><h3>台湾</h3><p>2027年の旧正月は2月6日で、その前後の休暇を利用すれば数日間の旅行が可能です。</p></div><div><h3>香港</h3><p>2027年2月6日、8日、9日の旧正月の祝日で数日の休みが取れ、ソウルまでは短いフライトです。</p></div></div>
-    <p class="season-note">韓国にも旧正月の連休(2027年2月5日〜8日)があります。この期間に航空券を予約する前に、当院の診療日をお問い合わせください。</p>
-  </div>
-</section>
-
-<section id="faq">
-  <div class="wrap faq-grid">
-    <div><p class="eyebrow">よくある質問</p><h2>ご来院の前に</h2></div>
-    <div>
-      <details><summary>予約は必要ですか?</summary><p>はい。事前にご予約いただくと、カウンセリングに十分な時間を確保できます。下記からメッセージを送るか、クリニックにお電話ください。</p></details>
-      <details><summary>初回の来院で治療を始めますか?</summary><p>必ずしもそうではありません。初回は診察とプランづくりのための来院です。治療が適していて、ご本人が納得されている場合は、医師が時期についてご相談します。</p></details>
-      <details><summary>海外からの患者も診てもらえますか?</summary><p>はい。ご予約の際に渡航日程をお知らせいただければ、スケジュールと回復に必要な期間に合わせて計画します。WhatsApp、KakaoTalk、LINEでご連絡いただけます。</p></details>
-      <details><summary>効果は保証されますか?</summary><p>いいえ。結果には個人差があり、どの施術にも一定のリスクがあります。お決めになる前に、医師がその両方をご説明します。</p></details>
+    <p class="eyebrow">見てみる</p>
+    <h2>お探しの情報</h2>
+    <div class="ex-grid">
+      <a href="/ja/about/"><h3>ディライトについて</h3><p>医師、診療の進め方、患者さまの結果をご紹介します。</p><span>クリニック紹介</span></a>
+      <a href="/ja/pricing/"><h3>料金</h3><p>すべての施術の価格帯を掲載しています。付加価値税（VAT）は別途表示しています。</p><span>料金</span></a>
+      <a href="/ja/visit/"><h3>ご来院の案内</h3><p>1月・2月がおすすめの理由と、よくあるご質問への回答。</p><span>ご来院の案内</span></a>
+      <a href="/ja/videos/"><h3>クリニックのショート動画</h3><p>Instagram で特によく見られているリールです。</p><span>動画</span></a>
     </div>
   </div>
 </section>

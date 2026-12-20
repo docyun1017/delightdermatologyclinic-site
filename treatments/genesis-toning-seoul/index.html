@@ -6,8 +6,6 @@
 <title>Genesis toning in Gangnam, Seoul | Delight Dermatology</title>
 <meta name="description" content="Genesis toning at Delight Dermatology Clinic in Gangnam, Seoul: gentle 1064 nm laser for redness and rosacea, KRW 200,000 to 1,450,000, 4 to 6 sessions.">
 <link rel="canonical" href="https://www.delightdermatologyclinic.com/treatments/genesis-toning-seoul/">
-<link rel="alternate" hreflang="en" href="https://www.delightdermatologyclinic.com/treatments/genesis-toning-seoul/">
-<link rel="alternate" hreflang="x-default" href="https://www.delightdermatologyclinic.com/treatments/genesis-toning-seoul/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Delight Dermatology Clinic">
 <meta property="og:title" content="Genesis toning in Gangnam, Seoul | Delight Dermatology">
@@ -203,54 +201,36 @@ td{color:var(--ink-2)}
 }
 .swipe-hint{display:none;font-size:.85rem;color:var(--ink-2);margin-top:10px}
 
-
-.tx-hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:48px;align-items:start}
-.tx-hero .devimg{margin:0;background:var(--paper-2);border:1px solid var(--line);aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;overflow:hidden}
-.tx-hero .devimg img{width:100%;height:100%;object-fit:contain}
-.glance dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:10px 18px;margin-top:10px}
-.glance dt{font-weight:600}.glance dd{color:var(--ink-2);margin:0}
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px}
-.plain{padding-left:1.1em;margin-top:16px}.plain li{margin:8px 0;color:var(--ink-2)}
-.body-text{color:var(--ink-2);margin-top:16px;max-width:620px}
-.dr{display:grid;grid-template-columns:120px minmax(0,1fr);gap:20px;align-items:start;margin-top:28px}
-.dr img{width:120px;aspect-ratio:3/4;object-fit:cover;object-position:top}
-.dr .role{color:var(--clay-d);font-weight:500;margin:4px 0 10px}
-.rel{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;margin-top:24px}
-.rel a{display:block;border:1px solid var(--line);padding:18px;text-decoration:none;background:var(--paper)}
-.rel a:hover{border-color:var(--ink)}
-.rel small,.tx-index small{display:block;color:var(--clay-d);font-weight:600;font-size:.75rem;letter-spacing:.08em;text-transform:uppercase}
-.rel strong{font-family:var(--serif);font-weight:400;font-size:1.25rem}
-.price-note{font-size:.88rem;color:var(--ink-2);margin-top:14px;max-width:760px}
-.cat-h{font-size:clamp(1.6rem,3vw,2.2rem);margin-top:64px;padding-bottom:12px;border-bottom:1px solid var(--line)}
-.tx-index{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px;margin-top:40px}
-.tx-index a{display:block;border-top:2px solid var(--ink);padding:18px 0;text-decoration:none}
-.tx-index h3{margin:6px 0 8px}.tx-index p{color:var(--ink-2);font-size:.95rem}
-@media(max-width:900px){.tx-hero,.two{grid-template-columns:1fr;gap:28px}.glance dl{grid-template-columns:1fr;gap:2px 0}.glance dd{margin-bottom:10px}}
-
-/* contact buttons in each service's own colours (pill shape) */
-.ch{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:12px 24px 12px 18px;font-family:var(--sans);font-weight:600;font-size:.95rem;line-height:1.2;letter-spacing:.01em;text-decoration:none;border:0;border-radius:999px!important;cursor:pointer;transition:transform .15s,box-shadow .15s,background .15s}
-.ch svg{width:22px;height:22px;flex:none}
-.ch:hover{transform:translateY(-1px)}
-.ch:focus-visible{outline:3px solid #1D2623;outline-offset:3px}
-.ch-wa{background:#25D366;color:#fff;box-shadow:0 6px 16px rgba(37,211,102,.32)}.ch-wa:hover{background:#1EBE5A}
-.ch-line{background:#06C755;color:#fff;box-shadow:0 6px 16px rgba(6,199,85,.30)}.ch-line:hover{background:#05B34C}
-.ch-kakao{background:#FEE500;color:#191919;box-shadow:0 6px 16px rgba(160,140,0,.25)}.ch-kakao:hover{background:#F2DA00}
-.ch-tel{background:#fff;color:#1D2623;box-shadow:0 0 0 1px #D7DBDE,0 6px 16px rgba(0,0,0,.10)}
-.ch-mail{background:transparent;color:inherit;box-shadow:inset 0 0 0 1px currentColor}
-.channels .ch{width:100%;max-width:320px;justify-content:flex-start}
-.contact .ch-tel{background:#fff}
+/* contact buttons: round brand-colour icons in one row (in page) or one column (floating) */
+.ch{display:inline-flex;flex-direction:column;align-items:center;gap:8px;text-decoration:none;color:inherit;font-family:var(--sans);font-size:.8rem;font-weight:500;letter-spacing:.02em;line-height:1.2;text-align:center;cursor:pointer}
+.ch .ic{display:flex;align-items:center;justify-content:center;width:60px;height:60px;border-radius:50%!important;flex:none;transition:transform .15s,box-shadow .15s}
+.ch .ic svg{width:26px;height:26px}
+.ch:hover .ic{transform:translateY(-2px)}
+.ch:focus-visible{outline:none}.ch:focus-visible .ic{outline:3px solid #C2A26E;outline-offset:3px}
+.ch-wa .ic{background:#25D366;color:#fff;box-shadow:0 6px 16px rgba(37,211,102,.35)}
+.ch-line .ic{background:#06C755;color:#fff;box-shadow:0 6px 16px rgba(6,199,85,.32)}
+.ch-kakao .ic{background:#FEE500;color:#191919;box-shadow:0 6px 16px rgba(160,140,0,.28)}
+.ch-ig .ic{background:radial-gradient(circle at 30% 107%,#fdf497 0%,#fdf497 5%,#fd5949 45%,#d6249f 60%,#285AEB 90%);color:#fff;box-shadow:0 6px 16px rgba(214,36,159,.30)}
+.ch-tel .ic{background:#fff;color:#1C1D1F;box-shadow:0 0 0 1px #D7DBDE,0 6px 16px rgba(0,0,0,.12)}
+.ch-mail .ic{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+.ch-row{display:flex;flex-wrap:wrap;gap:18px 20px;margin:6px 0 4px}
+.ch-row .ch{width:68px}
 .cta-bar{position:fixed;z-index:30;right:16px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:10px}
-.cta-bar .ch{position:relative;width:54px;height:54px;min-height:0;padding:0;gap:0;justify-content:center;border-radius:50%!important}
-.cta-bar .ch svg{width:24px;height:24px}
-.cta-bar .ch span{position:absolute;right:66px;top:50%;transform:translateY(-50%);white-space:nowrap;background:#1C1D1F;color:#fff;font-size:.78rem;font-weight:500;letter-spacing:.04em;padding:7px 12px;border-radius:999px!important;opacity:0;pointer-events:none;transition:opacity .15s}
+.cta-bar .ch{position:relative}
+.cta-bar .ch .ic{width:52px;height:52px}
+.cta-bar .ch .ic svg{width:24px;height:24px}
+.cta-bar .ch span{position:absolute;right:64px;top:50%;transform:translateY(-50%);white-space:nowrap;background:#1C1D1F;color:#fff;font-size:.78rem;font-weight:500;letter-spacing:.04em;padding:7px 12px;border-radius:999px!important;opacity:0;pointer-events:none;transition:opacity .15s}
 .cta-bar .ch:hover span,.cta-bar .ch:focus-visible span{opacity:1}
 @media(max-width:900px){
-  .cta-bar{right:8px;top:auto;bottom:calc(88px + env(safe-area-inset-bottom));transform:none;gap:8px}
-  .cta-bar .ch{width:46px;height:46px}
-  .cta-bar .ch svg{width:21px;height:21px}
+  .cta-bar{right:8px;top:auto;bottom:calc(84px + env(safe-area-inset-bottom));transform:none;gap:8px}
+  .cta-bar .ch .ic{width:44px;height:44px}
+  .cta-bar .ch .ic svg{width:20px;height:20px}
   .cta-bar .ch span{display:none}
+  .ch-row{gap:16px 12px}
+  .ch-row .ch{width:62px}
+  .ch-row .ch .ic{width:54px;height:54px}
 }
-@media(prefers-reduced-motion:reduce){.ch{transition:none}.ch:hover{transform:none}}
+@media(prefers-reduced-motion:reduce){.ch .ic{transition:none}.ch:hover .ic{transform:none}}
 @media print{.cta-bar{display:none}}
 
 .map{grid-column:1/-1;margin-top:8px}
@@ -309,6 +289,160 @@ footer a{color:#C9CDD2}
 .hero-full .btn:hover{background:var(--gold);border-color:var(--gold);color:#111}
 .hero-full .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
 @media(max-width:900px){section{padding:84px 0}.hero-full{min-height:82vh}.hero-full .hero-copy{padding-bottom:48px}nav a{letter-spacing:.12em}}
+
+.sig-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;margin-top:36px}
+.sig-card{display:flex;flex-direction:column;text-decoration:none;color:inherit;background:#fff;border:1px solid var(--line);transition:border-color .15s,transform .15s}
+.sig-card:hover{border-color:var(--clay);transform:translateY(-2px)}
+.sig-card .sig-img{aspect-ratio:1/1;background:var(--paper-2);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.sig-card .sig-img img{width:100%;height:100%;object-fit:contain}
+.sig-card .sig-body{padding:16px 16px 18px}
+.sig-card h3{font-size:1.15rem;margin:0 0 8px}
+.sig-card p{font-size:.88rem;color:var(--ink-2);margin:0;line-height:1.5}
+.sig-card .sig-price{margin-top:10px;font-size:.8rem;color:var(--clay);letter-spacing:.02em}
+.why-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:36px;border-top:1px solid var(--gold)}
+.why-grid>div{padding:26px 28px 26px 0}
+.why-grid>div:not(:nth-child(3n+1)){padding-left:28px;border-left:1px solid rgba(255,255,255,.14)}
+.why-grid h3{font-size:1.15rem;margin:0 0 10px}
+.why-grid p{font-size:.93rem;opacity:.82;margin:0}
+.why-grid .n{display:block;font-family:var(--serif);font-style:italic;color:var(--gold);margin-bottom:8px}
+.season-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:32px}
+.season-grid h3{font-size:1.1rem;margin:0 0 8px}
+.season-grid p{font-size:.93rem;color:var(--ink-2);margin:0}
+.country-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:28px}
+.country-grid>div{background:#fff;border:1px solid var(--line);padding:20px}
+.country-grid h3{font-size:1.05rem;margin:0 0 8px;color:var(--ink)}
+.country-grid p{font-size:.9rem;color:var(--ink-2);margin:0}
+.season-note{margin-top:22px;font-size:.88rem;color:var(--ink-2)}
+.why-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 28px;margin-top:24px}
+.why-strip div{border-top:1px solid var(--gold);padding-top:12px}
+.why-strip strong{display:block;font-size:.98rem;margin-bottom:4px}
+.why-strip span{font-size:.88rem;opacity:.8}
+@media(max-width:1000px){.sig-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.country-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:800px){.why-grid,.season-grid,.why-strip{grid-template-columns:1fr}.why-grid>div,.why-grid>div:not(:nth-child(3n+1)){padding:22px 0;border-left:0;border-top:1px solid rgba(255,255,255,.14)}}
+@media(max-width:520px){.country-grid{grid-template-columns:1fr}}
+
+.tx-hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:48px;align-items:start}
+.tx-hero .devimg{margin:0;background:var(--paper-2);border:1px solid var(--line);aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.tx-hero .devimg img{width:100%;height:100%;object-fit:contain}
+.glance dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:10px 18px;margin-top:10px}
+.glance dt{font-weight:600}.glance dd{color:var(--ink-2);margin:0}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px}
+.plain{padding-left:1.1em;margin-top:16px}.plain li{margin:8px 0;color:var(--ink-2)}
+.body-text{color:var(--ink-2);margin-top:16px;max-width:620px}
+.dr{display:grid;grid-template-columns:120px minmax(0,1fr);gap:20px;align-items:start;margin-top:28px}
+.dr img{width:120px;aspect-ratio:3/4;object-fit:cover;object-position:top}
+.dr .role{color:var(--clay-d);font-weight:500;margin:4px 0 10px}
+.rel{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;margin-top:24px}
+.rel a{display:block;border:1px solid var(--line);padding:18px;text-decoration:none;background:var(--paper)}
+.rel a:hover{border-color:var(--ink)}
+.rel small,.tx-index small{display:block;color:var(--clay-d);font-weight:600;font-size:.75rem;letter-spacing:.08em;text-transform:uppercase}
+.rel strong{font-family:var(--serif);font-weight:400;font-size:1.25rem}
+.price-note{font-size:.88rem;color:var(--ink-2);margin-top:14px;max-width:760px}
+.cat-h{font-size:clamp(1.6rem,3vw,2.2rem);margin-top:64px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.tx-index{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px;margin-top:40px}
+.tx-index a{display:block;border-top:2px solid var(--ink);padding:18px 0;text-decoration:none}
+.tx-index h3{margin:6px 0 8px}.tx-index p{color:var(--ink-2);font-size:.95rem}
+@media(max-width:900px){.tx-hero,.two{grid-template-columns:1fr;gap:28px}.glance dl{grid-template-columns:1fr;gap:2px 0}.glance dd{margin-bottom:10px}}
+
+/* contact buttons: round brand-colour icons in one row (in page) or one column (floating) */
+.ch{display:inline-flex;flex-direction:column;align-items:center;gap:8px;text-decoration:none;color:inherit;font-family:var(--sans);font-size:.8rem;font-weight:500;letter-spacing:.02em;line-height:1.2;text-align:center;cursor:pointer}
+.ch .ic{display:flex;align-items:center;justify-content:center;width:60px;height:60px;border-radius:50%!important;flex:none;transition:transform .15s,box-shadow .15s}
+.ch .ic svg{width:26px;height:26px}
+.ch:hover .ic{transform:translateY(-2px)}
+.ch:focus-visible{outline:none}.ch:focus-visible .ic{outline:3px solid #C2A26E;outline-offset:3px}
+.ch-wa .ic{background:#25D366;color:#fff;box-shadow:0 6px 16px rgba(37,211,102,.35)}
+.ch-line .ic{background:#06C755;color:#fff;box-shadow:0 6px 16px rgba(6,199,85,.32)}
+.ch-kakao .ic{background:#FEE500;color:#191919;box-shadow:0 6px 16px rgba(160,140,0,.28)}
+.ch-ig .ic{background:radial-gradient(circle at 30% 107%,#fdf497 0%,#fdf497 5%,#fd5949 45%,#d6249f 60%,#285AEB 90%);color:#fff;box-shadow:0 6px 16px rgba(214,36,159,.30)}
+.ch-tel .ic{background:#fff;color:#1C1D1F;box-shadow:0 0 0 1px #D7DBDE,0 6px 16px rgba(0,0,0,.12)}
+.ch-mail .ic{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+.ch-row{display:flex;flex-wrap:wrap;gap:18px 20px;margin:6px 0 4px}
+.ch-row .ch{width:68px}
+.cta-bar{position:fixed;z-index:30;right:16px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:10px}
+.cta-bar .ch{position:relative}
+.cta-bar .ch .ic{width:52px;height:52px}
+.cta-bar .ch .ic svg{width:24px;height:24px}
+.cta-bar .ch span{position:absolute;right:64px;top:50%;transform:translateY(-50%);white-space:nowrap;background:#1C1D1F;color:#fff;font-size:.78rem;font-weight:500;letter-spacing:.04em;padding:7px 12px;border-radius:999px!important;opacity:0;pointer-events:none;transition:opacity .15s}
+.cta-bar .ch:hover span,.cta-bar .ch:focus-visible span{opacity:1}
+@media(max-width:900px){
+  .cta-bar{right:8px;top:auto;bottom:calc(84px + env(safe-area-inset-bottom));transform:none;gap:8px}
+  .cta-bar .ch .ic{width:44px;height:44px}
+  .cta-bar .ch .ic svg{width:20px;height:20px}
+  .cta-bar .ch span{display:none}
+  .ch-row{gap:16px 12px}
+  .ch-row .ch{width:62px}
+  .ch-row .ch .ic{width:54px;height:54px}
+}
+@media(prefers-reduced-motion:reduce){.ch .ic{transition:none}.ch:hover .ic{transform:none}}
+@media print{.cta-bar{display:none}}
+
+.map{grid-column:1/-1;margin-top:8px}
+.map iframe{display:block;width:100%;height:420px;border:0;background:#e9ecee}
+.map p{margin-top:10px;font-size:.9rem;color:#B9C6BF}.map a{color:#E0A68B}
+@media(max-width:600px){.map iframe{height:380px}}
+
+/* hotel theme: white and charcoal, champagne gold accents, square corners */
+:root{--paper:#FFFFFF;--paper-2:#F3F4F5;--ink:#1C1D1F;--ink-2:#55585C;--line:#DCDDE0;--forest:#15181C;--clay:#A8895A;--clay-d:#8C7047;--gold:#C2A26E;
+  --serif:'Cormorant Garamond',Georgia,'Times New Roman',serif;--sans:'Jost',system-ui,-apple-system,sans-serif;--max:1200px}
+body{font-weight:300;font-size:17px;letter-spacing:.01em;color:var(--ink)}
+strong,b,dt,th{font-weight:500}
+h1,h2,h3{font-weight:300;letter-spacing:0}
+h1{font-size:clamp(2.6rem,5.6vw,4.6rem);line-height:1.04}
+h2{font-size:clamp(2.1rem,4vw,3.3rem);line-height:1.08}
+h3{font-weight:400}
+.eyebrow{font-family:var(--sans);font-size:.72rem;font-weight:500;letter-spacing:.28em;color:var(--clay-d);margin-bottom:22px}
+section{padding:128px 0}
+.btn{background:var(--ink);color:#fff;font-weight:400;font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;padding:17px 30px;border:1px solid var(--ink)}
+.btn:hover{background:#000}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+.btn.ghost.light{color:#fff;border-color:rgba(255,255,255,.55)}
+.btn.ghost.light:hover{background:#fff;color:var(--ink)}
+header{background:rgba(255,255,255,.96)}
+.nav{height:84px}
+.logo{font-family:var(--serif);font-size:1.25rem;font-weight:500;letter-spacing:.18em;text-transform:uppercase}
+.logo span{color:var(--clay)}
+nav ul{gap:34px}
+nav a{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-2)}
+.nav .btn{padding:13px 22px}
+.dark,.contact{background:var(--forest)}
+.dark .eyebrow,.contact .eyebrow,.contact dt{color:var(--gold)}
+.tx-head p,.tx-list p,.contact p,label{color:#B8BDC3}
+.tx-list .n,.tx-list .arr,.contact dd a,.note a,.map a{color:var(--gold)}
+.steps{border-top:1px solid var(--clay)}
+.step .n{color:var(--clay)}
+.post{border-top:1px solid var(--ink)}
+.facts strong{font-weight:400}
+.glance{border:1px solid var(--line);border-top:2px solid var(--clay);padding:28px 32px}
+.glance-title{letter-spacing:.2em;text-transform:uppercase;font-size:.72rem;font-weight:500;color:var(--clay-d)}
+.ba .tag{font-weight:500;letter-spacing:.12em;text-transform:uppercase;font-size:.68rem}
+summary{font-weight:400}
+summary::after{color:var(--clay)}
+footer{background:#0F1114;color:#9AA0A6;border-top:0}
+footer a{color:#C9CDD2}
+.hero-full{position:relative;min-height:min(88vh,780px);display:flex;align-items:flex-end;padding:0;color:#fff;overflow:hidden;background:#15181C}
+.hero-full .hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 28%}
+.hero-full::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(10,12,15,.86) 0%,rgba(10,12,15,.5) 38%,rgba(10,12,15,.08) 72%)}
+.hero-full .hero-copy{position:relative;z-index:1;padding-top:200px;padding-bottom:76px}
+.hero-full .eyebrow{color:var(--gold)}
+.hero-full h1{color:#fff;max-width:880px}
+.hero-full h1 em{color:var(--gold)}
+.hero-full p.lead{color:#E3E5E8;max-width:600px;margin:24px 0 34px}
+.hero-full .btn{background:#fff;color:var(--ink);border-color:#fff}
+.hero-full .btn:hover{background:var(--gold);border-color:var(--gold);color:#111}
+.hero-full .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+@media(max-width:900px){section{padding:84px 0}.hero-full{min-height:82vh}.hero-full .hero-copy{padding-bottom:48px}nav a{letter-spacing:.12em}}
+/* lang-menu */
+.lang{position:relative;margin-left:14px;font-size:.8rem;letter-spacing:.06em}
+.lang summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:6px;padding:8px 10px;border:1px solid var(--line);color:var(--ink)}
+.lang summary::-webkit-details-marker{display:none}
+.lang summary svg{width:16px;height:16px}
+.lang ul{position:absolute;right:0;top:calc(100% + 6px);z-index:40;list-style:none;margin:0;padding:6px 0;background:#fff;border:1px solid var(--line);box-shadow:0 10px 30px rgba(0,0,0,.10);min-width:170px}
+.lang li a{display:block;padding:8px 16px;text-decoration:none;color:var(--ink);letter-spacing:0;font-size:.9rem}
+.lang li a:hover,.lang li a[aria-current]{background:var(--paper-2)}
+[dir=rtl] .lang{margin-left:0;margin-right:14px}[dir=rtl] .lang ul{right:auto;left:0}
+[dir=rtl] .cta-bar{right:auto;left:16px}
+@media(max-width:900px){[dir=rtl] .cta-bar{left:8px}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MedicalWebPage", "@id": "https://www.delightdermatologyclinic.com/treatments/genesis-toning-seoul/#page", "url": "https://www.delightdermatologyclinic.com/treatments/genesis-toning-seoul/", "name": "Genesis toning in Gangnam, Seoul | Delight Dermatology", "description": "Genesis toning at Delight Dermatology Clinic in Gangnam, Seoul: gentle 1064 nm laser for redness and rosacea, KRW 200,000 to 1,450,000, 4 to 6 sessions.", "inLanguage": "en", "lastReviewed": "2026-12-20", "reviewedBy": {"@type": "Physician", "name": "Dr. Sang Youl Yun", "medicalSpecialty": "Dermatology"}, "publisher": {"@id": "https://www.delightdermatologyclinic.com/#clinic"}, "about": {"@id": "https://www.delightdermatologyclinic.com/treatments/genesis-toning-seoul/#procedure"}}, {"@type": "MedicalProcedure", "@id": "https://www.delightdermatologyclinic.com/treatments/genesis-toning-seoul/#procedure", "name": "Genesis toning", "procedureType": "https://schema.org/NoninvasiveProcedure"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.delightdermatologyclinic.com/"}, {"@type": "ListItem", "position": 2, "name": "Treatments", "item": "https://www.delightdermatologyclinic.com/treatments/"}, {"@type": "ListItem", "position": 3, "name": "Genesis toning", "item": "https://www.delightdermatologyclinic.com/treatments/genesis-toning-seoul/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does it cure rosacea?", "acceptedAnswer": {"@type": "Answer", "text": "No. It helps manage redness alongside medical care."}}, {"@type": "Question", "name": "Can a full course be done in one trip?", "acceptedAnswer": {"@type": "Answer", "text": "No; a single session can start it."}}, {"@type": "Question", "name": "How much does it cost at Delight?", "acceptedAnswer": {"@type": "Answer", "text": "KRW 200,000 to 1,450,000, single or package, excluding 10% VAT."}}]}]}</script>
 </head>
@@ -362,6 +496,7 @@ footer a{color:#C9CDD2}
     <div class="glance" style="margin-top:24px"><dl><dt>Price</dt><dd>GentleMax Genesis toning KRW 200,000 to 1,450,000, single or package</dd></dl></div>
     <p class="price-note">Prices exclude 10% VAT. Treatments performed by Dr. Sang Youl Yun are 10% higher from 1 December 2026. Consultation fee: KRW 55,000 with Dr. Sang Youl Yun and KRW 33,000 with the other doctors (VAT included). The final amount is confirmed after your examination.</p>
     <div class="dr"><img src="https://hifuseoul.com/images/site/doctors/yun.webp?v=d4ba25f9d485" alt="Dr. Sang Youl Yun" loading="lazy" decoding="async"><div><h3>Dr. Sang Youl Yun</h3><p class="role">Founder and Medical Director, board-certified dermatologist (Korea)</p><p class="body-text" style="margin-top:0">International Fellow, American Academy of Dermatology. Sculptra&reg; Master, Galderma. Thermage FLX&reg; TTT Master Trainer. KOL, Elravie Re2O and ADVATx. <a href="/gangnam-skin-clinic-cost-itinerary-guide/#doctors">Full credentials</a></p></div></div>
+    <div class="why-strip"><div><strong>A dermatologist treats you</strong><span>Your treatment is planned and carried out by a board-certified dermatologist.</span></div><div><strong>Trainer and KOL experience</strong><span>Sculptra Master, Thermage FLX TTT Master Trainer, KOL for Elravie Re2O and ADVATx.</span></div><div><strong>Prices published</strong><span>Price ranges with VAT shown separately, and a written quote before treatment.</span></div></div>
   </div>
 </section>
 
@@ -392,12 +527,8 @@ footer a{color:#C9CDD2}
     </div>
     <div class="channels">
       <p class="ch-title">Message us</p>
-      <a class="ch ch-wa" href="https://wa.me/821026795179?text=Hello%20Delight%20Dermatology%20Clinic.%20I%27m%20in%20Seoul%20from%20%5Bdate%5D%20to%20%5Bdate%5D.%20I%27m%20interested%20in%20Genesis%20toning.%20Could%20you%20tell%20me%20the%20price%20range%20and%20two%20possible%20appointment%20times%3F" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>WhatsApp: send my dates</span></a>
-      <a class="ch ch-line" href="https://line.me/R/ti/p/@357fftix" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg><span>LINE</span></a>
-      <a class="ch ch-kakao" href="https://pf.kakao.com/_iyWZn" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.48 3 2 6.58 2 11c0 2.85 1.86 5.35 4.66 6.77l-.95 3.48c-.08.3.26.55.52.38l4.15-2.75c.53.07 1.07.12 1.62.12 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg><span>KakaoTalk</span></a>
-      <a class="ch ch-tel" href="tel:+82251799991"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg><span>+82 2 517 9991</span></a>
-      <a class="ch ch-mail" href="mailto:delightskinofficial@gmail.com?subject=Consultation%20inquiry"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 5h18c.6 0 1 .4 1 1v12c0 .6-.4 1-1 1H3c-.6 0-1-.4-1-1V6c0-.6.4-1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4L12 12.2z"/></svg><span>Email</span></a>
-      <p class="note">We reply during clinic hours (Korea time). Please do not send medical records or photos in the first message.</p>
+      <div class="ch-row"><a class="ch ch-wa" href="https://wa.me/821026795179?text=Hello%20Delight%20Dermatology%20Clinic.%20I%27m%20in%20Seoul%20from%20%5Bdate%5D%20to%20%5Bdate%5D.%20I%27m%20interested%20in%20Genesis%20toning.%20Could%20you%20tell%20me%20the%20price%20range%20and%20two%20possible%20appointment%20times%3F" target="_blank" rel="noopener" aria-label="WhatsApp: send my dates"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></i><span>WhatsApp</span></a><a class="ch ch-line" href="https://line.me/R/ti/p/@357fftix" target="_blank" rel="noopener"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg></i><span>LINE</span></a><a class="ch ch-kakao" href="https://pf.kakao.com/_iyWZn" target="_blank" rel="noopener"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.48 3 2 6.58 2 11c0 2.85 1.86 5.35 4.66 6.77l-.95 3.48c-.08.3.26.55.52.38l4.15-2.75c.53.07 1.07.12 1.62.12 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg></i><span>KakaoTalk</span></a><a class="ch ch-ig" href="https://www.instagram.com/delight_gangnam/" target="_blank" rel="noopener"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></i><span>Instagram</span></a><a class="ch ch-tel" href="tel:+82251799991" aria-label="Call +82 2 517 9991"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg></i><span>Call</span></a><a class="ch ch-mail" href="mailto:delightskinofficial@gmail.com?subject=Consultation%20inquiry"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 5h18c.6 0 1 .4 1 1v12c0 .6-.4 1-1 1H3c-.6 0-1-.4-1-1V6c0-.6.4-1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4L12 12.2z"/></svg></i><span>Email</span></a></div>
+      <p class="note">Phone +82 2 517 9991. We reply during clinic hours (Korea time). Please do not send medical records or photos in the first message.</p>
     </div>
     <div class="map"><iframe title="Delight Dermatology Clinic on Google Maps" src="https://maps.google.com/maps?q=Delight%20Dermatology%20Clinic%2C%20509%20Gangnam-daero%2C%20Seocho-gu%2C%20Seoul&amp;z=16&amp;hl=en&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Delight%20Dermatology%20Clinic&amp;query_place_id=ChIJE6P5YgCjfDUR4HJQa08JmZc" rel="noopener">Open in Google Maps</a> · 4th Floor, Building B, 509 Gangnam-daero, Seocho-gu, Seoul 06536</p></div>
   </div>
@@ -412,6 +543,6 @@ footer a{color:#C9CDD2}
     <p>&copy; 2026 Delight Dermatology Clinic</p>
   </div>
 </footer>
-<nav class="cta-bar" aria-label="Contact the clinic"><a class="ch ch-wa" href="https://wa.me/821026795179?text=Hello%20Delight%20Dermatology%20Clinic.%20I%27m%20in%20Seoul%20from%20%5Bdate%5D%20to%20%5Bdate%5D.%20I%27m%20interested%20in%20Genesis%20toning.%20Could%20you%20tell%20me%20the%20price%20range%20and%20two%20possible%20appointment%20times%3F" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>WhatsApp</span></a><a class="ch ch-line" href="https://line.me/R/ti/p/@357fftix" rel="noopener" aria-label="LINE"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg><span>LINE</span></a><a class="ch ch-kakao" href="https://pf.kakao.com/_iyWZn" rel="noopener" aria-label="KakaoTalk"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.48 3 2 6.58 2 11c0 2.85 1.86 5.35 4.66 6.77l-.95 3.48c-.08.3.26.55.52.38l4.15-2.75c.53.07 1.07.12 1.62.12 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg><span>KakaoTalk</span></a><a class="ch ch-tel" href="tel:+82251799991" aria-label="Call the clinic"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg><span>Call the clinic</span></a></nav>
+<nav class="cta-bar" aria-label="Contact the clinic"><a class="ch ch-wa" href="https://wa.me/821026795179?text=Hello%20Delight%20Dermatology%20Clinic.%20I%27m%20in%20Seoul%20from%20%5Bdate%5D%20to%20%5Bdate%5D.%20I%27m%20interested%20in%20Genesis%20toning.%20Could%20you%20tell%20me%20the%20price%20range%20and%20two%20possible%20appointment%20times%3F" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></i><span>WhatsApp</span></a><a class="ch ch-line" href="https://line.me/R/ti/p/@357fftix" target="_blank" rel="noopener" aria-label="LINE"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg></i><span>LINE</span></a><a class="ch ch-kakao" href="https://pf.kakao.com/_iyWZn" target="_blank" rel="noopener" aria-label="KakaoTalk"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.48 3 2 6.58 2 11c0 2.85 1.86 5.35 4.66 6.77l-.95 3.48c-.08.3.26.55.52.38l4.15-2.75c.53.07 1.07.12 1.62.12 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg></i><span>KakaoTalk</span></a><a class="ch ch-ig" href="https://www.instagram.com/delight_gangnam/" target="_blank" rel="noopener" aria-label="Instagram"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></i><span>Instagram</span></a><a class="ch ch-tel" href="tel:+82251799991" aria-label="Call the clinic"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg></i><span>Call the clinic</span></a></nav>
 </body>
 </html>

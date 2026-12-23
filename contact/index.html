@@ -403,10 +403,10 @@ html[lang=ar] *{letter-spacing:0!important}
 var dn;try{dn=new Intl.DisplayNames([L,'en'],{type:'region'})}catch(e){}var codes=Object.keys(DIAL).filter(function(c){return /^[A-Z]{2}$/.test(c)});var rows=codes.map(function(c){var n=c;try{n=dn?dn.of(c):c}catch(e){}return [c,n]}).sort(function(a,b){return a[1].localeCompare(b[1],L)});
 var dl=$('crCountries'),ds=$('f-dial');rows.forEach(function(r){var o=document.createElement('option');o.value=r[1];dl.appendChild(o);var d=document.createElement('option');d.value=r[0];d.textContent=r[0]+' '+r[1]+' (+'+DIAL[r[0]]+')';ds.appendChild(d)});
 var guess={ko:'KR',ja:'JP','zh-Hant':'TW','zh-Hans':'CN',th:'TH',vi:'VN',id:'ID',ar:'SA',ru:'RU',en:'US'}[L]||'US';ds.value=guess;
-$('f-nat').addEventListener('change',function(){var v=this.value;for(var i=0;i<rows.length;i++)if(rows[i][1]===v){ds.value=rows[i][0];break}});
+$('f-nat').addEventListener('change',function(){var v=this.value;for(var i=0;rows.length>i;i++)if(rows[i][1]===v){ds.value=rows[i][0];break}});
 var dt=$('f-date'),tm=$('f-time');var today=new Date();dt.min=today.toISOString().slice(0,10);
 dt.addEventListener('change',function(){tm.innerHTML='';var v=dt.value;if(!v){tm.disabled=true;tm.add(new Option(T('m-first'),''));return}var d=new Date(v+'T12:00:00'),w=d.getDay(),md=v.slice(5);
-if(w===0||md==='01-01'||md==='12-25'){tm.disabled=true;tm.add(new Option(T('m-closed'),''));return}var end=w===6?16:20,sl=[];for(var h=10;h<end;h++){if(w!==6&&h===13)continue;sl.push(('0'+h).slice(-2)+':00',('0'+h).slice(-2)+':30')}
+if(w===0||md==='01-01'||md==='12-25'){tm.disabled=true;tm.add(new Option(T('m-closed'),''));return}var end=w===6?16:20,sl=[];for(var h=10;end>h;h++){if(w!==6&&h===13)continue;sl.push(('0'+h).slice(-2)+':00',('0'+h).slice(-2)+':30')}
 tm.disabled=false;tm.add(new Option(T('m-sel'),''));sl.forEach(function(s){tm.add(new Option(s,s))})});
 var rg=$('f-budget-range'),bn=$('f-budget'),bo=$('f-budget-out');function fmt(n){return '₩'+Number(n||0).toLocaleString('en-US')}rg.addEventListener('input',function(){bn.value=rg.value;bo.textContent=fmt(rg.value)});bn.addEventListener('input',function(){rg.value=Math.min(bn.value,rg.max);bo.textContent=fmt(bn.value)});
 f.querySelectorAll('.chip').forEach(function(b){b.addEventListener('click',function(){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')==='true'?'false':'true')})});

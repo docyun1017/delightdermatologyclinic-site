@@ -520,12 +520,12 @@ window.addEventListener('message',function(e){if(!/instagram\.com$/.test(new URL
 <canvas id="snow" aria-hidden="true" style="position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:40"></canvas>
 <script>(function(){var END=Date.parse('2027-01-05T23:59:59+09:00');var c=document.getElementById('snow');if(!c)return;
 if(Date.now()>END||(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)){c.remove();return}
-var x=c.getContext('2d'),W,H,D=Math.min(window.devicePixelRatio||1,2),F=[],N=innerWidth<700?28:55,run=true;
+var x=c.getContext('2d'),W,H,D=Math.min(window.devicePixelRatio||1,2),F=[],N=innerWidth>=700?55:28,run=true;
 function size(){W=innerWidth;H=innerHeight;c.width=W*D;c.height=H*D;x.setTransform(D,0,0,D,0,0)}size();addEventListener('resize',size);
 function mk(top){return{x:Math.random()*W,y:top?-10:Math.random()*H,r:1+Math.random()*2.6,s:.35+Math.random()*.9,w:Math.random()*6.28,o:.45+Math.random()*.45}}
-for(var i=0;i<N;i++)F.push(mk(false));
+for(var i=0;N>i;i++)F.push(mk(false));
 document.addEventListener('visibilitychange',function(){run=!document.hidden;if(run)requestAnimationFrame(t)});
-function t(){if(!run)return;x.clearRect(0,0,W,H);for(var i=0;i<F.length;i++){var f=F[i];f.y+=f.s;f.w+=.012;f.x+=Math.sin(f.w)*.4;if(f.y>H+10)F[i]=mk(true);
+function t(){if(!run)return;x.clearRect(0,0,W,H);for(var i=0;F.length>i;i++){var f=F[i];f.y+=f.s;f.w+=.012;f.x+=Math.sin(f.w)*.4;if(f.y>H+10)F[i]=mk(true);
 x.beginPath();x.arc(f.x,f.y,f.r,0,6.283);x.fillStyle='rgba(255,255,255,'+f.o+')';x.shadowColor='rgba(150,95,105,.45)';x.shadowBlur=4;x.fill();x.lineWidth=.6;x.strokeStyle='rgba(183,110,121,'+(f.o*.5)+')';x.stroke()}
 if(Date.now()>END){c.remove();return}requestAnimationFrame(t)}requestAnimationFrame(t)})();</script>
 </body>

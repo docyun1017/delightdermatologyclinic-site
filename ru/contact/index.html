@@ -26,6 +26,8 @@
 <link rel="alternate" hreflang="zh-Hant" href="https://www.delightdermatologyclinic.com/zh-hant/contact/">
 <link rel="alternate" hreflang="zh-Hant-TW" href="https://www.delightdermatologyclinic.com/zh-hant/contact/">
 <link rel="alternate" hreflang="zh-Hant-HK" href="https://www.delightdermatologyclinic.com/zh-hant/contact/">
+<link rel="alternate" hreflang="zh-TW" href="https://www.delightdermatologyclinic.com/zh-hant/contact/">
+<link rel="alternate" hreflang="zh-HK" href="https://www.delightdermatologyclinic.com/zh-hant/contact/">
 <link rel="alternate" hreflang="zh-Hans" href="https://www.delightdermatologyclinic.com/zh-hans/contact/">
 <link rel="alternate" hreflang="zh-Hans-SG" href="https://www.delightdermatologyclinic.com/zh-hans/contact/">
 <link rel="alternate" hreflang="th" href="https://www.delightdermatologyclinic.com/th/contact/">
@@ -373,19 +375,19 @@ html[lang=ar] *{letter-spacing:0!important}
     <h2>Запись на консультацию</h2>
     <p class="req-note">Поля, отмеченные *, обязательны для заполнения.</p>
     <label class="f"><span>Имя *</span><input id="f-name" name="name" autocomplete="name" placeholder="Ваше имя" required></label>
-    <fieldset class="f"><legend>Пол *</legend><div class="radios">
-      <label><input type="radio" name="gender" value="Male" required> <span>Мужской</span></label>
+    <fieldset class="f"><legend>Пол</legend><div class="radios">
+      <label><input type="radio" name="gender" value="Male"> <span>Мужской</span></label>
       <label><input type="radio" name="gender" value="Female"> <span>Женский</span></label>
       <label><input type="radio" name="gender" value="Other"> <span>Другое</span></label>
       <label><input type="radio" name="gender" value="Prefer not to say"> <span>Предпочитаю не указывать</span></label></div></fieldset>
-    <label class="f"><span>Дата рождения *</span><input id="f-dob" name="dob" type="date" min="1920-01-01" required></label>
-    <label class="f"><span>Гражданство *</span><input id="f-nat" name="nationality" list="crCountries" autocomplete="off" placeholder="Найдите и выберите ваше гражданство" required><datalist id="crCountries"></datalist></label>
-    <div class="f"><label for="f-phone"><span>Номер телефона *</span></label><div class="phone"><select id="f-dial" aria-label="Телефонный код страны"></select><input id="f-phone" name="phone" type="tel" autocomplete="tel-national" placeholder="Номер телефона" required></div>
+    <label class="f"><span>Дата рождения</span><input id="f-dob" name="dob" type="date" min="1920-01-01"></label>
+    <label class="f"><span>Гражданство</span><input id="f-nat" name="nationality" list="crCountries" autocomplete="off" placeholder="Найдите и выберите ваше гражданство"><datalist id="crCountries"></datalist></label>
+    <div class="f"><label for="f-phone"><span>Номер телефона</span></label><div class="phone"><select id="f-dial" aria-label="Телефонный код страны"></select><input id="f-phone" name="phone" type="tel" autocomplete="tel-national" placeholder="Номер телефона"></div>
       <p class="hint">Телефонный код страны подставляется в соответствии с выбранным гражданством. При необходимости его можно изменить.</p></div>
     <label class="f"><span>Эл. почта *</span><input id="f-email" name="email" type="email" autocomplete="email" placeholder="Ваш адрес эл. почты" required></label>
     <label class="f"><span>Желаемая дата приёма *</span><input id="f-date" name="date" type="date" required>
-      <span class="hint">Клиника не работает по воскресеньям, 1 января и 25 декабря. Фактическую дату визита подтвердят наши сотрудники. В корейские замещающие праздничные дни клиника работает по обычному графику для этого дня недели.</span></label>
-    <label class="f"><span>Желаемое время приёма *</span><select id="f-time" name="time" required disabled><option value="">Сначала выберите дату</option></select></label>
+      <span class="hint">Клиника не работает по воскресеньям и в государственные праздники Кореи. В перенесённые (замещающие) выходные дни клиника работает по обычному графику для этого дня недели. Фактическую дату визита подтвердят наши сотрудники.</span></label>
+    <label class="f"><span>Желаемое время приёма</span><select id="f-time" name="time" disabled><option value="">Сначала выберите дату</option></select></label>
     <label class="f"><span>Интересующая процедура *</span><select id="f-treat" name="treatment" required><option value="">Выберите процедуру</option><option value="Ultherapy Prime">Ultherapy Prime</option><option value="Thermage FLX">Thermage FLX</option><option value="Sofwave">Sofwave</option><option value="ONDA">ONDA</option><option value="Potenza">Potenza</option><option value="Hollywood Spectra">Hollywood Spectra</option><option value="Pico laser">Пико-лазер</option><option value="ADVATx">ADVATx</option><option value="Sculptra">Sculptra</option><option value="Elravie Re2O">Elravie Re2O</option><option value="SKINVIVE">SKINVIVE</option><option value="JUVELOOK">JUVELOOK</option><option value="Rejuran">Rejuran</option><option value="Hyaluronic acid filler">Филлер с гиалуроновой кислотой</option><option value="Skin toxin injections">Инъекции токсина в кожу</option><option value="Scar treatment">Лечение рубцов</option><option value="Hair loss treatment">Лечение выпадения волос</option><option value="Other">Другое</option></select></label>
     <div class="f"><label for="f-budget"><span>Бюджет</span> <output id="f-budget-out">₩0</output></label>
       <input id="f-budget-range" type="range" min="0" max="10000000" step="100000" value="0" aria-label="Бюджет">
@@ -406,15 +408,15 @@ var dn;try{dn=new Intl.DisplayNames([L,'en'],{type:'region'})}catch(e){}var code
 var dl=$('crCountries'),ds=$('f-dial');rows.forEach(function(r){var o=document.createElement('option');o.value=r[1];dl.appendChild(o);var d=document.createElement('option');d.value=r[0];d.textContent=r[0]+' '+r[1]+' (+'+DIAL[r[0]]+')';ds.appendChild(d)});
 var guess={ko:'KR',ja:'JP','zh-Hant':'TW','zh-Hans':'CN',th:'TH',vi:'VN',id:'ID',ar:'SA',ru:'RU',es:'ES',fr:'FR',en:'US'}[L]||'US';ds.value=guess;
 $('f-nat').addEventListener('change',function(){var v=this.value;for(var i=0;rows.length>i;i++)if(rows[i][1]===v){ds.value=rows[i][0];break}});
-var dt=$('f-date'),tm=$('f-time');var today=new Date();dt.min=today.toISOString().slice(0,10);
+var TM={'ultherapy-prime-seoul':'Ultherapy Prime','thermage-flx-seoul':'Thermage FLX','eye-thermage-seoul':'Thermage FLX','sofwave-seoul':'Sofwave','onda-seoul':'ONDA','potenza-seoul':'Potenza','hollywood-spectra-seoul':'Hollywood Spectra','pico-laser-seoul':'Pico laser','advatx-seoul':'ADVATx','sculptra-seoul':'Sculptra','body-sculptra-seoul':'Sculptra','elravie-re2o-seoul':'Elravie Re2O','skinvive-seoul':'SKINVIVE','juvelook-seoul':'JUVELOOK','juvelook-volume-seoul':'JUVELOOK','rejuran-seoul':'Rejuran','hyaluronic-acid-filler-seoul':'Hyaluronic acid filler','skin-toxin-injections-seoul':'Skin toxin injections','scar-treatment-seoul':'Scar treatment','acne-scar-treatment-seoul':'Scar treatment','advanced-scar-treatment-seoul':'Scar treatment','hair-loss-treatment-seoul':'Hair loss treatment'};try{var q=new URLSearchParams(location.search).get('t');if(q&&TM[q])$('f-treat').value=TM[q]}catch(e){}var dt=$('f-date'),tm=$('f-time');var today=new Date();dt.min=today.toISOString().slice(0,10);
 dt.addEventListener('change',function(){tm.innerHTML='';var v=dt.value;if(!v){tm.disabled=true;tm.add(new Option(T('m-first'),''));return}var d=new Date(v+'T12:00:00'),w=d.getDay(),md=v.slice(5);
-if(w===0||md==='01-01'||md==='12-25'){tm.disabled=true;tm.add(new Option(T('m-closed'),''));return}var end=w===6?16:20,sl=[];for(var h=10;end>h;h++){if(w!==6&&h===13)continue;sl.push(('0'+h).slice(-2)+':00',('0'+h).slice(-2)+':30')}
+var HOL={'2026-12-25':1,'2027-01-01':1,'2027-02-06':1,'2027-02-07':1,'2027-02-08':1,'2027-03-01':1,'2027-05-01':1,'2027-05-05':1,'2027-05-13':1,'2027-06-06':1,'2027-07-17':1,'2027-08-15':1,'2027-09-14':1,'2027-09-15':1,'2027-09-16':1,'2027-10-03':1,'2027-10-09':1,'2027-12-25':1};if(w===0||HOL[v]||md==='01-01'||md==='12-25'){tm.disabled=true;tm.add(new Option(T('m-closed'),''));return}var end=w===6?16:20,sl=[];for(var h=10;end>h;h++){if(w!==6&&h===13)continue;sl.push(('0'+h).slice(-2)+':00',('0'+h).slice(-2)+':30')}
 tm.disabled=false;tm.add(new Option(T('m-sel'),''));sl.forEach(function(s){tm.add(new Option(s,s))})});
 var rg=$('f-budget-range'),bn=$('f-budget'),bo=$('f-budget-out');function fmt(n){return '₩'+Number(n||0).toLocaleString('en-US')}rg.addEventListener('input',function(){bn.value=rg.value;bo.textContent=fmt(rg.value)});bn.addEventListener('input',function(){rg.value=Math.min(bn.value,rg.max);bo.textContent=fmt(bn.value)});
 f.querySelectorAll('.chip').forEach(function(b){b.addEventListener('click',function(){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')==='true'?'false':'true')})});
 f.addEventListener('submit',function(e){e.preventDefault();var m=$('f-msg');if(!f.checkValidity()||!$('f-consent').checked){m.textContent=T('m-req');m.className='cr-msg err';f.reportValidity();return}
 var ep=f.getAttribute('data-endpoint');var fd=new URLSearchParams();['name','dob','nationality','email','date','time','treatment','budget','concern','website'].forEach(function(k){fd.append(k,(f.elements[k]||{}).value||'')});
-fd.append('gender',(f.querySelector('input[name=gender]:checked')||{}).value||'');fd.append('phone','+'+DIAL[ds.value]+' '+$('f-phone').value);
+fd.append('gender',(f.querySelector('input[name=gender]:checked')||{}).value||'');fd.append('phone',$('f-phone').value?('+'+DIAL[ds.value]+' '+$('f-phone').value):'');
 fd.append('areas',Array.prototype.map.call(f.querySelectorAll('.chip[aria-pressed=true]'),function(b){return b.getAttribute('data-v')}).join(', '));fd.append('consent','yes');fd.append('lang',L);fd.append('page',location.pathname);
 var btn=$('f-submit');btn.disabled=true;m.textContent=T('m-sending');m.className='cr-msg';
 if(!ep){m.textContent=T('m-err');m.className='cr-msg err';btn.disabled=false;return}
@@ -449,7 +451,7 @@ fetch(ep,{method:'POST',body:fd}).then(function(r){return r.json()}).then(functi
     </div>
     <div class="cr-info">
       <div><p class="eyebrow">О клинике</p><h2>Delight Dermatology Clinic</h2>
-        <p>Пн–Пт с 10:00 до 20:00 (обед с 13:00 до 14:00)<br>Сб с 10:00 до 16:00<br>Выходные: воскресенье, 1 января и 25 декабря</p>
+        <p>Пн–Пт с 10:00 до 20:00 (обед с 13:00 до 14:00)<br>Сб с 10:00 до 16:00<br>Закрыто по воскресеньям и в государственные праздники Кореи</p>
         <p class="small">В корейские переносные выходные клиника работает по обычному графику этого дня недели. В здании есть парковка.</p></div>
       <div class="cr-btns"><a class="btn" href="https://maps.app.goo.gl/WK1TEpEKYtEeKRSL8" target="_blank" rel="noopener">Открыть Google Maps</a><a class="btn ghost" href="https://map.naver.com/p/entry/place/1200486557" target="_blank" rel="noopener">Naver Map</a><a class="btn ghost" href="https://place.map.kakao.com/1426028764" target="_blank" rel="noopener">Kakao Map</a><a class="btn ghost" href="tel:+8225179991">Позвонить в клинику</a></div>
     </div>
@@ -468,7 +470,7 @@ fetch(ep,{method:'POST',body:fd}).then(function(r){return r.json()}).then(functi
       <p>Напишите нам, и мы ответим, чтобы подтвердить время.</p>
       <dl>
         <div><dt>Адрес</dt><dd>4th Floor, Building B, 509 Gangnam-daero, Seocho-gu, Seoul<br>Станция Нонхён (линия 7), выход 4, около 5 минут пешком<br>Станция Синнонхён (линия 9), выход 2, около 7 минут пешком</dd></div>
-        <div><dt>Часы работы</dt><dd>Пн–Пт с 10:00 до 20:00 (обед с 13:00 до 14:00)<br>Сб с 10:00 до 16:00<br>Выходные: воскресенье, 1 января и 25 декабря</dd></div>
+        <div><dt>Часы работы</dt><dd>Пн–Пт с 10:00 до 20:00 (обед с 13:00 до 14:00)<br>Сб с 10:00 до 16:00<br>Закрыто по воскресеньям и в государственные праздники Кореи</dd></div>
         <div><dt>Телефон</dt><dd><a href="tel:+8225179991">+82 2 517 9991</a></dd></div>
         <div><dt>Эл. почта</dt><dd><a href="mailto:delightskinofficial@gmail.com">delightskinofficial@gmail.com</a></dd></div>
       </dl>

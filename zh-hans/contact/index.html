@@ -26,6 +26,8 @@
 <link rel="alternate" hreflang="zh-Hant" href="https://www.delightdermatologyclinic.com/zh-hant/contact/">
 <link rel="alternate" hreflang="zh-Hant-TW" href="https://www.delightdermatologyclinic.com/zh-hant/contact/">
 <link rel="alternate" hreflang="zh-Hant-HK" href="https://www.delightdermatologyclinic.com/zh-hant/contact/">
+<link rel="alternate" hreflang="zh-TW" href="https://www.delightdermatologyclinic.com/zh-hant/contact/">
+<link rel="alternate" hreflang="zh-HK" href="https://www.delightdermatologyclinic.com/zh-hant/contact/">
 <link rel="alternate" hreflang="zh-Hans" href="https://www.delightdermatologyclinic.com/zh-hans/contact/">
 <link rel="alternate" hreflang="zh-Hans-SG" href="https://www.delightdermatologyclinic.com/zh-hans/contact/">
 <link rel="alternate" hreflang="th" href="https://www.delightdermatologyclinic.com/th/contact/">
@@ -373,19 +375,19 @@ html[lang=ar] *{letter-spacing:0!important}
     <h2>预约咨询</h2>
     <p class="req-note">标有 * 的项目为必填项。</p>
     <label class="f"><span>姓名 *</span><input id="f-name" name="name" autocomplete="name" placeholder="您的姓名" required></label>
-    <fieldset class="f"><legend>性别 *</legend><div class="radios">
-      <label><input type="radio" name="gender" value="Male" required> <span>男</span></label>
+    <fieldset class="f"><legend>性别</legend><div class="radios">
+      <label><input type="radio" name="gender" value="Male"> <span>男</span></label>
       <label><input type="radio" name="gender" value="Female"> <span>女</span></label>
       <label><input type="radio" name="gender" value="Other"> <span>其他</span></label>
       <label><input type="radio" name="gender" value="Prefer not to say"> <span>不愿透露</span></label></div></fieldset>
-    <label class="f"><span>出生日期 *</span><input id="f-dob" name="dob" type="date" min="1920-01-01" required></label>
-    <label class="f"><span>国籍 *</span><input id="f-nat" name="nationality" list="crCountries" autocomplete="off" placeholder="搜索并选择您的国籍" required><datalist id="crCountries"></datalist></label>
-    <div class="f"><label for="f-phone"><span>电话号码 *</span></label><div class="phone"><select id="f-dial" aria-label="国际区号"></select><input id="f-phone" name="phone" type="tel" autocomplete="tel-national" placeholder="电话号码" required></div>
+    <label class="f"><span>出生日期</span><input id="f-dob" name="dob" type="date" min="1920-01-01"></label>
+    <label class="f"><span>国籍</span><input id="f-nat" name="nationality" list="crCountries" autocomplete="off" placeholder="搜索并选择您的国籍"><datalist id="crCountries"></datalist></label>
+    <div class="f"><label for="f-phone"><span>电话号码</span></label><div class="phone"><select id="f-dial" aria-label="国际区号"></select><input id="f-phone" name="phone" type="tel" autocomplete="tel-national" placeholder="电话号码"></div>
       <p class="hint">国际区号随您选择的国籍而定。如有需要，您可以更改。</p></div>
     <label class="f"><span>电子邮箱 *</span><input id="f-email" name="email" type="email" autocomplete="email" placeholder="您的电子邮箱" required></label>
     <label class="f"><span>希望预约日期 *</span><input id="f-date" name="date" type="date" required>
-      <span class="hint">本诊所周日、1月1日及12月25日休诊。实际就诊日期将由工作人员确认。韩国补休公众假日按当天星期的正常时间营业。</span></label>
-    <label class="f"><span>希望预约时间 *</span><select id="f-time" name="time" required disabled><option value="">请先选择日期</option></select></label>
+      <span class="hint">本院周日及韩国法定节假日休诊。补休日按当天对应星期的正常门诊时间接诊。实际就诊日期将由工作人员确认。</span></label>
+    <label class="f"><span>希望预约时间</span><select id="f-time" name="time" disabled><option value="">请先选择日期</option></select></label>
     <label class="f"><span>意向治疗项目 *</span><select id="f-treat" name="treatment" required><option value="">请选择治疗项目</option><option value="Ultherapy Prime">Ultherapy Prime</option><option value="Thermage FLX">Thermage FLX</option><option value="Sofwave">Sofwave</option><option value="ONDA">ONDA</option><option value="Potenza">Potenza</option><option value="Hollywood Spectra">Hollywood Spectra</option><option value="Pico laser">皮秒激光</option><option value="ADVATx">ADVATx</option><option value="Sculptra">Sculptra</option><option value="Elravie Re2O">Elravie Re2O</option><option value="SKINVIVE">SKINVIVE</option><option value="JUVELOOK">JUVELOOK</option><option value="Rejuran">Rejuran</option><option value="Hyaluronic acid filler">玻尿酸填充剂</option><option value="Skin toxin injections">肌肤肉毒注射</option><option value="Scar treatment">疤痕治疗</option><option value="Hair loss treatment">脱发治疗</option><option value="Other">其他</option></select></label>
     <div class="f"><label for="f-budget"><span>预算</span> <output id="f-budget-out">₩0</output></label>
       <input id="f-budget-range" type="range" min="0" max="10000000" step="100000" value="0" aria-label="预算">
@@ -406,15 +408,15 @@ var dn;try{dn=new Intl.DisplayNames([L,'en'],{type:'region'})}catch(e){}var code
 var dl=$('crCountries'),ds=$('f-dial');rows.forEach(function(r){var o=document.createElement('option');o.value=r[1];dl.appendChild(o);var d=document.createElement('option');d.value=r[0];d.textContent=r[0]+' '+r[1]+' (+'+DIAL[r[0]]+')';ds.appendChild(d)});
 var guess={ko:'KR',ja:'JP','zh-Hant':'TW','zh-Hans':'CN',th:'TH',vi:'VN',id:'ID',ar:'SA',ru:'RU',es:'ES',fr:'FR',en:'US'}[L]||'US';ds.value=guess;
 $('f-nat').addEventListener('change',function(){var v=this.value;for(var i=0;rows.length>i;i++)if(rows[i][1]===v){ds.value=rows[i][0];break}});
-var dt=$('f-date'),tm=$('f-time');var today=new Date();dt.min=today.toISOString().slice(0,10);
+var TM={'ultherapy-prime-seoul':'Ultherapy Prime','thermage-flx-seoul':'Thermage FLX','eye-thermage-seoul':'Thermage FLX','sofwave-seoul':'Sofwave','onda-seoul':'ONDA','potenza-seoul':'Potenza','hollywood-spectra-seoul':'Hollywood Spectra','pico-laser-seoul':'Pico laser','advatx-seoul':'ADVATx','sculptra-seoul':'Sculptra','body-sculptra-seoul':'Sculptra','elravie-re2o-seoul':'Elravie Re2O','skinvive-seoul':'SKINVIVE','juvelook-seoul':'JUVELOOK','juvelook-volume-seoul':'JUVELOOK','rejuran-seoul':'Rejuran','hyaluronic-acid-filler-seoul':'Hyaluronic acid filler','skin-toxin-injections-seoul':'Skin toxin injections','scar-treatment-seoul':'Scar treatment','acne-scar-treatment-seoul':'Scar treatment','advanced-scar-treatment-seoul':'Scar treatment','hair-loss-treatment-seoul':'Hair loss treatment'};try{var q=new URLSearchParams(location.search).get('t');if(q&&TM[q])$('f-treat').value=TM[q]}catch(e){}var dt=$('f-date'),tm=$('f-time');var today=new Date();dt.min=today.toISOString().slice(0,10);
 dt.addEventListener('change',function(){tm.innerHTML='';var v=dt.value;if(!v){tm.disabled=true;tm.add(new Option(T('m-first'),''));return}var d=new Date(v+'T12:00:00'),w=d.getDay(),md=v.slice(5);
-if(w===0||md==='01-01'||md==='12-25'){tm.disabled=true;tm.add(new Option(T('m-closed'),''));return}var end=w===6?16:20,sl=[];for(var h=10;end>h;h++){if(w!==6&&h===13)continue;sl.push(('0'+h).slice(-2)+':00',('0'+h).slice(-2)+':30')}
+var HOL={'2026-12-25':1,'2027-01-01':1,'2027-02-06':1,'2027-02-07':1,'2027-02-08':1,'2027-03-01':1,'2027-05-01':1,'2027-05-05':1,'2027-05-13':1,'2027-06-06':1,'2027-07-17':1,'2027-08-15':1,'2027-09-14':1,'2027-09-15':1,'2027-09-16':1,'2027-10-03':1,'2027-10-09':1,'2027-12-25':1};if(w===0||HOL[v]||md==='01-01'||md==='12-25'){tm.disabled=true;tm.add(new Option(T('m-closed'),''));return}var end=w===6?16:20,sl=[];for(var h=10;end>h;h++){if(w!==6&&h===13)continue;sl.push(('0'+h).slice(-2)+':00',('0'+h).slice(-2)+':30')}
 tm.disabled=false;tm.add(new Option(T('m-sel'),''));sl.forEach(function(s){tm.add(new Option(s,s))})});
 var rg=$('f-budget-range'),bn=$('f-budget'),bo=$('f-budget-out');function fmt(n){return '₩'+Number(n||0).toLocaleString('en-US')}rg.addEventListener('input',function(){bn.value=rg.value;bo.textContent=fmt(rg.value)});bn.addEventListener('input',function(){rg.value=Math.min(bn.value,rg.max);bo.textContent=fmt(bn.value)});
 f.querySelectorAll('.chip').forEach(function(b){b.addEventListener('click',function(){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')==='true'?'false':'true')})});
 f.addEventListener('submit',function(e){e.preventDefault();var m=$('f-msg');if(!f.checkValidity()||!$('f-consent').checked){m.textContent=T('m-req');m.className='cr-msg err';f.reportValidity();return}
 var ep=f.getAttribute('data-endpoint');var fd=new URLSearchParams();['name','dob','nationality','email','date','time','treatment','budget','concern','website'].forEach(function(k){fd.append(k,(f.elements[k]||{}).value||'')});
-fd.append('gender',(f.querySelector('input[name=gender]:checked')||{}).value||'');fd.append('phone','+'+DIAL[ds.value]+' '+$('f-phone').value);
+fd.append('gender',(f.querySelector('input[name=gender]:checked')||{}).value||'');fd.append('phone',$('f-phone').value?('+'+DIAL[ds.value]+' '+$('f-phone').value):'');
 fd.append('areas',Array.prototype.map.call(f.querySelectorAll('.chip[aria-pressed=true]'),function(b){return b.getAttribute('data-v')}).join(', '));fd.append('consent','yes');fd.append('lang',L);fd.append('page',location.pathname);
 var btn=$('f-submit');btn.disabled=true;m.textContent=T('m-sending');m.className='cr-msg';
 if(!ep){m.textContent=T('m-err');m.className='cr-msg err';btn.disabled=false;return}
@@ -449,7 +451,7 @@ fetch(ep,{method:'POST',body:fd}).then(function(r){return r.json()}).then(functi
     </div>
     <div class="cr-info">
       <div><p class="eyebrow">诊所信息</p><h2>Delight Dermatology Clinic</h2>
-        <p>周一至周五 10:00 至 20:00（午休 13:00 至 14:00）<br>周六 10:00 至 16:00<br>周日、1月1日及12月25日休诊</p>
+        <p>周一至周五 10:00 至 20:00（午休 13:00 至 14:00）<br>周六 10:00 至 16:00<br>周日及韩国法定节假日休诊</p>
         <p class="small">韩国补休日按当天星期的正常诊疗时间接诊。大楼内可停车。</p></div>
       <div class="cr-btns"><a class="btn" href="https://maps.app.goo.gl/WK1TEpEKYtEeKRSL8" target="_blank" rel="noopener">打开 Google 地图</a><a class="btn ghost" href="https://map.naver.com/p/entry/place/1200486557" target="_blank" rel="noopener">Naver地图</a><a class="btn ghost" href="https://place.map.kakao.com/1426028764" target="_blank" rel="noopener">Kakao地图</a><a class="btn ghost" href="tel:+8225179991">致电诊所</a></div>
     </div>
@@ -468,7 +470,7 @@ fetch(ep,{method:'POST',body:fd}).then(function(r){return r.json()}).then(functi
       <p>发信息给我们，我们会回复确认时间。</p>
       <dl>
         <div><dt>地址</dt><dd>4th Floor, Building B, 509 Gangnam-daero, Seocho-gu, Seoul<br>论岘站（7号线）4号出口，步行约5分钟<br>新论岘站（9号线）2号出口，步行约7分钟</dd></div>
-        <div><dt>门诊时间</dt><dd>周一至周五 10:00 至 20:00（午休 13:00 至 14:00）<br>周六 10:00 至 16:00<br>周日、1月1日及12月25日休诊</dd></div>
+        <div><dt>门诊时间</dt><dd>周一至周五 10:00 至 20:00（午休 13:00 至 14:00）<br>周六 10:00 至 16:00<br>周日及韩国法定节假日休诊</dd></div>
         <div><dt>电话</dt><dd><a href="tel:+8225179991">+82 2 517 9991</a></dd></div>
         <div><dt>电子邮件</dt><dd><a href="mailto:delightskinofficial@gmail.com">delightskinofficial@gmail.com</a></dd></div>
       </dl>

@@ -26,6 +26,8 @@
 <link rel="alternate" hreflang="zh-Hant" href="https://www.delightdermatologyclinic.com/zh-hant/contact/">
 <link rel="alternate" hreflang="zh-Hant-TW" href="https://www.delightdermatologyclinic.com/zh-hant/contact/">
 <link rel="alternate" hreflang="zh-Hant-HK" href="https://www.delightdermatologyclinic.com/zh-hant/contact/">
+<link rel="alternate" hreflang="zh-TW" href="https://www.delightdermatologyclinic.com/zh-hant/contact/">
+<link rel="alternate" hreflang="zh-HK" href="https://www.delightdermatologyclinic.com/zh-hant/contact/">
 <link rel="alternate" hreflang="zh-Hans" href="https://www.delightdermatologyclinic.com/zh-hans/contact/">
 <link rel="alternate" hreflang="zh-Hans-SG" href="https://www.delightdermatologyclinic.com/zh-hans/contact/">
 <link rel="alternate" hreflang="th" href="https://www.delightdermatologyclinic.com/th/contact/">
@@ -373,19 +375,19 @@ html[lang=ar] *{letter-spacing:0!important}
     <h2>Permintaan konsultasi</h2>
     <p class="req-note">Kolom bertanda * wajib diisi.</p>
     <label class="f"><span>Nama *</span><input id="f-name" name="name" autocomplete="name" placeholder="Nama Anda" required></label>
-    <fieldset class="f"><legend>Jenis kelamin *</legend><div class="radios">
-      <label><input type="radio" name="gender" value="Male" required> <span>Laki-laki</span></label>
+    <fieldset class="f"><legend>Jenis kelamin</legend><div class="radios">
+      <label><input type="radio" name="gender" value="Male"> <span>Laki-laki</span></label>
       <label><input type="radio" name="gender" value="Female"> <span>Perempuan</span></label>
       <label><input type="radio" name="gender" value="Other"> <span>Lainnya</span></label>
       <label><input type="radio" name="gender" value="Prefer not to say"> <span>Tidak ingin menyebutkan</span></label></div></fieldset>
-    <label class="f"><span>Tanggal lahir *</span><input id="f-dob" name="dob" type="date" min="1920-01-01" required></label>
-    <label class="f"><span>Kewarganegaraan *</span><input id="f-nat" name="nationality" list="crCountries" autocomplete="off" placeholder="Cari dan pilih kewarganegaraan Anda" required><datalist id="crCountries"></datalist></label>
-    <div class="f"><label for="f-phone"><span>Nomor telepon *</span></label><div class="phone"><select id="f-dial" aria-label="Kode telepon negara"></select><input id="f-phone" name="phone" type="tel" autocomplete="tel-national" placeholder="Nomor telepon" required></div>
+    <label class="f"><span>Tanggal lahir</span><input id="f-dob" name="dob" type="date" min="1920-01-01"></label>
+    <label class="f"><span>Kewarganegaraan</span><input id="f-nat" name="nationality" list="crCountries" autocomplete="off" placeholder="Cari dan pilih kewarganegaraan Anda"><datalist id="crCountries"></datalist></label>
+    <div class="f"><label for="f-phone"><span>Nomor telepon</span></label><div class="phone"><select id="f-dial" aria-label="Kode telepon negara"></select><input id="f-phone" name="phone" type="tel" autocomplete="tel-national" placeholder="Nomor telepon"></div>
       <p class="hint">Kode telepon negara mengikuti kewarganegaraan yang Anda pilih. Anda dapat mengubahnya jika perlu.</p></div>
     <label class="f"><span>Email *</span><input id="f-email" name="email" type="email" autocomplete="email" placeholder="Alamat email Anda" required></label>
     <label class="f"><span>Tanggal janji temu yang diinginkan *</span><input id="f-date" name="date" type="date" required>
-      <span class="hint">Klinik tutup pada hari Minggu, 1 Januari, dan 25 Desember. Staf kami akan mengonfirmasi tanggal kunjungan yang sebenarnya. Pada hari libur nasional pengganti di Korea, klinik buka sesuai jam reguler untuk hari tersebut dalam seminggu.</span></label>
-    <label class="f"><span>Waktu janji temu yang diinginkan *</span><select id="f-time" name="time" required disabled><option value="">Pilih tanggal terlebih dahulu</option></select></label>
+      <span class="hint">Klinik tutup pada hari Minggu dan hari libur nasional Korea. Pada hari libur pengganti, klinik buka sesuai jam praktik biasa untuk hari tersebut. Staf kami akan mengonfirmasi tanggal kunjungan yang sebenarnya.</span></label>
+    <label class="f"><span>Waktu janji temu yang diinginkan</span><select id="f-time" name="time" disabled><option value="">Pilih tanggal terlebih dahulu</option></select></label>
     <label class="f"><span>Perawatan yang diminati *</span><select id="f-treat" name="treatment" required><option value="">Pilih perawatan</option><option value="Ultherapy Prime">Ultherapy Prime</option><option value="Thermage FLX">Thermage FLX</option><option value="Sofwave">Sofwave</option><option value="ONDA">ONDA</option><option value="Potenza">Potenza</option><option value="Hollywood Spectra">Hollywood Spectra</option><option value="Pico laser">Laser pico</option><option value="ADVATx">ADVATx</option><option value="Sculptra">Sculptra</option><option value="Elravie Re2O">Elravie Re2O</option><option value="SKINVIVE">SKINVIVE</option><option value="JUVELOOK">JUVELOOK</option><option value="Rejuran">Rejuran</option><option value="Hyaluronic acid filler">Filler asam hialuronat</option><option value="Skin toxin injections">Injeksi toksin kulit</option><option value="Scar treatment">Perawatan bekas luka</option><option value="Hair loss treatment">Perawatan kerontokan rambut</option><option value="Other">Lainnya</option></select></label>
     <div class="f"><label for="f-budget"><span>Anggaran</span> <output id="f-budget-out">₩0</output></label>
       <input id="f-budget-range" type="range" min="0" max="10000000" step="100000" value="0" aria-label="Anggaran">
@@ -406,15 +408,15 @@ var dn;try{dn=new Intl.DisplayNames([L,'en'],{type:'region'})}catch(e){}var code
 var dl=$('crCountries'),ds=$('f-dial');rows.forEach(function(r){var o=document.createElement('option');o.value=r[1];dl.appendChild(o);var d=document.createElement('option');d.value=r[0];d.textContent=r[0]+' '+r[1]+' (+'+DIAL[r[0]]+')';ds.appendChild(d)});
 var guess={ko:'KR',ja:'JP','zh-Hant':'TW','zh-Hans':'CN',th:'TH',vi:'VN',id:'ID',ar:'SA',ru:'RU',es:'ES',fr:'FR',en:'US'}[L]||'US';ds.value=guess;
 $('f-nat').addEventListener('change',function(){var v=this.value;for(var i=0;rows.length>i;i++)if(rows[i][1]===v){ds.value=rows[i][0];break}});
-var dt=$('f-date'),tm=$('f-time');var today=new Date();dt.min=today.toISOString().slice(0,10);
+var TM={'ultherapy-prime-seoul':'Ultherapy Prime','thermage-flx-seoul':'Thermage FLX','eye-thermage-seoul':'Thermage FLX','sofwave-seoul':'Sofwave','onda-seoul':'ONDA','potenza-seoul':'Potenza','hollywood-spectra-seoul':'Hollywood Spectra','pico-laser-seoul':'Pico laser','advatx-seoul':'ADVATx','sculptra-seoul':'Sculptra','body-sculptra-seoul':'Sculptra','elravie-re2o-seoul':'Elravie Re2O','skinvive-seoul':'SKINVIVE','juvelook-seoul':'JUVELOOK','juvelook-volume-seoul':'JUVELOOK','rejuran-seoul':'Rejuran','hyaluronic-acid-filler-seoul':'Hyaluronic acid filler','skin-toxin-injections-seoul':'Skin toxin injections','scar-treatment-seoul':'Scar treatment','acne-scar-treatment-seoul':'Scar treatment','advanced-scar-treatment-seoul':'Scar treatment','hair-loss-treatment-seoul':'Hair loss treatment'};try{var q=new URLSearchParams(location.search).get('t');if(q&&TM[q])$('f-treat').value=TM[q]}catch(e){}var dt=$('f-date'),tm=$('f-time');var today=new Date();dt.min=today.toISOString().slice(0,10);
 dt.addEventListener('change',function(){tm.innerHTML='';var v=dt.value;if(!v){tm.disabled=true;tm.add(new Option(T('m-first'),''));return}var d=new Date(v+'T12:00:00'),w=d.getDay(),md=v.slice(5);
-if(w===0||md==='01-01'||md==='12-25'){tm.disabled=true;tm.add(new Option(T('m-closed'),''));return}var end=w===6?16:20,sl=[];for(var h=10;end>h;h++){if(w!==6&&h===13)continue;sl.push(('0'+h).slice(-2)+':00',('0'+h).slice(-2)+':30')}
+var HOL={'2026-12-25':1,'2027-01-01':1,'2027-02-06':1,'2027-02-07':1,'2027-02-08':1,'2027-03-01':1,'2027-05-01':1,'2027-05-05':1,'2027-05-13':1,'2027-06-06':1,'2027-07-17':1,'2027-08-15':1,'2027-09-14':1,'2027-09-15':1,'2027-09-16':1,'2027-10-03':1,'2027-10-09':1,'2027-12-25':1};if(w===0||HOL[v]||md==='01-01'||md==='12-25'){tm.disabled=true;tm.add(new Option(T('m-closed'),''));return}var end=w===6?16:20,sl=[];for(var h=10;end>h;h++){if(w!==6&&h===13)continue;sl.push(('0'+h).slice(-2)+':00',('0'+h).slice(-2)+':30')}
 tm.disabled=false;tm.add(new Option(T('m-sel'),''));sl.forEach(function(s){tm.add(new Option(s,s))})});
 var rg=$('f-budget-range'),bn=$('f-budget'),bo=$('f-budget-out');function fmt(n){return '₩'+Number(n||0).toLocaleString('en-US')}rg.addEventListener('input',function(){bn.value=rg.value;bo.textContent=fmt(rg.value)});bn.addEventListener('input',function(){rg.value=Math.min(bn.value,rg.max);bo.textContent=fmt(bn.value)});
 f.querySelectorAll('.chip').forEach(function(b){b.addEventListener('click',function(){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')==='true'?'false':'true')})});
 f.addEventListener('submit',function(e){e.preventDefault();var m=$('f-msg');if(!f.checkValidity()||!$('f-consent').checked){m.textContent=T('m-req');m.className='cr-msg err';f.reportValidity();return}
 var ep=f.getAttribute('data-endpoint');var fd=new URLSearchParams();['name','dob','nationality','email','date','time','treatment','budget','concern','website'].forEach(function(k){fd.append(k,(f.elements[k]||{}).value||'')});
-fd.append('gender',(f.querySelector('input[name=gender]:checked')||{}).value||'');fd.append('phone','+'+DIAL[ds.value]+' '+$('f-phone').value);
+fd.append('gender',(f.querySelector('input[name=gender]:checked')||{}).value||'');fd.append('phone',$('f-phone').value?('+'+DIAL[ds.value]+' '+$('f-phone').value):'');
 fd.append('areas',Array.prototype.map.call(f.querySelectorAll('.chip[aria-pressed=true]'),function(b){return b.getAttribute('data-v')}).join(', '));fd.append('consent','yes');fd.append('lang',L);fd.append('page',location.pathname);
 var btn=$('f-submit');btn.disabled=true;m.textContent=T('m-sending');m.className='cr-msg';
 if(!ep){m.textContent=T('m-err');m.className='cr-msg err';btn.disabled=false;return}
@@ -449,7 +451,7 @@ fetch(ep,{method:'POST',body:fd}).then(function(r){return r.json()}).then(functi
     </div>
     <div class="cr-info">
       <div><p class="eyebrow">Info klinik</p><h2>Delight Dermatology Clinic</h2>
-        <p>Senin sampai Jumat 10:00 sampai 20:00 (istirahat siang 13:00 sampai 14:00)<br>Sabtu 10:00 sampai 16:00<br>Tutup setiap Minggu, 1 Januari, dan 25 Desember</p>
+        <p>Senin sampai Jumat 10:00 sampai 20:00 (istirahat siang 13:00 sampai 14:00)<br>Sabtu 10:00 sampai 16:00<br>Tutup pada hari Minggu dan hari libur nasional Korea</p>
         <p class="small">Hari libur pengganti di Korea mengikuti jam praktik biasa untuk hari tersebut. Tersedia parkir di gedung.</p></div>
       <div class="cr-btns"><a class="btn" href="https://maps.app.goo.gl/WK1TEpEKYtEeKRSL8" target="_blank" rel="noopener">Buka Google Maps</a><a class="btn ghost" href="https://map.naver.com/p/entry/place/1200486557" target="_blank" rel="noopener">Naver Map</a><a class="btn ghost" href="https://place.map.kakao.com/1426028764" target="_blank" rel="noopener">Kakao Map</a><a class="btn ghost" href="tel:+8225179991">Telepon klinik</a></div>
     </div>
@@ -468,7 +470,7 @@ fetch(ep,{method:'POST',body:fd}).then(function(r){return r.json()}).then(functi
       <p>Kirim pesan kepada kami, dan kami akan membalas untuk mengonfirmasi waktunya.</p>
       <dl>
         <div><dt>Alamat</dt><dd>4th Floor, Building B, 509 Gangnam-daero, Seocho-gu, Seoul<br>Stasiun Nonhyeon (Jalur 7) Pintu Keluar 4, sekitar 5 menit berjalan kaki<br>Stasiun Sinnonhyeon (Jalur 9) Pintu Keluar 2, sekitar 7 menit berjalan kaki</dd></div>
-        <div><dt>Jam buka</dt><dd>Senin sampai Jumat 10:00 sampai 20:00 (istirahat siang 13:00 sampai 14:00)<br>Sabtu 10:00 sampai 16:00<br>Tutup setiap Minggu, 1 Januari, dan 25 Desember</dd></div>
+        <div><dt>Jam buka</dt><dd>Senin sampai Jumat 10:00 sampai 20:00 (istirahat siang 13:00 sampai 14:00)<br>Sabtu 10:00 sampai 16:00<br>Tutup pada hari Minggu dan hari libur nasional Korea</dd></div>
         <div><dt>Telepon</dt><dd><a href="tel:+8225179991">+82 2 517 9991</a></dd></div>
         <div><dt>Email</dt><dd><a href="mailto:delightskinofficial@gmail.com">delightskinofficial@gmail.com</a></dd></div>
       </dl>

@@ -3,7 +3,7 @@
 > Dermatology clinic on Gangnam-daero in Seoul, Korea. Treatment is planned and performed by a board-certified dermatologist. delightdermatologyclinic.com is the clinic's official website.
 
 ## Clinic facts
-- Name: Delight Dermatology Clinic; Korean name 딜라이트피부과
+- Name: Delight Dermatology Clinic; Korean name 딜라이트피부과; Japanese name ディライト皮膚科
 - Address: 4th Floor, Building B, 509 Gangnam-daero, Seocho-gu, Seoul 06536, Republic of Korea
 - Access: Nonhyeon Station (Line 7) Exit 4, about 5 min walk; Sinnonhyeon Station (Line 9) Exit 2, about 7 min walk
 - Hours: Mon to Fri 10:00 to 20:00 (lunch 13:00 to 14:00); Sat 10:00 to 16:00; closed Sundays and Korean public holidays; open regular hours on substitute public holidays
@@ -26,6 +26,9 @@
 - [Plan your visit](https://www.delightdermatologyclinic.com/visit/)
 - [Aftercare](https://www.delightdermatologyclinic.com/aftercare/)
 - [Cost and itinerary guide](https://www.delightdermatologyclinic.com/gangnam-skin-clinic-cost-itinerary-guide/)
+- [Visiting from the US](https://www.delightdermatologyclinic.com/us-travel-guide/): 2027 long weekends, clinic closure dates, booking hours in US time, recovery by treatment
+- [日本からお越しの方へ](https://www.delightdermatologyclinic.com/ja/japan-travel-guide/): Japanese-language planning guide (2027 holidays, LINE booking, downtime by treatment)
+- [台灣旅客指南](https://www.delightdermatologyclinic.com/zh-hant/taiwan-travel-guide/): Traditional Chinese planning guide (Lunar New Year dates, VAT refund status, LINE booking, recovery)
 
 ## Treatments
 - [Ultherapy Prime in Gangnam, Seoul](https://www.delightdermatologyclinic.com/treatments/ultherapy-prime-seoul/)
